@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111317">
+  <meta name="description" content="Terminal d’analyse de marché, de consensus institutionnel et de simulation crypto.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Crypto Lab — Institutional Intelligence</title>
+  <script src="./config.js" defer></script>
+  <script src="./pwa.js" defer></script>
+  <script src="./app.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navigation principale">
+      <a class="brand" href="#market" aria-label="Crypto Lab, vue de marché">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span><strong>Crypto Lab</strong><small>Institutional Intelligence</small></span>
+      </a>
+      <nav id="navigation"></nav>
+      <div class="sidebar-foot">
+        <span class="foot-icon" aria-hidden="true">↗</span>
+        <span>Marchés publics<small>Devise de référence USD</small></span>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="mobile-menu" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="Ouvrir la navigation"></button>
+        <div class="breadcrumb"><span>Terminal</span><span aria-hidden="true">/</span><strong id="breadcrumb">Vue de marché</strong></div>
+        <div class="top-actions">
+          <span class="live-status" id="live-status" role="status"><span class="status-dot"></span><span>Chargement</span></span>
+          <button class="icon-button refresh-button" id="refresh" type="button" aria-label="Actualiser les données" title="Actualiser les données"></button>
+          <button class="icon-button theme-toggle" id="theme" type="button" aria-label="Changer le thème" title="Changer le thème"></button>
+          <div class="segmented currency" id="currency" aria-label="Devise d’affichage">
+            <button type="button" data-currency="EUR" aria-pressed="true">EUR</button>
+            <button type="button" data-currency="USD" aria-pressed="false">USD</button>
+          </div>
+        </div>
+      </header>
+      <main id="main" class="main" tabindex="-1"><p class="loading">Chargement du terminal…</p></main>
+      <footer class="footer"><span>Crypto Lab — Institutional Intelligence</span><span id="footer-source"></span></footer>
+    </div>
+  </div>
+  <button id="drawer-overlay" class="drawer-overlay" aria-label="Fermer la navigation" hidden></button>
+  <noscript>Activez JavaScript pour afficher les données et utiliser les simulateurs locaux.</noscript>
+</body>
+</html>
