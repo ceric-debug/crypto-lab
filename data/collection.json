@@ -10,20 +10,20 @@
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2026-11-28T17:09:41Z",
+      "lastAttemptAt": "2026-11-28T17:50:24Z",
       "month": "2026-11",
-      "requests": 23,
+      "requests": 24,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T17:09:41Z",
+      "lastSuccessAt": "2026-11-28T17:50:24Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2026-11-28T17:09:41Z",
+      "lastAttemptAt": "2026-11-28T17:50:24Z",
       "month": "2026-11",
-      "requests": 23,
+      "requests": 24,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T17:09:41Z",
+      "lastSuccessAt": "2026-11-28T17:50:24Z",
       "pauseUntil": null,
       "error": null
     },
@@ -37,20 +37,20 @@
       "error": null
     },
     "Fed de New York · taux": {
-      "lastAttemptAt": "2026-11-28T16:55:03Z",
+      "lastAttemptAt": "2026-11-28T17:50:24Z",
       "month": "2026-11",
-      "requests": 12,
+      "requests": 13,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T16:55:03Z",
+      "lastSuccessAt": "2026-11-28T17:50:24Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · PCE": {
-      "lastAttemptAt": "2026-11-28T16:55:03Z",
+      "lastAttemptAt": "2026-11-28T17:50:24Z",
       "month": "2026-11",
-      "requests": 12,
+      "requests": 13,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T16:55:03Z",
+      "lastSuccessAt": "2026-11-28T17:50:24Z",
       "pauseUntil": null,
       "error": null
     },
@@ -64,29 +64,29 @@
       "error": null
     },
     "BLS · ipc": {
-      "lastAttemptAt": "2026-11-28T11:52:55Z",
+      "lastAttemptAt": "2026-11-28T17:50:24Z",
       "month": "2026-11",
-      "requests": 4,
+      "requests": 5,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T11:52:55Z",
+      "lastSuccessAt": "2026-11-28T17:50:24Z",
       "pauseUntil": null,
       "error": null
     },
     "BLS · emploi": {
-      "lastAttemptAt": "2026-11-28T11:52:55Z",
+      "lastAttemptAt": "2026-11-28T17:50:24Z",
       "month": "2026-11",
-      "requests": 4,
+      "requests": 5,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T11:52:55Z",
+      "lastSuccessAt": "2026-11-28T17:50:24Z",
       "pauseUntil": null,
       "error": null
     },
     "BLS · chomage": {
-      "lastAttemptAt": "2026-11-28T11:52:55Z",
+      "lastAttemptAt": "2026-11-28T17:50:24Z",
       "month": "2026-11",
-      "requests": 4,
+      "requests": 5,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T11:52:55Z",
+      "lastSuccessAt": "2026-11-28T17:50:24Z",
       "pauseUntil": null,
       "error": null
     },
@@ -165,7 +165,7 @@
       "detail": "HTTP 403"
     }
   ],
-  "updatedAt": "2026-11-28T17:09:41Z",
+  "updatedAt": "2026-11-28T17:50:24Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {
