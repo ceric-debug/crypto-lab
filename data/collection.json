@@ -1,0 +1,1984 @@
+{
+  "sources": {
+    "Coin Metrics · historique": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Coin Metrics · prix minute": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Coin Metrics · prix horaire": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "BCE · change": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Fed de New York · taux": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "BEA · PCE": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Trésor US · taux 10 ans": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "BLS · ipc": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "BLS · emploi": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "BLS · chomage": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Coin Metrics · on-chain": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Hedera · staking": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Hedera · offre": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Fed · calendrier": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "BEA · calendrier courant": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "BEA · calendrier suivant": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 2,
+      "status": "ok",
+      "pauseUntil": null,
+      "error": null,
+      "lastSuccessAt": "2026-11-28T05:46:52Z"
+    },
+    "BLS · calendrier": {
+      "lastAttemptAt": "2026-11-28T05:42:40Z",
+      "month": "2026-11",
+      "requests": 1,
+      "status": "erreur",
+      "pauseUntil": "2026-11-29T04:42:40Z",
+      "error": "HTTP 403"
+    }
+  },
+  "journal": [
+    {
+      "date": "2026-11-28T05:42:40Z",
+      "source": "BEA · calendrier suivant",
+      "detail": "ValueError"
+    },
+    {
+      "date": "2026-11-28T05:42:40Z",
+      "source": "BLS · calendrier",
+      "detail": "HTTP 403"
+    }
+  ],
+  "updatedAt": "2026-11-28T05:46:52Z",
+  "eventFeeds": {
+    "BLS · calendrier": [
+      {
+        "id": "ipc-2026-12-10",
+        "date": "2026-12-10",
+        "time": "2026-12-10T08:30:00-05:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2027-01-13",
+        "date": "2027-01-13",
+        "time": "2027-01-13T08:30:00-05:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2027-02-11",
+        "date": "2027-02-11",
+        "time": "2027-02-11T08:30:00-05:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2027-03-10",
+        "date": "2027-03-10",
+        "time": "2027-03-10T08:30:00-05:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2027-04-13",
+        "date": "2027-04-13",
+        "time": "2027-04-13T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2027-05-12",
+        "date": "2027-05-12",
+        "time": "2027-05-12T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2027-06-10",
+        "date": "2027-06-10",
+        "time": "2027-06-10T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2027-07-14",
+        "date": "2027-07-14",
+        "time": "2027-07-14T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2027-08-12",
+        "date": "2027-08-12",
+        "time": "2027-08-12T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2027-09-14",
+        "date": "2027-09-14",
+        "time": "2027-09-14T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2027-10-14",
+        "date": "2027-10-14",
+        "time": "2027-10-14T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2027-11-10",
+        "date": "2027-11-10",
+        "time": "2027-11-10T08:30:00-05:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2027-12-10",
+        "date": "2027-12-10",
+        "time": "2027-12-10T08:30:00-05:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2026-12-04",
+        "date": "2026-12-04",
+        "time": "2026-12-04T08:30:00-05:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2027-01-08",
+        "date": "2027-01-08",
+        "time": "2027-01-08T08:30:00-05:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2027-02-05",
+        "date": "2027-02-05",
+        "time": "2027-02-05T08:30:00-05:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2027-03-05",
+        "date": "2027-03-05",
+        "time": "2027-03-05T08:30:00-05:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2027-04-02",
+        "date": "2027-04-02",
+        "time": "2027-04-02T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2027-05-07",
+        "date": "2027-05-07",
+        "time": "2027-05-07T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2027-06-04",
+        "date": "2027-06-04",
+        "time": "2027-06-04T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2027-07-02",
+        "date": "2027-07-02",
+        "time": "2027-07-02T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2027-08-06",
+        "date": "2027-08-06",
+        "time": "2027-08-06T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2027-09-03",
+        "date": "2027-09-03",
+        "time": "2027-09-03T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2027-10-08",
+        "date": "2027-10-08",
+        "time": "2027-10-08T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2027-11-05",
+        "date": "2027-11-05",
+        "time": "2027-11-05T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2027-12-03",
+        "date": "2027-12-03",
+        "time": "2027-12-03T08:30:00-05:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      }
+    ],
+    "Fed · calendrier": [
+      {
+        "id": "fomc-2026-01-28",
+        "date": "2026-01-28",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2026-03-18",
+        "date": "2026-03-18",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2026-04-29",
+        "date": "2026-04-29",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2026-06-17",
+        "date": "2026-06-17",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2026-07-29",
+        "date": "2026-07-29",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2026-09-16",
+        "date": "2026-09-16",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2026-10-28",
+        "date": "2026-10-28",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2026-12-09",
+        "date": "2026-12-09",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2025-01-29",
+        "date": "2025-01-29",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2025-03-19",
+        "date": "2025-03-19",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2025-05-07",
+        "date": "2025-05-07",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2025-06-18",
+        "date": "2025-06-18",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2025-07-30",
+        "date": "2025-07-30",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2025-09-17",
+        "date": "2025-09-17",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2025-10-29",
+        "date": "2025-10-29",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2025-12-10",
+        "date": "2025-12-10",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2024-01-31",
+        "date": "2024-01-31",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2024-03-20",
+        "date": "2024-03-20",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2024-05-01",
+        "date": "2024-05-01",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2024-06-12",
+        "date": "2024-06-12",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2024-07-31",
+        "date": "2024-07-31",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2024-09-18",
+        "date": "2024-09-18",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2024-11-07",
+        "date": "2024-11-07",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2024-12-18",
+        "date": "2024-12-18",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2023-02-01",
+        "date": "2023-02-01",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2023-03-22",
+        "date": "2023-03-22",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2023-05-03",
+        "date": "2023-05-03",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2023-06-14",
+        "date": "2023-06-14",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2023-07-26",
+        "date": "2023-07-26",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2023-09-20",
+        "date": "2023-09-20",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2023-11-01",
+        "date": "2023-11-01",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2023-12-13",
+        "date": "2023-12-13",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2022-01-26",
+        "date": "2022-01-26",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2022-03-16",
+        "date": "2022-03-16",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2022-05-04",
+        "date": "2022-05-04",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2022-06-15",
+        "date": "2022-06-15",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2022-07-27",
+        "date": "2022-07-27",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2022-09-21",
+        "date": "2022-09-21",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2022-11-02",
+        "date": "2022-11-02",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2022-12-14",
+        "date": "2022-12-14",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2021-01-27",
+        "date": "2021-01-27",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2021-03-17",
+        "date": "2021-03-17",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2021-04-28",
+        "date": "2021-04-28",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2021-06-16",
+        "date": "2021-06-16",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2021-07-28",
+        "date": "2021-07-28",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2021-09-22",
+        "date": "2021-09-22",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2021-11-03",
+        "date": "2021-11-03",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2021-12-15",
+        "date": "2021-12-15",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2027-01-27",
+        "date": "2027-01-27",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2027-03-17",
+        "date": "2027-03-17",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2027-04-28",
+        "date": "2027-04-28",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2027-06-09",
+        "date": "2027-06-09",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2027-07-28",
+        "date": "2027-07-28",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2027-09-15",
+        "date": "2027-09-15",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2027-10-27",
+        "date": "2027-10-27",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      },
+      {
+        "id": "fomc-2027-11-17",
+        "date": "2027-11-17",
+        "time": null,
+        "title": "Réunion de politique monétaire de la Fed",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Taux américains et conditions financières.",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "status": "hypothétique"
+      }
+    ],
+    "BEA · calendrier courant": [
+      {
+        "id": "pce-2026-12-23",
+        "date": "2026-12-23",
+        "time": "2026-12-23T08:30:00-05:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/",
+        "status": "confirmé"
+      }
+    ],
+    "BEA · calendrier suivant": [
+      {
+        "id": "pce-2027-01-28",
+        "date": "2027-01-28",
+        "time": "2027-01-28T08:30:00-05:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/next-year",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-02-25",
+        "date": "2027-02-25",
+        "time": "2027-02-25T08:30:00-05:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/next-year",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-03-31",
+        "date": "2027-03-31",
+        "time": "2027-03-31T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/next-year",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-04-29",
+        "date": "2027-04-29",
+        "time": "2027-04-29T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/next-year",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-05-27",
+        "date": "2027-05-27",
+        "time": "2027-05-27T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/next-year",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-06-25",
+        "date": "2027-06-25",
+        "time": "2027-06-25T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/next-year",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-07-29",
+        "date": "2027-07-29",
+        "time": "2027-07-29T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/next-year",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-08-25",
+        "date": "2027-08-25",
+        "time": "2027-08-25T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/next-year",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-09-30",
+        "date": "2027-09-30",
+        "time": "2027-09-30T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/next-year",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-10-28",
+        "date": "2027-10-28",
+        "time": "2027-10-28T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/next-year",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-11-24",
+        "date": "2027-11-24",
+        "time": "2027-11-24T08:30:00-05:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/next-year",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-12-22",
+        "date": "2027-12-22",
+        "time": "2027-12-22T08:30:00-05:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/next-year",
+        "status": "confirmé"
+      }
+    ]
+  }
+}
