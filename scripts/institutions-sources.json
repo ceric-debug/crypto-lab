@@ -1,0 +1,22 @@
+[
+  {"id":"ark-rss","institution":"ARK Invest","type":"rss","url":"https://feeds.blubrry.com/feeds/fyi_podcast.xml","reference":"https://www.ark-invest.com/podcast/welcome-to-fyi-the-for-your-innovation-podcast-by-ark-invest","linkHosts":["www.ark-invest.com","ark-invest.com","blubrry.com","feeds.blubrry.com"],"symbols":["BTC"],"category":"institutional","publisherClaims":true},
+  {"id":"vaneck-rss","institution":"VanEck","type":"rss","url":"https://rss.libsyn.com/shows/229874/destinations/1693376.xml","reference":"https://www.vaneck.com/us/en/insights/trends-with-benefits-podcast/","linkHosts":["www.vaneck.com","vaneck.com","trendswithbenefitsbyvaneck.libsyn.com","feeds.libsyn.com"],"symbols":["BTC"],"category":"institutional","publisherClaims":true},
+  {"id":"sec","institution":"SEC","type":"rss","url":"https://www.sec.gov/news/pressreleases.rss","reference":"https://www.sec.gov/files/about/secrss.shtml","symbols":["BTC","XRP","HBAR","WLFI","DOGE","ADA"],"category":"regulatory"},
+  {"id":"bitcoin-core","institution":"Bitcoin Core","type":"rss","url":"https://github.com/bitcoin/bitcoin/releases.atom","reference":"https://github.com/bitcoin/bitcoin/releases","symbols":["BTC"],"category":"protocol"},
+  {"id":"rippled","institution":"XRP Ledger Foundation","type":"rss","url":"https://github.com/XRPLF/rippled/releases.atom","reference":"https://github.com/XRPLF/rippled/releases","symbols":["XRP"],"category":"protocol"},
+  {"id":"hiero","institution":"Hiero","type":"rss","url":"https://github.com/hiero-ledger/hiero-consensus-node/releases.atom","reference":"https://github.com/hiero-ledger/hiero-consensus-node/releases","symbols":["HBAR"],"category":"protocol"},
+  {"id":"dogecoin-core","institution":"Dogecoin Core","type":"rss","url":"https://github.com/dogecoin/dogecoin/releases.atom","reference":"https://github.com/dogecoin/dogecoin/releases","symbols":["DOGE"],"category":"protocol"},
+  {"id":"cardano-node","institution":"Intersect — Cardano Node","type":"rss","url":"https://github.com/IntersectMBO/cardano-node/releases.atom","reference":"https://github.com/IntersectMBO/cardano-node/releases","symbols":["ADA"],"category":"protocol"},
+  {"id":"standard-chartered","institution":"Standard Chartered","analyst":"Geoffrey Kendrick","type":"reference","url":"https://www.sc.com/en/","symbols":["BTC","XRP"]},
+  {"id":"bernstein","institution":"Bernstein","type":"reference","url":"https://www.bernsteinresearch.com/","symbols":["BTC"]},
+  {"id":"21shares","institution":"21Shares","type":"reference","url":"https://www.21shares.com/en-eu/insights/xrp-2026-outlook-regulatory-resolution-institutional-rails-and-cross-border-settlement","symbols":["BTC","XRP","DOGE","ADA"]},
+  {"id":"bitwise","institution":"Bitwise","type":"reference","url":"https://bitwiseinvestments.com/crypto-market-insights","symbols":["BTC","XRP","HBAR","DOGE"]},
+  {"id":"fidelity","institution":"Fidelity Digital Assets","type":"reference","url":"https://www.fidelitydigitalassets.com/research-and-insights","symbols":["BTC"]},
+  {"id":"galaxy","institution":"Galaxy Digital","type":"reference","url":"https://www.galaxy.com/insights/research","symbols":["BTC"]},
+  {"id":"wisdomtree","institution":"WisdomTree","type":"reference","url":"https://www.wisdomtree.com/gb/insights/blog/hard-money-forecasts-bitcoin-and-gold-in-2030-and-beyond","symbols":["BTC"]},
+  {"id":"ripple","institution":"Ripple","type":"reference","url":"https://ripple.com/press-releases/","symbols":["XRP"]},
+  {"id":"hedera","institution":"Hedera","type":"reference","url":"https://hedera.com/","symbols":["HBAR"]},
+  {"id":"cardano","institution":"Fondation Cardano","type":"reference","url":"https://cardanofoundation.org/","symbols":["ADA"]},
+  {"id":"dogecoin","institution":"Dogecoin","type":"reference","url":"https://dogecoin.com/","symbols":["DOGE"]},
+  {"id":"wlfi","institution":"World Liberty Financial","type":"reference","url":"https://worldlibertyfinancial.com/","symbols":["WLFI"]}
+]
