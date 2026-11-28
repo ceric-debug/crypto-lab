@@ -1,0 +1,1908 @@
+{
+  "assets": [
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "image": null,
+      "market": {
+        "usd": 59684.21,
+        "eur": 54577.92,
+        "updatedAt": "2026-11-28T06:12:00Z",
+        "source": "Coin Metrics Community",
+        "url": "https://github.com/coinmetrics/product-docs/blob/master/docs/access-our-data/api/README.md",
+        "change1h": -0.06712226202916227,
+        "change24h": -3.21651213523525,
+        "change7d": 1.4157624109993439,
+        "change30d": -26.531151649741147,
+        "change1y": -34.65437584396815,
+        "change1hEur": -0.11599284790076991,
+        "change24hEur": -2.84398216899604,
+        "change7dEur": null,
+        "change30dEur": null,
+        "change1yEur": null,
+        "marketCapUsd": 1203131114158.6553,
+        "marketCapEur": 1100182375895.591,
+        "volumeUsd": 9400710461.30289,
+        "volumeEur": 8596316601.499596,
+        "circulatingSupply": 20117865.0,
+        "maxSupply": 21000000,
+        "totalSupply": 20118222.97300393,
+        "athUsd": null,
+        "athEur": null,
+        "athChangeUsd": null,
+        "athChangeEur": null,
+        "fullyDilutedValuationUsd": 1253368410000.0,
+        "fullyDilutedValuationEur": 1146136320000.0,
+        "dailyMetricsAt": "2026-11-27",
+        "notes": "Prix de référence à la minute. Variations longues comparées à la clôture UTC. Capitalisation estimée, offre implicite et volume spot observé à la dernière clôture.",
+        "maxSupplySource": "https://bitcoin.org/en/faq"
+      }
+    },
+    {
+      "name": "XRP",
+      "symbol": "XRP",
+      "image": null,
+      "market": {
+        "usd": 0.9454,
+        "eur": 0.8644,
+        "updatedAt": "2026-11-28T06:12:00Z",
+        "source": "Coin Metrics Community",
+        "url": "https://github.com/coinmetrics/product-docs/blob/master/docs/access-our-data/api/README.md",
+        "change1h": 0.15594039952366856,
+        "change24h": -2.211981985709721,
+        "change7d": 3.9390158118557617,
+        "change30d": -28.63306735841037,
+        "change1y": -57.061770210947515,
+        "change1hEur": 0.16222479721899052,
+        "change24hEur": -1.846174258756661,
+        "change7dEur": null,
+        "change30dEur": null,
+        "change1yEur": null,
+        "marketCapUsd": 60141354305.51046,
+        "marketCapEur": 54991781383.05141,
+        "volumeUsd": 884355748.035085,
+        "volumeEur": 808633236.1879377,
+        "circulatingSupply": 63516606952.99999,
+        "maxSupply": 100000000000,
+        "totalSupply": 99985467606.86696,
+        "athUsd": null,
+        "athEur": null,
+        "athChangeUsd": null,
+        "athChangeEur": null,
+        "fullyDilutedValuationUsd": 94540000000.0,
+        "fullyDilutedValuationEur": 86440000000.0,
+        "dailyMetricsAt": "2026-11-27",
+        "notes": "Prix de référence à la minute. Variations longues comparées à la clôture UTC. Capitalisation estimée, offre implicite et volume spot observé à la dernière clôture.",
+        "maxSupplySource": "https://xrpl.org/docs/introduction/what-is-xrp"
+      }
+    },
+    {
+      "name": "Hedera",
+      "symbol": "HBAR",
+      "image": null,
+      "market": {
+        "usd": 0.05301,
+        "eur": 0.0484908956291985,
+        "updatedAt": "2026-11-28T06:12:00Z",
+        "source": "Coin Metrics Community",
+        "url": "https://github.com/coinmetrics/product-docs/blob/master/docs/access-our-data/api/README.md",
+        "change1h": -0.19612750619671937,
+        "change24h": -3.991058190112662,
+        "change7d": 2.785063440218871,
+        "change30d": -29.19035679825098,
+        "change1y": -63.941678447350945,
+        "change1hEur": -0.19383636671725935,
+        "change24hEur": -3.5839154828644526,
+        "change7dEur": null,
+        "change30dEur": null,
+        "change1yEur": null,
+        "marketCapUsd": 2384508165.637107,
+        "marketCapEur": 2180384812.57041,
+        "volumeUsd": 19782363.7644545,
+        "volumeEur": 18088914.993182763,
+        "circulatingSupply": 44327594365.52021,
+        "maxSupply": 50000000000,
+        "totalSupply": null,
+        "athUsd": null,
+        "athEur": null,
+        "athChangeUsd": null,
+        "athChangeEur": null,
+        "fullyDilutedValuationUsd": 2650500000.0,
+        "fullyDilutedValuationEur": 2424544781.4599247,
+        "dailyMetricsAt": "2026-11-27",
+        "notes": "Prix de référence à la minute. Variations longues comparées à la clôture UTC. Capitalisation estimée, offre implicite et volume spot observé à la dernière clôture.",
+        "maxSupplySource": "https://hedera.com/blog/introducing-the-hedera-treasury-management-report/"
+      }
+    },
+    {
+      "name": "World Liberty Financial",
+      "symbol": "WLFI",
+      "image": null,
+      "market": {
+        "usd": 0.0171803968757374,
+        "eur": 0.0157157674357591,
+        "updatedAt": "2026-11-28T06:12:00Z",
+        "source": "Coin Metrics Community",
+        "url": "https://github.com/coinmetrics/product-docs/blob/master/docs/access-our-data/api/README.md",
+        "change1h": -26.501592218788673,
+        "change24h": -58.92056313029268,
+        "change7d": -60.9520566132422,
+        "change30d": -66.98303622631174,
+        "change1y": -89.46160784217474,
+        "change1hEur": -26.499904958569896,
+        "change24hEur": -58.74635859450594,
+        "change7dEur": null,
+        "change30dEur": null,
+        "change1yEur": null,
+        "marketCapUsd": 1142183154.533569,
+        "marketCapEur": 1044407747.9824272,
+        "volumeUsd": 30405739.772028,
+        "volumeEur": 27802887.894990545,
+        "circulatingSupply": 31662728758.000004,
+        "maxSupply": 100000000000,
+        "totalSupply": null,
+        "athUsd": null,
+        "athEur": null,
+        "athChangeUsd": null,
+        "athChangeEur": null,
+        "fullyDilutedValuationUsd": 1718039687.57374,
+        "fullyDilutedValuationEur": 1571576743.57591,
+        "dailyMetricsAt": "2026-11-27",
+        "notes": "Prix de référence à la minute. Variations longues comparées à la clôture UTC. Capitalisation estimée, offre implicite et volume spot observé à la dernière clôture.",
+        "maxSupplySource": "https://docs.worldlibertyfinancial.com/resources/faq"
+      }
+    },
+    {
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "image": null,
+      "market": {
+        "usd": 0.0567451949807765,
+        "eur": 0.0519076651060433,
+        "updatedAt": "2026-11-28T06:12:00Z",
+        "source": "Coin Metrics Community",
+        "url": "https://github.com/coinmetrics/product-docs/blob/master/docs/access-our-data/api/README.md",
+        "change1h": -0.37634388983978084,
+        "change24h": -2.046412466313996,
+        "change7d": 4.4188701065626335,
+        "change30d": -28.807787670902364,
+        "change1y": -62.841113589166994,
+        "change1hEur": -0.3740568874830874,
+        "change24hEur": -1.6310231488052218,
+        "change7dEur": null,
+        "change30dEur": null,
+        "change1yEur": null,
+        "marketCapUsd": 9033567638.10219,
+        "marketCapEur": 8260258432.028856,
+        "volumeUsd": 195064432.621753,
+        "volumeEur": 178366143.79867145,
+        "circulatingSupply": 156912432860.168,
+        "maxSupply": null,
+        "totalSupply": 156928962859.30807,
+        "athUsd": null,
+        "athEur": null,
+        "athChangeUsd": null,
+        "athChangeEur": null,
+        "fullyDilutedValuationUsd": null,
+        "fullyDilutedValuationEur": null,
+        "dailyMetricsAt": "2026-11-27",
+        "notes": "Prix de référence à la minute. Variations longues comparées à la clôture UTC. Capitalisation estimée, offre implicite et volume spot observé à la dernière clôture."
+      }
+    },
+    {
+      "name": "Cardano",
+      "symbol": "ADA",
+      "image": null,
+      "market": {
+        "usd": 0.14549,
+        "eur": 0.133086972365442,
+        "updatedAt": "2026-11-28T06:12:00Z",
+        "source": "Coin Metrics Community",
+        "url": "https://github.com/coinmetrics/product-docs/blob/master/docs/access-our-data/api/README.md",
+        "change1h": -0.5468589787408495,
+        "change24h": -4.499836665457457,
+        "change7d": 1.7600023490567551,
+        "change30d": -29.305591438235055,
+        "change1y": -66.43688722872831,
+        "change1hEur": -0.5445758908000253,
+        "change24hEur": -4.0948515223067306,
+        "change7dEur": null,
+        "change30dEur": null,
+        "change1yEur": null,
+        "marketCapUsd": 5563032231.83678,
+        "marketCapEur": 5086814616.504274,
+        "volumeUsd": 65537785.9920266,
+        "volumeEur": 59927491.6671652,
+        "circulatingSupply": 37585128018.49563,
+        "maxSupply": 45000000000,
+        "totalSupply": 37150801999.70775,
+        "athUsd": null,
+        "athEur": null,
+        "athChangeUsd": null,
+        "athChangeEur": null,
+        "fullyDilutedValuationUsd": 6547050000.0,
+        "fullyDilutedValuationEur": 5988913756.44489,
+        "dailyMetricsAt": "2026-11-27",
+        "notes": "Prix de référence à la minute. Variations longues comparées à la clôture UTC. Capitalisation estimée, offre implicite et volume spot observé à la dernière clôture.",
+        "maxSupplySource": "https://cardano.org/constitution/"
+      }
+    }
+  ],
+  "marketUpdatedAt": "2026-11-28T06:12:00Z",
+  "fx": {
+    "usdToEur": 0.9126585744273068,
+    "eurToUsd": 1.0957,
+    "updatedAt": "2026-11-27",
+    "source": "BCE",
+    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  "macro": [
+    {
+      "id": "fed-effr",
+      "label": "Taux effectif des Fed Funds",
+      "value": 3.88,
+      "unit": "%",
+      "updatedAt": "2026-11-25",
+      "asOf": "2026-11-25",
+      "source": "Federal Reserve Bank of New York",
+      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/30.json",
+      "metricId": "fedFunds",
+      "comparisonAt": "2026-10-28",
+      "comparisonValue": 3.88
+    },
+    {
+      "id": "fed-lower",
+      "label": "Borne basse cible des Fed Funds",
+      "value": 3.75,
+      "unit": "%",
+      "updatedAt": "2026-11-25",
+      "asOf": "2026-11-25",
+      "source": "Federal Reserve Bank of New York",
+      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/30.json"
+    },
+    {
+      "id": "fed-upper",
+      "label": "Borne haute cible des Fed Funds",
+      "value": 4.0,
+      "unit": "%",
+      "updatedAt": "2026-11-25",
+      "asOf": "2026-11-25",
+      "source": "Federal Reserve Bank of New York",
+      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/30.json"
+    },
+    {
+      "id": "us-pce",
+      "label": "Inflation américaine (PCE sur un an)",
+      "value": 3.8,
+      "unit": "%",
+      "updatedAt": "2026-10",
+      "asOf": "2026-10",
+      "source": "BEA",
+      "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
+    },
+    {
+      "id": "us-ten-year",
+      "label": "Rendement du Trésor américain à 10 ans",
+      "value": 4.94,
+      "unit": "%",
+      "updatedAt": "2026-11-27",
+      "asOf": "2026-11-27",
+      "source": "U.S. Treasury",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "metricId": "treasury10y",
+      "comparisonAt": "2026-10-30",
+      "comparisonValue": 4.94
+    },
+    {
+      "id": "us-cpi",
+      "label": "IPC américain (non désaisonnalisé)",
+      "value": 337.511,
+      "unit": "indice",
+      "updatedAt": "2026-10",
+      "asOf": "2026-10",
+      "source": "BLS",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0"
+    },
+    {
+      "id": "us-nfp",
+      "label": "Créations nettes d’emplois non agricoles (NFP)",
+      "value": 165.0,
+      "unit": "milliers",
+      "updatedAt": "2026-10",
+      "asOf": "2026-10",
+      "source": "BLS",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CES0000000001"
+    },
+    {
+      "id": "us-unemp",
+      "label": "Taux de chômage américain",
+      "value": 4.1,
+      "unit": "%",
+      "updatedAt": "2026-10",
+      "asOf": "2026-10",
+      "source": "BLS",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LNS14000000"
+    },
+    {
+      "id": "us-cpi-yoy",
+      "label": "Inflation américaine (IPC sur un an)",
+      "value": 3.738,
+      "unit": "%",
+      "updatedAt": "2026-09",
+      "asOf": "2026-09",
+      "source": "BLS",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0"
+    }
+  ],
+  "onchain": {
+    "ADA": [
+      {
+        "id": "transactions",
+        "label": "Transactions quotidiennes",
+        "value": 22209.0,
+        "unit": "transactions",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community",
+        "url": "https://docs.coinmetrics.io/getting-started",
+        "metricId": "transactions",
+        "comparisonAt": "2026-11-20",
+        "comparisonValue": 28494.0
+      },
+      {
+        "id": "active-addresses",
+        "label": "Adresses actives quotidiennes",
+        "value": 15977.0,
+        "unit": "adresses",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community",
+        "url": "https://docs.coinmetrics.io/getting-started",
+        "metricId": "activeAddresses",
+        "comparisonAt": "2026-11-20",
+        "comparisonValue": 15552.0
+      },
+      {
+        "id": "supply",
+        "label": "Offre existante sur la chaîne",
+        "value": 37150801999.70775,
+        "unit": "ADA",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community",
+        "url": "https://docs.coinmetrics.io/getting-started",
+        "metricId": "supply",
+        "comparisonAt": "2026-11-20",
+        "comparisonValue": 37143386412.70642
+      }
+    ],
+    "BTC": [
+      {
+        "id": "transactions",
+        "label": "Transactions quotidiennes",
+        "value": 550781.0,
+        "unit": "transactions",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community",
+        "url": "https://docs.coinmetrics.io/getting-started",
+        "metricId": "transactions",
+        "comparisonAt": "2026-11-20",
+        "comparisonValue": 550970.0
+      },
+      {
+        "id": "active-addresses",
+        "label": "Adresses actives quotidiennes",
+        "value": 696317.0,
+        "unit": "adresses",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community",
+        "url": "https://docs.coinmetrics.io/getting-started",
+        "metricId": "activeAddresses",
+        "comparisonAt": "2026-11-20",
+        "comparisonValue": 739586.0
+      },
+      {
+        "id": "supply",
+        "label": "Offre existante sur la chaîne",
+        "value": 20118222.97300393,
+        "unit": "BTC",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community",
+        "url": "https://docs.coinmetrics.io/getting-started",
+        "metricId": "supply",
+        "comparisonAt": "2026-11-20",
+        "comparisonValue": 20114894.8512518
+      }
+    ],
+    "DOGE": [
+      {
+        "id": "transactions",
+        "label": "Transactions quotidiennes",
+        "value": 26699.0,
+        "unit": "transactions",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community",
+        "url": "https://docs.coinmetrics.io/getting-started",
+        "metricId": "transactions",
+        "comparisonAt": "2026-11-20",
+        "comparisonValue": 27591.0
+      },
+      {
+        "id": "active-addresses",
+        "label": "Adresses actives quotidiennes",
+        "value": 65088.0,
+        "unit": "adresses",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community",
+        "url": "https://docs.coinmetrics.io/getting-started",
+        "metricId": "activeAddresses",
+        "comparisonAt": "2026-11-20",
+        "comparisonValue": 36935.0
+      },
+      {
+        "id": "supply",
+        "label": "Offre existante sur la chaîne",
+        "value": 156928962859.30807,
+        "unit": "DOGE",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community",
+        "url": "https://docs.coinmetrics.io/getting-started",
+        "metricId": "supply",
+        "comparisonAt": "2026-11-20",
+        "comparisonValue": 156833542860.16806
+      }
+    ],
+    "XRP": [
+      {
+        "id": "transactions",
+        "label": "Transactions quotidiennes",
+        "value": 2615332.0,
+        "unit": "transactions",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community",
+        "url": "https://docs.coinmetrics.io/getting-started",
+        "metricId": "transactions",
+        "comparisonAt": "2026-11-20",
+        "comparisonValue": 3602493.0
+      },
+      {
+        "id": "active-addresses",
+        "label": "Adresses actives quotidiennes",
+        "value": 54955.0,
+        "unit": "adresses",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community",
+        "url": "https://docs.coinmetrics.io/getting-started",
+        "metricId": "activeAddresses",
+        "comparisonAt": "2026-11-20",
+        "comparisonValue": 63359.0
+      },
+      {
+        "id": "supply",
+        "label": "Offre existante sur la chaîne",
+        "value": 99985467606.86696,
+        "unit": "XRP",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community",
+        "url": "https://docs.coinmetrics.io/getting-started",
+        "metricId": "supply",
+        "comparisonAt": "2026-11-20",
+        "comparisonValue": 99985475540.88548
+      }
+    ],
+    "HBAR": [
+      {
+        "id": "hbar-stake",
+        "label": "HBAR mis en jeu",
+        "value": 13469186605.0,
+        "unit": "HBAR",
+        "updatedAt": "2026-11-28T00:00:00+00:00",
+        "asOf": "2026-11-28T00:00:00+00:00",
+        "source": "Hedera Mirror Node",
+        "url": "https://mainnet-public.mirrornode.hedera.com/api/v1/network/stake"
+      }
+    ]
+  },
+  "tokenomics": {
+    "HBAR": [
+      {
+        "id": "hbar-released",
+        "label": "Offre HBAR libérée",
+        "value": 44327588163.56288,
+        "unit": "HBAR",
+        "updatedAt": "2026-11-28T05:01:10+00:00",
+        "asOf": "2026-11-28T05:01:10+00:00",
+        "source": "Hedera Mirror Node",
+        "url": "https://mainnet-public.mirrornode.hedera.com/api/v1/network/supply"
+      },
+      {
+        "id": "hbar-total",
+        "label": "Offre HBAR totale",
+        "value": 50000000000.0,
+        "unit": "HBAR",
+        "updatedAt": "2026-11-28T05:01:10+00:00",
+        "asOf": "2026-11-28T05:01:10+00:00",
+        "source": "Hedera Mirror Node",
+        "url": "https://mainnet-public.mirrornode.hedera.com/api/v1/network/supply"
+      },
+      {
+        "id": "estimated-circ",
+        "label": "Offre en circulation estimée",
+        "value": 44327594365.52021,
+        "unit": "HBAR",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community · calcul à partir de la capitalisation estimée",
+        "url": "https://docs.coinmetrics.io/getting-started"
+      },
+      {
+        "id": "maximum",
+        "label": "Offre maximale documentée",
+        "value": 50000000000,
+        "unit": "HBAR",
+        "updatedAt": "2026-11-28",
+        "asOf": "2026-11-28",
+        "source": "Hedera",
+        "url": "https://hedera.com/blog/introducing-the-hedera-treasury-management-report/"
+      }
+    ],
+    "BTC": [
+      {
+        "id": "estimated-circ",
+        "label": "Offre en circulation estimée",
+        "value": 20117865.0,
+        "unit": "BTC",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community · calcul à partir de la capitalisation estimée",
+        "url": "https://docs.coinmetrics.io/getting-started"
+      },
+      {
+        "id": "maximum",
+        "label": "Offre maximale documentée",
+        "value": 21000000,
+        "unit": "BTC",
+        "updatedAt": "2026-11-28",
+        "asOf": "2026-11-28",
+        "source": "Bitcoin.org",
+        "url": "https://bitcoin.org/en/faq"
+      }
+    ],
+    "XRP": [
+      {
+        "id": "estimated-circ",
+        "label": "Offre en circulation estimée",
+        "value": 63516606952.99999,
+        "unit": "XRP",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community · calcul à partir de la capitalisation estimée",
+        "url": "https://docs.coinmetrics.io/getting-started"
+      },
+      {
+        "id": "maximum",
+        "label": "Offre maximale documentée",
+        "value": 100000000000,
+        "unit": "XRP",
+        "updatedAt": "2026-11-28",
+        "asOf": "2026-11-28",
+        "source": "XRP Ledger",
+        "url": "https://xrpl.org/docs/introduction/what-is-xrp"
+      }
+    ],
+    "WLFI": [
+      {
+        "id": "estimated-circ",
+        "label": "Offre en circulation estimée",
+        "value": 31662728758.000004,
+        "unit": "WLFI",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community · calcul à partir de la capitalisation estimée",
+        "url": "https://docs.coinmetrics.io/getting-started"
+      },
+      {
+        "id": "maximum",
+        "label": "Offre maximale documentée",
+        "value": 100000000000,
+        "unit": "WLFI",
+        "updatedAt": "2026-11-28",
+        "asOf": "2026-11-28",
+        "source": "World Liberty Financial",
+        "url": "https://docs.worldlibertyfinancial.com/resources/faq"
+      },
+      {
+        "id": "wlfi-overhang",
+        "label": "Part de l’offre maximale hors circulation estimée",
+        "value": 68.337271242,
+        "unit": "%",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics et documentation WLFI · calcul Crypto Lab",
+        "url": "https://docs.worldlibertyfinancial.com/resources/faq"
+      },
+      {
+        "id": "wlfi-cashflows",
+        "label": "Droits économiques",
+        "value": "Le jeton ne donne pas droit aux revenus du protocole.",
+        "unit": null,
+        "updatedAt": "2026-11-28",
+        "asOf": "2026-11-28",
+        "source": "World Liberty Financial",
+        "url": "https://static.worldlibertyfinancial.com/docs/mica-whitepaper.pdf"
+      }
+    ],
+    "DOGE": [
+      {
+        "id": "estimated-circ",
+        "label": "Offre en circulation estimée",
+        "value": 156912432860.168,
+        "unit": "DOGE",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community · calcul à partir de la capitalisation estimée",
+        "url": "https://docs.coinmetrics.io/getting-started"
+      },
+      {
+        "id": "maximum",
+        "label": "Offre maximale",
+        "value": "Sans plafond cumulé",
+        "unit": null,
+        "updatedAt": "2026-11-28",
+        "asOf": "2026-11-28",
+        "source": "Dogecoin",
+        "url": "https://dogecoin.com/dogepedia/faq/putting-a-cap-on-dogecoin/"
+      }
+    ],
+    "ADA": [
+      {
+        "id": "estimated-circ",
+        "label": "Offre en circulation estimée",
+        "value": 37585128018.49563,
+        "unit": "ADA",
+        "updatedAt": "2026-11-27",
+        "asOf": "2026-11-27",
+        "source": "Coin Metrics Community · calcul à partir de la capitalisation estimée",
+        "url": "https://docs.coinmetrics.io/getting-started"
+      },
+      {
+        "id": "maximum",
+        "label": "Offre maximale documentée",
+        "value": 45000000000,
+        "unit": "ADA",
+        "updatedAt": "2026-11-28",
+        "asOf": "2026-11-28",
+        "source": "Cardano",
+        "url": "https://cardano.org/constitution/"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "emploi-2026-12-04",
+      "date": "2026-12-04",
+      "time": "2026-12-04T08:30:00-05:00",
+      "title": "Emploi américain · NFP et chômage",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Marché du travail et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "fomc-2026-12-09",
+      "date": "2026-12-09",
+      "time": null,
+      "title": "Réunion de politique monétaire de la Fed",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Taux américains et conditions financières.",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "hypothétique"
+    },
+    {
+      "id": "ipc-2026-12-10",
+      "date": "2026-12-10",
+      "time": "2026-12-10T08:30:00-05:00",
+      "title": "Inflation américaine · IPC",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "pce-2026-12-23",
+      "date": "2026-12-23",
+      "time": "2026-12-23T08:30:00-05:00",
+      "title": "Inflation américaine · PCE",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation suivie par la Réserve fédérale.",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/",
+      "status": "confirmé"
+    },
+    {
+      "id": "emploi-2027-01-08",
+      "date": "2027-01-08",
+      "time": "2027-01-08T08:30:00-05:00",
+      "title": "Emploi américain · NFP et chômage",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Marché du travail et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "ipc-2027-01-13",
+      "date": "2027-01-13",
+      "time": "2027-01-13T08:30:00-05:00",
+      "title": "Inflation américaine · IPC",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "fomc-2027-01-27",
+      "date": "2027-01-27",
+      "time": null,
+      "title": "Réunion de politique monétaire de la Fed",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Taux américains et conditions financières.",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "hypothétique"
+    },
+    {
+      "id": "pce-2027-01-28",
+      "date": "2027-01-28",
+      "time": "2027-01-28T08:30:00-05:00",
+      "title": "Inflation américaine · PCE",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation suivie par la Réserve fédérale.",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/next-year",
+      "status": "confirmé"
+    },
+    {
+      "id": "emploi-2027-02-05",
+      "date": "2027-02-05",
+      "time": "2027-02-05T08:30:00-05:00",
+      "title": "Emploi américain · NFP et chômage",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Marché du travail et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "ipc-2027-02-11",
+      "date": "2027-02-11",
+      "time": "2027-02-11T08:30:00-05:00",
+      "title": "Inflation américaine · IPC",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "pce-2027-02-25",
+      "date": "2027-02-25",
+      "time": "2027-02-25T08:30:00-05:00",
+      "title": "Inflation américaine · PCE",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation suivie par la Réserve fédérale.",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/next-year",
+      "status": "confirmé"
+    },
+    {
+      "id": "emploi-2027-03-05",
+      "date": "2027-03-05",
+      "time": "2027-03-05T08:30:00-05:00",
+      "title": "Emploi américain · NFP et chômage",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Marché du travail et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "ipc-2027-03-10",
+      "date": "2027-03-10",
+      "time": "2027-03-10T08:30:00-05:00",
+      "title": "Inflation américaine · IPC",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "fomc-2027-03-17",
+      "date": "2027-03-17",
+      "time": null,
+      "title": "Réunion de politique monétaire de la Fed",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Taux américains et conditions financières.",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "hypothétique"
+    },
+    {
+      "id": "pce-2027-03-31",
+      "date": "2027-03-31",
+      "time": "2027-03-31T08:30:00-04:00",
+      "title": "Inflation américaine · PCE",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation suivie par la Réserve fédérale.",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/next-year",
+      "status": "confirmé"
+    },
+    {
+      "id": "emploi-2027-04-02",
+      "date": "2027-04-02",
+      "time": "2027-04-02T08:30:00-04:00",
+      "title": "Emploi américain · NFP et chômage",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Marché du travail et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "ipc-2027-04-13",
+      "date": "2027-04-13",
+      "time": "2027-04-13T08:30:00-04:00",
+      "title": "Inflation américaine · IPC",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "fomc-2027-04-28",
+      "date": "2027-04-28",
+      "time": null,
+      "title": "Réunion de politique monétaire de la Fed",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Taux américains et conditions financières.",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "hypothétique"
+    },
+    {
+      "id": "pce-2027-04-29",
+      "date": "2027-04-29",
+      "time": "2027-04-29T08:30:00-04:00",
+      "title": "Inflation américaine · PCE",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation suivie par la Réserve fédérale.",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/next-year",
+      "status": "confirmé"
+    },
+    {
+      "id": "emploi-2027-05-07",
+      "date": "2027-05-07",
+      "time": "2027-05-07T08:30:00-04:00",
+      "title": "Emploi américain · NFP et chômage",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Marché du travail et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "ipc-2027-05-12",
+      "date": "2027-05-12",
+      "time": "2027-05-12T08:30:00-04:00",
+      "title": "Inflation américaine · IPC",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "pce-2027-05-27",
+      "date": "2027-05-27",
+      "time": "2027-05-27T08:30:00-04:00",
+      "title": "Inflation américaine · PCE",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation suivie par la Réserve fédérale.",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/next-year",
+      "status": "confirmé"
+    },
+    {
+      "id": "emploi-2027-06-04",
+      "date": "2027-06-04",
+      "time": "2027-06-04T08:30:00-04:00",
+      "title": "Emploi américain · NFP et chômage",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Marché du travail et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "fomc-2027-06-09",
+      "date": "2027-06-09",
+      "time": null,
+      "title": "Réunion de politique monétaire de la Fed",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Taux américains et conditions financières.",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "hypothétique"
+    },
+    {
+      "id": "ipc-2027-06-10",
+      "date": "2027-06-10",
+      "time": "2027-06-10T08:30:00-04:00",
+      "title": "Inflation américaine · IPC",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "pce-2027-06-25",
+      "date": "2027-06-25",
+      "time": "2027-06-25T08:30:00-04:00",
+      "title": "Inflation américaine · PCE",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation suivie par la Réserve fédérale.",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/next-year",
+      "status": "confirmé"
+    },
+    {
+      "id": "emploi-2027-07-02",
+      "date": "2027-07-02",
+      "time": "2027-07-02T08:30:00-04:00",
+      "title": "Emploi américain · NFP et chômage",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Marché du travail et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "ipc-2027-07-14",
+      "date": "2027-07-14",
+      "time": "2027-07-14T08:30:00-04:00",
+      "title": "Inflation américaine · IPC",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "fomc-2027-07-28",
+      "date": "2027-07-28",
+      "time": null,
+      "title": "Réunion de politique monétaire de la Fed",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Taux américains et conditions financières.",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "hypothétique"
+    },
+    {
+      "id": "pce-2027-07-29",
+      "date": "2027-07-29",
+      "time": "2027-07-29T08:30:00-04:00",
+      "title": "Inflation américaine · PCE",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation suivie par la Réserve fédérale.",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/next-year",
+      "status": "confirmé"
+    },
+    {
+      "id": "emploi-2027-08-06",
+      "date": "2027-08-06",
+      "time": "2027-08-06T08:30:00-04:00",
+      "title": "Emploi américain · NFP et chômage",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Marché du travail et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "ipc-2027-08-12",
+      "date": "2027-08-12",
+      "time": "2027-08-12T08:30:00-04:00",
+      "title": "Inflation américaine · IPC",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "pce-2027-08-25",
+      "date": "2027-08-25",
+      "time": "2027-08-25T08:30:00-04:00",
+      "title": "Inflation américaine · PCE",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation suivie par la Réserve fédérale.",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/next-year",
+      "status": "confirmé"
+    },
+    {
+      "id": "emploi-2027-09-03",
+      "date": "2027-09-03",
+      "time": "2027-09-03T08:30:00-04:00",
+      "title": "Emploi américain · NFP et chômage",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Marché du travail et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "ipc-2027-09-14",
+      "date": "2027-09-14",
+      "time": "2027-09-14T08:30:00-04:00",
+      "title": "Inflation américaine · IPC",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "fomc-2027-09-15",
+      "date": "2027-09-15",
+      "time": null,
+      "title": "Réunion de politique monétaire de la Fed",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Taux américains et conditions financières.",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "hypothétique"
+    },
+    {
+      "id": "pce-2027-09-30",
+      "date": "2027-09-30",
+      "time": "2027-09-30T08:30:00-04:00",
+      "title": "Inflation américaine · PCE",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation suivie par la Réserve fédérale.",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/next-year",
+      "status": "confirmé"
+    },
+    {
+      "id": "emploi-2027-10-08",
+      "date": "2027-10-08",
+      "time": "2027-10-08T08:30:00-04:00",
+      "title": "Emploi américain · NFP et chômage",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Marché du travail et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "ipc-2027-10-14",
+      "date": "2027-10-14",
+      "time": "2027-10-14T08:30:00-04:00",
+      "title": "Inflation américaine · IPC",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "fomc-2027-10-27",
+      "date": "2027-10-27",
+      "time": null,
+      "title": "Réunion de politique monétaire de la Fed",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Taux américains et conditions financières.",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "hypothétique"
+    },
+    {
+      "id": "pce-2027-10-28",
+      "date": "2027-10-28",
+      "time": "2027-10-28T08:30:00-04:00",
+      "title": "Inflation américaine · PCE",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation suivie par la Réserve fédérale.",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/next-year",
+      "status": "confirmé"
+    },
+    {
+      "id": "emploi-2027-11-05",
+      "date": "2027-11-05",
+      "time": "2027-11-05T08:30:00-04:00",
+      "title": "Emploi américain · NFP et chômage",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Marché du travail et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "ipc-2027-11-10",
+      "date": "2027-11-10",
+      "time": "2027-11-10T08:30:00-05:00",
+      "title": "Inflation américaine · IPC",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "fomc-2027-11-17",
+      "date": "2027-11-17",
+      "time": null,
+      "title": "Réunion de politique monétaire de la Fed",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Taux américains et conditions financières.",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "status": "hypothétique"
+    },
+    {
+      "id": "pce-2027-11-24",
+      "date": "2027-11-24",
+      "time": "2027-11-24T08:30:00-05:00",
+      "title": "Inflation américaine · PCE",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation suivie par la Réserve fédérale.",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/next-year",
+      "status": "confirmé"
+    },
+    {
+      "id": "emploi-2027-12-03",
+      "date": "2027-12-03",
+      "time": "2027-12-03T08:30:00-05:00",
+      "title": "Emploi américain · NFP et chômage",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Marché du travail et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "ipc-2027-12-10",
+      "date": "2027-12-10",
+      "time": "2027-12-10T08:30:00-05:00",
+      "title": "Inflation américaine · IPC",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation et anticipations de taux.",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "status": "confirmé"
+    },
+    {
+      "id": "pce-2027-12-22",
+      "date": "2027-12-22",
+      "time": "2027-12-22T08:30:00-05:00",
+      "title": "Inflation américaine · PCE",
+      "symbols": [
+        "BTC",
+        "XRP",
+        "HBAR",
+        "WLFI",
+        "DOGE",
+        "ADA"
+      ],
+      "importance": "Élevée",
+      "impact": "Inflation suivie par la Réserve fédérale.",
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule/next-year",
+      "status": "confirmé"
+    }
+  ],
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-28T06:12:13Z",
+  "sources": [
+    {
+      "label": "Coin Metrics Community",
+      "url": "https://docs.coinmetrics.io/getting-started",
+      "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "scope": "Marché, historique et on-chain"
+    },
+    {
+      "label": "CoinGecko",
+      "url": "https://www.coingecko.com/en/api",
+      "scope": "Affichage direct des cotations et données de marché"
+    },
+    {
+      "label": "Kraken",
+      "url": "https://docs.kraken.com/api-reference/market-data/get-ohlc-data",
+      "scope": "Affichage direct des bougies du marché au comptant USD"
+    },
+    {
+      "label": "BCE",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "scope": "Taux de change de référence"
+    },
+    {
+      "label": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "scope": "Calendrier FOMC"
+    },
+    {
+      "label": "Federal Reserve Bank of New York",
+      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/30.json",
+      "scope": "Taux et fourchette des Fed Funds"
+    },
+    {
+      "label": "Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/developers/",
+      "scope": "IPC, emploi et calendrier"
+    },
+    {
+      "label": "Bureau of Economic Analysis",
+      "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
+      "scope": "PCE et calendrier"
+    },
+    {
+      "label": "U.S. Treasury",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
+      "scope": "Rendement du Trésor américain à 10 ans"
+    },
+    {
+      "label": "Hedera Mirror Node",
+      "url": "https://mainnet-public.mirrornode.hedera.com/api/v1/network/stake",
+      "scope": "Staking et offre HBAR"
+    }
+  ],
+  "collection": {
+    "Coin Metrics · historique": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Coin Metrics · prix minute": {
+      "lastAttemptAt": "2026-11-28T06:12:13Z",
+      "month": "2026-11",
+      "requests": 4,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T06:12:13Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Coin Metrics · prix horaire": {
+      "lastAttemptAt": "2026-11-28T06:12:13Z",
+      "month": "2026-11",
+      "requests": 4,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T06:12:13Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "BCE · change": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Fed de New York · taux": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "BEA · PCE": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Trésor US · taux 10 ans": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "BLS · ipc": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "BLS · emploi": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "BLS · chomage": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Coin Metrics · on-chain": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Hedera · staking": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Hedera · offre": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "Fed · calendrier": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "BEA · calendrier courant": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "pauseUntil": null,
+      "error": null
+    },
+    "BEA · calendrier suivant": {
+      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "month": "2026-11",
+      "requests": 2,
+      "status": "ok",
+      "pauseUntil": null,
+      "error": null,
+      "lastSuccessAt": "2026-11-28T05:46:52Z"
+    },
+    "BLS · calendrier": {
+      "lastAttemptAt": "2026-11-28T05:42:40Z",
+      "month": "2026-11",
+      "requests": 1,
+      "status": "erreur",
+      "pauseUntil": "2026-11-29T04:42:40Z",
+      "error": "HTTP 403"
+    }
+  },
+  "fundamentals": {
+    "BTC": [
+      {
+        "id": "protocol",
+        "label": "Émission",
+        "value": "Le protocole divise périodiquement par deux la subvention des blocs.",
+        "unit": null,
+        "updatedAt": "2026-11-28",
+        "asOf": "2026-11-28",
+        "source": "Bitcoin.org",
+        "url": "https://bitcoin.org/en/faq"
+      }
+    ],
+    "XRP": [
+      {
+        "id": "protocol",
+        "label": "Utilité native",
+        "value": "XRP est l’actif natif du XRP Ledger. L’activité de Ripple et l’usage mesuré de XRP sont suivis séparément.",
+        "unit": null,
+        "updatedAt": "2026-11-28",
+        "asOf": "2026-11-28",
+        "source": "XRP Ledger",
+        "url": "https://xrpl.org/docs/introduction/what-is-xrp"
+      }
+    ],
+    "HBAR": [
+      {
+        "id": "protocol",
+        "label": "Offre et trésorerie",
+        "value": "Le Conseil publie les allocations et les libérations d’HBAR de la trésorerie.",
+        "unit": null,
+        "updatedAt": "2026-11-28",
+        "asOf": "2026-11-28",
+        "source": "Hedera",
+        "url": "https://hedera.com/blog/introducing-the-hedera-treasury-management-report/"
+      }
+    ],
+    "WLFI": [
+      {
+        "id": "protocol",
+        "label": "Gouvernance",
+        "value": "WLFI confère un droit de gouvernance. Le jeton USD1 est un actif distinct.",
+        "unit": null,
+        "updatedAt": "2026-11-28",
+        "asOf": "2026-11-28",
+        "source": "World Liberty Financial",
+        "url": "https://docs.worldlibertyfinancial.com/resources/faq"
+      }
+    ],
+    "DOGE": [
+      {
+        "id": "protocol",
+        "label": "Émission",
+        "value": "Les récompenses de minage maintiennent une émission de DOGE sans date de fin prévue.",
+        "unit": null,
+        "updatedAt": "2026-11-28",
+        "asOf": "2026-11-28",
+        "source": "Dogecoin",
+        "url": "https://dogecoin.com/dogepedia/faq/putting-a-cap-on-dogecoin/"
+      }
+    ],
+    "ADA": [
+      {
+        "id": "protocol",
+        "label": "Gouvernance",
+        "value": "La constitution de Cardano encadre la gouvernance sur la chaîne et la politique d’offre d’ADA.",
+        "unit": null,
+        "updatedAt": "2026-11-28",
+        "asOf": "2026-11-28",
+        "source": "Cardano",
+        "url": "https://cardano.org/constitution/"
+      }
+    ]
+  },
+  "alerts": [
+    {
+      "id": "WLFI-2026-11-28T06-baisse",
+      "date": "2026-11-28T06:12:00Z",
+      "symbol": "WLFI",
+      "severity": "vigilance",
+      "title": "WLFI · baisse rapide",
+      "detail": "-26.50 % en 1 h (seuil de 8 %)",
+      "source": "Coin Metrics Community",
+      "url": "https://github.com/coinmetrics/product-docs/blob/master/docs/access-our-data/api/README.md"
+    },
+    {
+      "id": "WLFI-2026-11-28T05-baisse",
+      "date": "2026-11-28T05:42:00Z",
+      "symbol": "WLFI",
+      "severity": "vigilance",
+      "title": "WLFI · baisse rapide",
+      "detail": "-27.16 % en 1 h (seuil de 8 %)",
+      "source": "Coin Metrics Community",
+      "url": "https://github.com/coinmetrics/product-docs/blob/master/docs/access-our-data/api/README.md"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-28T06:12:00Z",
+  "alerts": [
+    {
+      "id": "WLFI-2026-11-27-momentum",
+      "type": "momentum",
+      "title": "Variation du momentum",
+      "detail": "Variation du rendement à 14 jours d’au moins 8 points.",
+      "importance": "Modérée",
+      "symbol": "WLFI",
+      "date": "2026-11-27",
+      "source": "Coin Metrics Community",
+      "description": "Variation du rendement à 14 jours d’au moins 8 points."
+    },
+    {
+      "id": "regulatory-54a0cd58fe1a52fbac21",
+      "symbol": null,
+      "type": "regulatory",
+      "date": "2026-11-19",
+      "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
+      "description": "SEC",
+      "source": "SEC",
+      "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors"
+    },
+    {
+      "id": "regulatory-36acbc8f6316ece007d3",
+      "symbol": null,
+      "type": "regulatory",
+      "date": "2026-10-01",
+      "title": "SEC Proposal Would Address How Investment Advisers and Funds Can Custody Crypto Assets Under the Federal Securities Laws",
+      "description": "SEC",
+      "source": "SEC",
+      "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-100-sec-proposal-would-address-how-investment-advisers-funds-can-custody-crypto-assets-under-federal"
+    }
+  ]
+}
