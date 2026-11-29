@@ -1,38 +1,38 @@
 {
   "sources": {
     "Coin Metrics · historique": {
-      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "lastAttemptAt": "2026-11-29T05:43:21Z",
       "month": "2026-11",
-      "requests": 3,
+      "requests": 4,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "lastSuccessAt": "2026-11-29T05:43:21Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2026-11-29T05:10:48Z",
+      "lastAttemptAt": "2026-11-29T05:43:21Z",
       "month": "2026-11",
-      "requests": 45,
+      "requests": 46,
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T05:10:48Z",
+      "lastSuccessAt": "2026-11-29T05:43:21Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2026-11-29T05:10:48Z",
+      "lastAttemptAt": "2026-11-29T05:43:21Z",
       "month": "2026-11",
-      "requests": 45,
+      "requests": 46,
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T05:10:48Z",
+      "lastSuccessAt": "2026-11-29T05:43:21Z",
       "pauseUntil": null,
       "error": null
     },
     "BCE · change": {
-      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "lastAttemptAt": "2026-11-29T05:43:21Z",
       "month": "2026-11",
-      "requests": 3,
+      "requests": 4,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "lastSuccessAt": "2026-11-29T05:43:21Z",
       "pauseUntil": null,
       "error": null
     },
@@ -55,38 +55,38 @@
       "error": null
     },
     "Trésor US · taux 10 ans": {
-      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "lastAttemptAt": "2026-11-29T05:43:21Z",
       "month": "2026-11",
-      "requests": 3,
+      "requests": 4,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "lastSuccessAt": "2026-11-29T05:43:21Z",
       "pauseUntil": null,
       "error": null
     },
     "BLS · ipc": {
-      "lastAttemptAt": "2026-11-28T23:48:02Z",
+      "lastAttemptAt": "2026-11-29T05:43:21Z",
       "month": "2026-11",
-      "requests": 6,
+      "requests": 7,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T23:48:02Z",
+      "lastSuccessAt": "2026-11-29T05:43:21Z",
       "pauseUntil": null,
       "error": null
     },
     "BLS · emploi": {
-      "lastAttemptAt": "2026-11-28T23:48:02Z",
+      "lastAttemptAt": "2026-11-29T05:43:21Z",
       "month": "2026-11",
-      "requests": 6,
+      "requests": 7,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T23:48:02Z",
+      "lastSuccessAt": "2026-11-29T05:43:21Z",
       "pauseUntil": null,
       "error": null
     },
     "BLS · chomage": {
-      "lastAttemptAt": "2026-11-28T23:48:02Z",
+      "lastAttemptAt": "2026-11-29T05:43:21Z",
       "month": "2026-11",
-      "requests": 6,
+      "requests": 7,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T23:48:02Z",
+      "lastSuccessAt": "2026-11-29T05:43:21Z",
       "pauseUntil": null,
       "error": null
     },
@@ -109,48 +109,49 @@
       "error": null
     },
     "Hedera · offre": {
-      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "lastAttemptAt": "2026-11-29T05:43:21Z",
       "month": "2026-11",
-      "requests": 3,
+      "requests": 4,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "lastSuccessAt": "2026-11-29T05:43:21Z",
       "pauseUntil": null,
       "error": null
     },
     "Fed · calendrier": {
-      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "lastAttemptAt": "2026-11-29T05:43:21Z",
       "month": "2026-11",
-      "requests": 3,
+      "requests": 4,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "lastSuccessAt": "2026-11-29T05:43:21Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · calendrier courant": {
-      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "lastAttemptAt": "2026-11-29T05:43:21Z",
       "month": "2026-11",
-      "requests": 3,
+      "requests": 4,
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T05:46:52Z",
+      "lastSuccessAt": "2026-11-29T05:43:21Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · calendrier suivant": {
-      "lastAttemptAt": "2026-11-28T05:46:52Z",
+      "lastAttemptAt": "2026-11-29T05:43:21Z",
+      "month": "2026-11",
+      "requests": 3,
+      "status": "ok",
+      "pauseUntil": null,
+      "error": null,
+      "lastSuccessAt": "2026-11-29T05:43:21Z"
+    },
+    "BLS · calendrier": {
+      "lastAttemptAt": "2026-11-29T05:43:21Z",
       "month": "2026-11",
       "requests": 2,
       "status": "ok",
       "pauseUntil": null,
       "error": null,
-      "lastSuccessAt": "2026-11-28T05:46:52Z"
-    },
-    "BLS · calendrier": {
-      "lastAttemptAt": "2026-11-28T05:42:40Z",
-      "month": "2026-11",
-      "requests": 1,
-      "status": "erreur",
-      "pauseUntil": "2026-11-29T04:42:40Z",
-      "error": "HTTP 403"
+      "lastSuccessAt": "2026-11-29T05:43:21Z"
     }
   },
   "journal": [
@@ -165,13 +166,32 @@
       "detail": "HTTP 403"
     }
   ],
-  "updatedAt": "2026-11-29T05:10:48Z",
+  "updatedAt": "2026-11-29T05:43:21Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {
-        "id": "ipc-2026-12-10",
-        "date": "2026-12-10",
-        "time": "2026-12-10T08:30:00-05:00",
+        "id": "emploi-2025-01-10",
+        "date": "2025-01-10",
+        "time": "2025-01-10T08:30:00-05:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2025-01-15",
+        "date": "2025-01-15",
+        "time": "2025-01-15T08:30:00-05:00",
         "title": "Inflation américaine · IPC",
         "symbols": [
           "BTC",
@@ -188,9 +208,28 @@
         "status": "confirmé"
       },
       {
-        "id": "ipc-2027-01-13",
-        "date": "2027-01-13",
-        "time": "2027-01-13T08:30:00-05:00",
+        "id": "emploi-2025-02-07",
+        "date": "2025-02-07",
+        "time": "2025-02-07T08:30:00-05:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2025-02-12",
+        "date": "2025-02-12",
+        "time": "2025-02-12T08:30:00-05:00",
         "title": "Inflation américaine · IPC",
         "symbols": [
           "BTC",
@@ -207,9 +246,28 @@
         "status": "confirmé"
       },
       {
-        "id": "ipc-2027-02-11",
-        "date": "2027-02-11",
-        "time": "2027-02-11T08:30:00-05:00",
+        "id": "emploi-2025-03-07",
+        "date": "2025-03-07",
+        "time": "2025-03-07T08:30:00-05:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2025-03-12",
+        "date": "2025-03-12",
+        "time": "2025-03-12T08:30:00-04:00",
         "title": "Inflation américaine · IPC",
         "symbols": [
           "BTC",
@@ -226,9 +284,47 @@
         "status": "confirmé"
       },
       {
-        "id": "ipc-2027-03-10",
-        "date": "2027-03-10",
-        "time": "2027-03-10T08:30:00-05:00",
+        "id": "emploi-2025-03-20",
+        "date": "2025-03-20",
+        "time": "2025-03-20T10:00:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2025-04-04",
+        "date": "2025-04-04",
+        "time": "2025-04-04T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2025-04-10",
+        "date": "2025-04-10",
+        "time": "2025-04-10T08:30:00-04:00",
         "title": "Inflation américaine · IPC",
         "symbols": [
           "BTC",
@@ -245,9 +341,28 @@
         "status": "confirmé"
       },
       {
-        "id": "ipc-2027-04-13",
-        "date": "2027-04-13",
-        "time": "2027-04-13T08:30:00-04:00",
+        "id": "emploi-2025-05-02",
+        "date": "2025-05-02",
+        "time": "2025-05-02T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2025-05-13",
+        "date": "2025-05-13",
+        "time": "2025-05-13T08:30:00-04:00",
         "title": "Inflation américaine · IPC",
         "symbols": [
           "BTC",
@@ -264,9 +379,28 @@
         "status": "confirmé"
       },
       {
-        "id": "ipc-2027-05-12",
-        "date": "2027-05-12",
-        "time": "2027-05-12T08:30:00-04:00",
+        "id": "emploi-2025-06-06",
+        "date": "2025-06-06",
+        "time": "2025-06-06T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2025-06-11",
+        "date": "2025-06-11",
+        "time": "2025-06-11T08:30:00-04:00",
         "title": "Inflation américaine · IPC",
         "symbols": [
           "BTC",
@@ -283,9 +417,28 @@
         "status": "confirmé"
       },
       {
-        "id": "ipc-2027-06-10",
-        "date": "2027-06-10",
-        "time": "2027-06-10T08:30:00-04:00",
+        "id": "emploi-2025-07-03",
+        "date": "2025-07-03",
+        "time": "2025-07-03T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2025-07-15",
+        "date": "2025-07-15",
+        "time": "2025-07-15T08:30:00-04:00",
         "title": "Inflation américaine · IPC",
         "symbols": [
           "BTC",
@@ -302,9 +455,28 @@
         "status": "confirmé"
       },
       {
-        "id": "ipc-2027-07-14",
-        "date": "2027-07-14",
-        "time": "2027-07-14T08:30:00-04:00",
+        "id": "emploi-2025-08-01",
+        "date": "2025-08-01",
+        "time": "2025-08-01T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2025-08-12",
+        "date": "2025-08-12",
+        "time": "2025-08-12T08:30:00-04:00",
         "title": "Inflation américaine · IPC",
         "symbols": [
           "BTC",
@@ -321,9 +493,28 @@
         "status": "confirmé"
       },
       {
-        "id": "ipc-2027-08-12",
-        "date": "2027-08-12",
-        "time": "2027-08-12T08:30:00-04:00",
+        "id": "emploi-2025-09-05",
+        "date": "2025-09-05",
+        "time": "2025-09-05T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2025-09-11",
+        "date": "2025-09-11",
+        "time": "2025-09-11T08:30:00-04:00",
         "title": "Inflation américaine · IPC",
         "symbols": [
           "BTC",
@@ -340,9 +531,9 @@
         "status": "confirmé"
       },
       {
-        "id": "ipc-2027-09-14",
-        "date": "2027-09-14",
-        "time": "2027-09-14T08:30:00-04:00",
+        "id": "ipc-2025-10-24",
+        "date": "2025-10-24",
+        "time": "2025-10-24T08:30:00-04:00",
         "title": "Inflation américaine · IPC",
         "symbols": [
           "BTC",
@@ -359,9 +550,47 @@
         "status": "confirmé"
       },
       {
-        "id": "ipc-2027-10-14",
-        "date": "2027-10-14",
-        "time": "2027-10-14T08:30:00-04:00",
+        "id": "emploi-2025-11-20",
+        "date": "2025-11-20",
+        "time": "2025-11-20T08:30:00-05:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2025-12-16",
+        "date": "2025-12-16",
+        "time": "2025-12-16T08:30:00-05:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2025-12-18",
+        "date": "2025-12-18",
+        "time": "2025-12-18T08:30:00-05:00",
         "title": "Inflation américaine · IPC",
         "symbols": [
           "BTC",
@@ -378,9 +607,28 @@
         "status": "confirmé"
       },
       {
-        "id": "ipc-2027-11-10",
-        "date": "2027-11-10",
-        "time": "2027-11-10T08:30:00-05:00",
+        "id": "emploi-2026-01-09",
+        "date": "2026-01-09",
+        "time": "2026-01-09T08:30:00-05:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2026-01-13",
+        "date": "2026-01-13",
+        "time": "2026-01-13T08:30:00-05:00",
         "title": "Inflation américaine · IPC",
         "symbols": [
           "BTC",
@@ -397,9 +645,389 @@
         "status": "confirmé"
       },
       {
-        "id": "ipc-2027-12-10",
-        "date": "2027-12-10",
-        "time": "2027-12-10T08:30:00-05:00",
+        "id": "emploi-2026-02-11",
+        "date": "2026-02-11",
+        "time": "2026-02-11T08:30:00-05:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2026-02-13",
+        "date": "2026-02-13",
+        "time": "2026-02-13T08:30:00-05:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2026-03-06",
+        "date": "2026-03-06",
+        "time": "2026-03-06T08:30:00-05:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2026-03-11",
+        "date": "2026-03-11",
+        "time": "2026-03-11T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2026-04-03",
+        "date": "2026-04-03",
+        "time": "2026-04-03T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2026-04-10",
+        "date": "2026-04-10",
+        "time": "2026-04-10T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2026-04-28",
+        "date": "2026-04-28",
+        "time": "2026-04-28T10:00:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2026-05-08",
+        "date": "2026-05-08",
+        "time": "2026-05-08T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2026-05-12",
+        "date": "2026-05-12",
+        "time": "2026-05-12T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2026-06-05",
+        "date": "2026-06-05",
+        "time": "2026-06-05T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2026-06-10",
+        "date": "2026-06-10",
+        "time": "2026-06-10T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2026-07-02",
+        "date": "2026-07-02",
+        "time": "2026-07-02T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2026-07-14",
+        "date": "2026-07-14",
+        "time": "2026-07-14T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2026-08-07",
+        "date": "2026-08-07",
+        "time": "2026-08-07T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2026-08-12",
+        "date": "2026-08-12",
+        "time": "2026-08-12T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2026-09-04",
+        "date": "2026-09-04",
+        "time": "2026-09-04T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2026-09-11",
+        "date": "2026-09-11",
+        "time": "2026-09-11T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2026-10-02",
+        "date": "2026-10-02",
+        "time": "2026-10-02T08:30:00-04:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2026-10-14",
+        "date": "2026-10-14",
+        "time": "2026-10-14T08:30:00-04:00",
+        "title": "Inflation américaine · IPC",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "emploi-2026-11-06",
+        "date": "2026-11-06",
+        "time": "2026-11-06T08:30:00-05:00",
+        "title": "Emploi américain · NFP et chômage",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Marché du travail et anticipations de taux.",
+        "source": "BLS",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "status": "confirmé"
+      },
+      {
+        "id": "ipc-2026-11-10",
+        "date": "2026-11-10",
+        "time": "2026-11-10T08:30:00-05:00",
         "title": "Inflation américaine · IPC",
         "symbols": [
           "BTC",
@@ -435,10 +1063,10 @@
         "status": "confirmé"
       },
       {
-        "id": "emploi-2027-01-08",
-        "date": "2027-01-08",
-        "time": "2027-01-08T08:30:00-05:00",
-        "title": "Emploi américain · NFP et chômage",
+        "id": "ipc-2026-12-10",
+        "date": "2026-12-10",
+        "time": "2026-12-10T08:30:00-05:00",
+        "title": "Inflation américaine · IPC",
         "symbols": [
           "BTC",
           "XRP",
@@ -448,218 +1076,9 @@
           "ADA"
         ],
         "importance": "Élevée",
-        "impact": "Marché du travail et anticipations de taux.",
+        "impact": "Inflation et anticipations de taux.",
         "source": "BLS",
-        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-        "status": "confirmé"
-      },
-      {
-        "id": "emploi-2027-02-05",
-        "date": "2027-02-05",
-        "time": "2027-02-05T08:30:00-05:00",
-        "title": "Emploi américain · NFP et chômage",
-        "symbols": [
-          "BTC",
-          "XRP",
-          "HBAR",
-          "WLFI",
-          "DOGE",
-          "ADA"
-        ],
-        "importance": "Élevée",
-        "impact": "Marché du travail et anticipations de taux.",
-        "source": "BLS",
-        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-        "status": "confirmé"
-      },
-      {
-        "id": "emploi-2027-03-05",
-        "date": "2027-03-05",
-        "time": "2027-03-05T08:30:00-05:00",
-        "title": "Emploi américain · NFP et chômage",
-        "symbols": [
-          "BTC",
-          "XRP",
-          "HBAR",
-          "WLFI",
-          "DOGE",
-          "ADA"
-        ],
-        "importance": "Élevée",
-        "impact": "Marché du travail et anticipations de taux.",
-        "source": "BLS",
-        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-        "status": "confirmé"
-      },
-      {
-        "id": "emploi-2027-04-02",
-        "date": "2027-04-02",
-        "time": "2027-04-02T08:30:00-04:00",
-        "title": "Emploi américain · NFP et chômage",
-        "symbols": [
-          "BTC",
-          "XRP",
-          "HBAR",
-          "WLFI",
-          "DOGE",
-          "ADA"
-        ],
-        "importance": "Élevée",
-        "impact": "Marché du travail et anticipations de taux.",
-        "source": "BLS",
-        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-        "status": "confirmé"
-      },
-      {
-        "id": "emploi-2027-05-07",
-        "date": "2027-05-07",
-        "time": "2027-05-07T08:30:00-04:00",
-        "title": "Emploi américain · NFP et chômage",
-        "symbols": [
-          "BTC",
-          "XRP",
-          "HBAR",
-          "WLFI",
-          "DOGE",
-          "ADA"
-        ],
-        "importance": "Élevée",
-        "impact": "Marché du travail et anticipations de taux.",
-        "source": "BLS",
-        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-        "status": "confirmé"
-      },
-      {
-        "id": "emploi-2027-06-04",
-        "date": "2027-06-04",
-        "time": "2027-06-04T08:30:00-04:00",
-        "title": "Emploi américain · NFP et chômage",
-        "symbols": [
-          "BTC",
-          "XRP",
-          "HBAR",
-          "WLFI",
-          "DOGE",
-          "ADA"
-        ],
-        "importance": "Élevée",
-        "impact": "Marché du travail et anticipations de taux.",
-        "source": "BLS",
-        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-        "status": "confirmé"
-      },
-      {
-        "id": "emploi-2027-07-02",
-        "date": "2027-07-02",
-        "time": "2027-07-02T08:30:00-04:00",
-        "title": "Emploi américain · NFP et chômage",
-        "symbols": [
-          "BTC",
-          "XRP",
-          "HBAR",
-          "WLFI",
-          "DOGE",
-          "ADA"
-        ],
-        "importance": "Élevée",
-        "impact": "Marché du travail et anticipations de taux.",
-        "source": "BLS",
-        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-        "status": "confirmé"
-      },
-      {
-        "id": "emploi-2027-08-06",
-        "date": "2027-08-06",
-        "time": "2027-08-06T08:30:00-04:00",
-        "title": "Emploi américain · NFP et chômage",
-        "symbols": [
-          "BTC",
-          "XRP",
-          "HBAR",
-          "WLFI",
-          "DOGE",
-          "ADA"
-        ],
-        "importance": "Élevée",
-        "impact": "Marché du travail et anticipations de taux.",
-        "source": "BLS",
-        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-        "status": "confirmé"
-      },
-      {
-        "id": "emploi-2027-09-03",
-        "date": "2027-09-03",
-        "time": "2027-09-03T08:30:00-04:00",
-        "title": "Emploi américain · NFP et chômage",
-        "symbols": [
-          "BTC",
-          "XRP",
-          "HBAR",
-          "WLFI",
-          "DOGE",
-          "ADA"
-        ],
-        "importance": "Élevée",
-        "impact": "Marché du travail et anticipations de taux.",
-        "source": "BLS",
-        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-        "status": "confirmé"
-      },
-      {
-        "id": "emploi-2027-10-08",
-        "date": "2027-10-08",
-        "time": "2027-10-08T08:30:00-04:00",
-        "title": "Emploi américain · NFP et chômage",
-        "symbols": [
-          "BTC",
-          "XRP",
-          "HBAR",
-          "WLFI",
-          "DOGE",
-          "ADA"
-        ],
-        "importance": "Élevée",
-        "impact": "Marché du travail et anticipations de taux.",
-        "source": "BLS",
-        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-        "status": "confirmé"
-      },
-      {
-        "id": "emploi-2027-11-05",
-        "date": "2027-11-05",
-        "time": "2027-11-05T08:30:00-04:00",
-        "title": "Emploi américain · NFP et chômage",
-        "symbols": [
-          "BTC",
-          "XRP",
-          "HBAR",
-          "WLFI",
-          "DOGE",
-          "ADA"
-        ],
-        "importance": "Élevée",
-        "impact": "Marché du travail et anticipations de taux.",
-        "source": "BLS",
-        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-        "status": "confirmé"
-      },
-      {
-        "id": "emploi-2027-12-03",
-        "date": "2027-12-03",
-        "time": "2027-12-03T08:30:00-05:00",
-        "title": "Emploi américain · NFP et chômage",
-        "symbols": [
-          "BTC",
-          "XRP",
-          "HBAR",
-          "WLFI",
-          "DOGE",
-          "ADA"
-        ],
-        "importance": "Élevée",
-        "impact": "Marché du travail et anticipations de taux.",
-        "source": "BLS",
-        "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
         "status": "confirmé"
       }
     ],
