@@ -10,20 +10,20 @@
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2026-12-01T10:21:32Z",
+      "lastAttemptAt": "2026-12-01T12:19:07Z",
       "month": "2026-12",
-      "requests": 9,
+      "requests": 10,
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T10:21:32Z",
+      "lastSuccessAt": "2026-12-01T12:19:07Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2026-12-01T10:21:32Z",
+      "lastAttemptAt": "2026-12-01T12:19:07Z",
       "month": "2026-12",
-      "requests": 9,
+      "requests": 10,
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T10:21:32Z",
+      "lastSuccessAt": "2026-12-01T12:19:07Z",
       "pauseUntil": null,
       "error": null
     },
@@ -37,20 +37,20 @@
       "error": null
     },
     "Fed de New York · taux": {
-      "lastAttemptAt": "2026-12-01T09:46:50Z",
+      "lastAttemptAt": "2026-12-01T12:19:07Z",
       "month": "2026-12",
-      "requests": 8,
+      "requests": 9,
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T09:46:50Z",
+      "lastSuccessAt": "2026-12-01T12:19:07Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · PCE": {
-      "lastAttemptAt": "2026-12-01T09:46:50Z",
+      "lastAttemptAt": "2026-12-01T12:19:07Z",
       "month": "2026-12",
-      "requests": 8,
+      "requests": 9,
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T09:46:50Z",
+      "lastSuccessAt": "2026-12-01T12:19:07Z",
       "pauseUntil": null,
       "error": null
     },
@@ -91,20 +91,20 @@
       "error": null
     },
     "Coin Metrics · on-chain": {
-      "lastAttemptAt": "2026-12-01T07:48:26Z",
+      "lastAttemptAt": "2026-12-01T12:19:07Z",
       "month": "2026-12",
-      "requests": 2,
+      "requests": 3,
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T07:48:26Z",
+      "lastSuccessAt": "2026-12-01T12:19:07Z",
       "pauseUntil": null,
       "error": null
     },
     "Hedera · staking": {
-      "lastAttemptAt": "2026-12-01T07:48:26Z",
+      "lastAttemptAt": "2026-12-01T12:19:07Z",
       "month": "2026-12",
-      "requests": 2,
+      "requests": 3,
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T07:48:26Z",
+      "lastSuccessAt": "2026-12-01T12:19:07Z",
       "pauseUntil": null,
       "error": null
     },
@@ -166,7 +166,7 @@
       "detail": "HTTP 403"
     }
   ],
-  "updatedAt": "2026-12-01T10:21:32Z",
+  "updatedAt": "2026-12-01T12:19:07Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {
