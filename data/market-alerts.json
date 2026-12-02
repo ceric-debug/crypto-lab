@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T05:53:00Z",
+  "updatedAt": "2026-12-02T08:29:00Z",
   "alerts": [
+    {
+      "id": "WLFI-2026-12-01-volume",
+      "type": "volume",
+      "title": "Hausse du volume",
+      "detail": "Volume au moins deux fois supérieur à la moyenne des 20 observations précédentes.",
+      "importance": "Modérée",
+      "symbol": "WLFI",
+      "date": "2026-12-01",
+      "source": "Coin Metrics Community",
+      "description": "Volume au moins deux fois supérieur à la moyenne des 20 observations précédentes."
+    },
     {
       "id": "WLFI-2026-11-30-volume",
       "type": "volume",
