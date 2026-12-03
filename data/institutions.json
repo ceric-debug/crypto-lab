@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T02:25:31Z",
+  "generatedAt": "2026-12-03T05:14:41Z",
   "records": [
     {
       "id": "ark-2025-btc-2030-bear",
@@ -619,12 +619,25 @@
   ],
   "publications": [
     {
+      "id": "fb11839f42323a1a1026",
+      "institution": "Hiero",
+      "title": "xts-pass-1796273426",
+      "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/xts-pass-1796273426",
+      "publishedAt": "2026-12-03",
+      "checkedAt": "2026-12-03T05:14:41Z",
+      "symbols": [
+        "HBAR"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
       "id": "f872337407a6fb928dd9",
       "institution": "Hiero",
       "title": "xts-pass-1796264078",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/xts-pass-1796264078",
       "publishedAt": "2026-12-03",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "HBAR"
       ],
@@ -637,7 +650,7 @@
       "title": "build-00439",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00439",
       "publishedAt": "2026-12-03",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "HBAR"
       ],
@@ -650,7 +663,7 @@
       "title": "xts-candidate",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/xts-candidate",
       "publishedAt": "2026-12-03",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "HBAR"
       ],
@@ -676,7 +689,7 @@
       "title": "sdpt-pass-00438",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdpt-pass-00438",
       "publishedAt": "2026-12-02",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "HBAR"
       ],
@@ -702,7 +715,7 @@
       "title": "build-00438",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00438",
       "publishedAt": "2026-12-02",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "HBAR"
       ],
@@ -715,7 +728,7 @@
       "title": "sdlt-pass-00438",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdlt-pass-00438",
       "publishedAt": "2026-12-02",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "HBAR"
       ],
@@ -780,7 +793,7 @@
       "title": "build-00437",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00437",
       "publishedAt": "2026-12-01",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "HBAR"
       ],
@@ -858,7 +871,7 @@
       "title": "sdlt-pass-00436",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdlt-pass-00436",
       "publishedAt": "2026-11-28",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "HBAR"
       ],
@@ -871,7 +884,7 @@
       "title": "sdpt-pass-00436",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdpt-pass-00436",
       "publishedAt": "2026-11-28",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "HBAR"
       ],
@@ -1040,7 +1053,7 @@
       "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
       "publishedAt": "2026-11-19",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -1259,7 +1272,7 @@
       "title": "SEC Proposal Would Address How Investment Advisers and Funds Can Custody Crypto Assets Under the Federal Securities Laws",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-100-sec-proposal-would-address-how-investment-advisers-funds-can-custody-crypto-assets-under-federal",
       "publishedAt": "2026-10-01",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -1504,7 +1517,7 @@
       "title": "Bitcoin’s Most Under-Explored Use Cases",
       "sourceUrl": "https://ark-invest.com/podcast/bitcoin-brainstorm-04-bitcoins-most-under-explored-use-cases/",
       "publishedAt": "2023-11-02",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "BTC"
       ],
@@ -1517,7 +1530,7 @@
       "title": "Tesla Earnings and Bitcoin | The Brainstorm EP 20",
       "sourceUrl": "https://ark-invest.com/podcast/the-brainstorm-ep-20/",
       "publishedAt": "2023-10-24",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "BTC"
       ],
@@ -1530,7 +1543,7 @@
       "title": "Back to Basics: Debunking Some of Bitcoin’s Biggest Misconceptions",
       "sourceUrl": "https://ark-invest.com/podcast/bitcoin-brainstorm-03-back-to-basics-debunking-some-of-bitcoins-biggest-misconceptions/",
       "publishedAt": "2023-10-12",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "BTC"
       ],
@@ -1543,7 +1556,7 @@
       "title": "Why Bitcoin is the Currency for AI",
       "sourceUrl": "https://ark-invest.com/podcast/bitcoin-brainstorm-02-why-bitcoin-is-the-currency-for-ai/",
       "publishedAt": "2023-09-07",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "BTC"
       ],
@@ -1556,7 +1569,7 @@
       "title": "Bitcoin and the Hunt for AI Computing | The Brainstorm EP 09",
       "sourceUrl": "https://ark-invest.com/podcast/the-brainstorm-pod-ep-9/",
       "publishedAt": "2023-08-08",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "BTC"
       ],
@@ -1569,7 +1582,7 @@
       "title": "Building and Scaling: a Bitcoin Conversation",
       "sourceUrl": "https://ark-invest.com/podcast/bitcoin-brainstorm-01-building-and-scaling-a-bitcoin-conversation/",
       "publishedAt": "2023-08-03",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "BTC"
       ],
@@ -1582,7 +1595,7 @@
       "title": "Big Ideas Monday Mini: Bitcoin",
       "sourceUrl": "https://ark-invest.com/podcast/big-ideas-monday-mini-bitcoin/",
       "publishedAt": "2023-07-31",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "BTC"
       ],
@@ -1595,7 +1608,7 @@
       "title": "Bitcoin and the History of Money with Cathie Wood, Ophelia Snyder and Art Laffer",
       "sourceUrl": "https://ark-invest.com/podcast/bitcoin-and-the-history-of-money/",
       "publishedAt": "2023-07-20",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "BTC"
       ],
@@ -1608,7 +1621,7 @@
       "title": "Big Ideas Monday Mini: Public Blockchains",
       "sourceUrl": "https://ark-invest.com/podcast/big-ideas-monday-mini-public-blockchains/",
       "publishedAt": "2023-07-17",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "BTC"
       ],
@@ -1621,7 +1634,7 @@
       "title": "AI Certainty Clashes With Economic Uncertainty with Cathie Wood",
       "sourceUrl": "https://ark-invest.com/podcast/ai-certainty-clashes-with-economic-uncertainty/",
       "publishedAt": "2023-07-13",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "BTC"
       ],
@@ -1634,7 +1647,7 @@
       "title": "Crypto has been Thriving Amidst A Regional Banking Crisis and Regulatory Uncertainty: A Deep Dive",
       "sourceUrl": "https://ark-invest.com/podcast/ark-crypto-brainstorm-02/",
       "publishedAt": "2023-04-13",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "BTC"
       ],
@@ -1647,7 +1660,7 @@
       "title": "Could Bitcoin’s Price Reach $1,000,000? With Balaji Srinivasan and Cathie Wood",
       "sourceUrl": "https://ark-invest.com/podcast/could-bitcoins-price-reach-1-million/",
       "publishedAt": "2023-04-06",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "symbols": [
         "BTC"
       ],
@@ -1808,10 +1821,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "\"bd2d59dbd855b2bd25de16b4597828e6\"",
-      "lastModified": "Thu, 03 Dec 2026 00:59:25 GMT",
-      "checkedAt": "2026-12-03T02:25:31Z",
-      "lastSuccess": "2026-12-03T02:25:31Z"
+      "etag": "\"9f381bdd736448117d7820bca3f78441\"",
+      "lastModified": "Thu, 03 Dec 2026 04:01:52 GMT",
+      "checkedAt": "2026-12-03T05:14:41Z",
+      "lastSuccess": "2026-12-03T05:14:41Z"
     },
     {
       "id": "vaneck-rss",
@@ -1822,10 +1835,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "checkedAt": "2026-12-03T02:25:31Z",
+      "checkedAt": "2026-12-03T05:14:41Z",
       "etag": "\"cf3c354400f6de9edc1280b4ca1d3813\"",
       "lastModified": "Tue, 24 Nov 2026 16:25:35 GMT",
-      "lastSuccess": "2026-12-03T02:25:31Z"
+      "lastSuccess": "2026-12-03T05:14:41Z"
     },
     {
       "id": "sec",
@@ -1841,10 +1854,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "\"1796260146\"",
-      "lastModified": "Thu, 03 Dec 2026 01:09:06 GMT",
-      "checkedAt": "2026-12-03T02:25:31Z",
-      "lastSuccess": "2026-12-03T02:25:31Z"
+      "etag": "\"1796270061\"",
+      "lastModified": "Thu, 03 Dec 2026 03:54:21 GMT",
+      "checkedAt": "2026-12-03T05:14:41Z",
+      "lastSuccess": "2026-12-03T05:14:41Z"
     },
     {
       "id": "bitcoin-core",
@@ -1857,8 +1870,8 @@
       "mode": "rss",
       "etag": "W/\"42bb17a3f21246debde4a46aaf63f9f7\"",
       "lastModified": null,
-      "checkedAt": "2026-12-03T02:25:31Z",
-      "lastSuccess": "2026-12-03T02:25:31Z"
+      "checkedAt": "2026-12-03T05:14:41Z",
+      "lastSuccess": "2026-12-03T05:14:41Z"
     },
     {
       "id": "rippled",
@@ -1871,8 +1884,8 @@
       "mode": "rss",
       "etag": "W/\"bee67dea78ea58f53ef6e6aa24675afc\"",
       "lastModified": null,
-      "checkedAt": "2026-12-03T02:25:31Z",
-      "lastSuccess": "2026-12-03T02:25:31Z"
+      "checkedAt": "2026-12-03T05:14:41Z",
+      "lastSuccess": "2026-12-03T05:14:41Z"
     },
     {
       "id": "hiero",
@@ -1883,10 +1896,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "W/\"0a33ea8afee9bee464d7edf0188b44e8\"",
+      "etag": "W/\"294765db16916c620a870d478005f8f2\"",
       "lastModified": null,
-      "checkedAt": "2026-12-03T02:25:31Z",
-      "lastSuccess": "2026-12-03T02:25:31Z"
+      "checkedAt": "2026-12-03T05:14:41Z",
+      "lastSuccess": "2026-12-03T05:14:41Z"
     },
     {
       "id": "dogecoin-core",
@@ -1899,8 +1912,8 @@
       "mode": "rss",
       "etag": "W/\"88ee917bab02c2c094de49f0d7a61f2b\"",
       "lastModified": null,
-      "checkedAt": "2026-12-03T02:25:31Z",
-      "lastSuccess": "2026-12-03T02:25:31Z"
+      "checkedAt": "2026-12-03T05:14:41Z",
+      "lastSuccess": "2026-12-03T05:14:41Z"
     },
     {
       "id": "cardano-node",
@@ -1913,8 +1926,8 @@
       "mode": "rss",
       "etag": "W/\"4968304b2f988cfebf04042da2de75e6\"",
       "lastModified": null,
-      "checkedAt": "2026-12-03T02:25:31Z",
-      "lastSuccess": "2026-12-03T02:25:31Z"
+      "checkedAt": "2026-12-03T05:14:41Z",
+      "lastSuccess": "2026-12-03T05:14:41Z"
     },
     {
       "id": "standard-chartered",
