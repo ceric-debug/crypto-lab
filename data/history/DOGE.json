@@ -5,7 +5,7 @@
   "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
   "frequency": "1d",
   "currency": "USD",
-  "updatedAt": "2026-12-02T08:29:36Z",
+  "updatedAt": "2026-12-03T08:34:49Z",
   "points": [
     {
       "date": "2024-11-08",
@@ -8230,7 +8230,7 @@
       "high": null,
       "low": null,
       "close": 0.0558506154984566,
-      "closeEur": 0.0509063421584912,
+      "closeEur": null,
       "volume": 178483422.051196,
       "marketCap": 8762223386.313095,
       "totalSupply": 156901572860.16806
@@ -8300,6 +8300,17 @@
       "volume": 178023271.335438,
       "marketCap": 9219920816.17134,
       "totalSupply": 156983522859.06805
+    },
+    {
+      "date": "2026-12-02",
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": 0.0577230307931388,
+      "closeEur": 0.0532482961659535,
+      "volume": 131379295.846628,
+      "marketCap": 9061363847.86223,
+      "totalSupply": 156997142859.06805
     }
   ]
 }
