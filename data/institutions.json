@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:57:05Z",
+  "generatedAt": "2026-12-04T22:59:11Z",
   "records": [
     {
       "id": "ark-2025-btc-2030-bear",
@@ -658,6 +658,19 @@
       "status": "verified"
     },
     {
+      "id": "5ee2f77675ee65122b92",
+      "institution": "XRP Ledger Foundation",
+      "title": "3.5.0",
+      "sourceUrl": "https://github.com/XRPLF/rippled/releases/tag/3.5.0",
+      "publishedAt": "2026-12-04",
+      "checkedAt": "2026-12-04T22:59:11Z",
+      "symbols": [
+        "XRP"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
       "id": "5db5612fbb1a640d3aa5",
       "institution": "Hiero",
       "title": "xts-pass-1796350688",
@@ -744,19 +757,6 @@
       "checkedAt": "2026-12-03T23:53:08Z",
       "symbols": [
         "HBAR"
-      ],
-      "category": "protocol",
-      "status": "verified"
-    },
-    {
-      "id": "5ee2f77675ee65122b92",
-      "institution": "XRP Ledger Foundation",
-      "title": "3.5.0",
-      "sourceUrl": "https://github.com/XRPLF/rippled/releases/tag/3.5.0",
-      "publishedAt": "2026-12-03",
-      "checkedAt": "2026-12-04T19:14:23Z",
-      "symbols": [
-        "XRP"
       ],
       "category": "protocol",
       "status": "verified"
@@ -1183,7 +1183,7 @@
       "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
       "publishedAt": "2026-11-19",
-      "checkedAt": "2026-12-04T21:57:05Z",
+      "checkedAt": "2026-12-04T22:59:11Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -1220,7 +1220,7 @@
       "title": "3.5.0-custom-7",
       "sourceUrl": "https://github.com/XRPLF/rippled/releases/tag/3.5.0-custom-7",
       "publishedAt": "2026-11-05",
-      "checkedAt": "2026-12-04T19:14:23Z",
+      "checkedAt": "2026-12-04T22:59:11Z",
       "symbols": [
         "XRP"
       ],
@@ -1233,7 +1233,7 @@
       "title": "3.5.0-custom-6: fix: STData UB on out-of-range type and voidstar death tests",
       "sourceUrl": "https://github.com/XRPLF/rippled/releases/tag/3.5.0-custom-6",
       "publishedAt": "2026-11-05",
-      "checkedAt": "2026-12-04T19:14:23Z",
+      "checkedAt": "2026-12-04T22:59:11Z",
       "symbols": [
         "XRP"
       ],
@@ -1246,7 +1246,7 @@
       "title": "3.5.0-custom-4",
       "sourceUrl": "https://github.com/XRPLF/rippled/releases/tag/3.5.0-custom-4",
       "publishedAt": "2026-11-04",
-      "checkedAt": "2026-12-04T19:14:23Z",
+      "checkedAt": "2026-12-04T22:59:11Z",
       "symbols": [
         "XRP"
       ],
@@ -1259,7 +1259,7 @@
       "title": "3.5.0-custom-5",
       "sourceUrl": "https://github.com/XRPLF/rippled/releases/tag/3.5.0-custom-5",
       "publishedAt": "2026-11-04",
-      "checkedAt": "2026-12-04T19:14:23Z",
+      "checkedAt": "2026-12-04T22:59:11Z",
       "symbols": [
         "XRP"
       ],
@@ -1272,7 +1272,7 @@
       "title": "3.5.0-custom-3: Merge ripple/smart-escrow into xrplf/smart-contracts",
       "sourceUrl": "https://github.com/XRPLF/rippled/releases/tag/3.5.0-custom-3",
       "publishedAt": "2026-11-04",
-      "checkedAt": "2026-12-04T19:14:23Z",
+      "checkedAt": "2026-12-04T22:59:11Z",
       "symbols": [
         "XRP"
       ],
@@ -1363,7 +1363,7 @@
       "title": "3.5.0-rc1",
       "sourceUrl": "https://github.com/XRPLF/rippled/releases/tag/3.5.0-rc1",
       "publishedAt": "2026-10-20",
-      "checkedAt": "2026-12-04T19:14:23Z",
+      "checkedAt": "2026-12-04T22:59:11Z",
       "symbols": [
         "XRP"
       ],
@@ -1389,7 +1389,7 @@
       "title": "3.4.1",
       "sourceUrl": "https://github.com/XRPLF/rippled/releases/tag/3.4.1",
       "publishedAt": "2026-10-10",
-      "checkedAt": "2026-12-04T19:14:23Z",
+      "checkedAt": "2026-12-04T22:59:11Z",
       "symbols": [
         "XRP"
       ],
@@ -1402,7 +1402,7 @@
       "title": "SEC Proposal Would Address How Investment Advisers and Funds Can Custody Crypto Assets Under the Federal Securities Laws",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-100-sec-proposal-would-address-how-investment-advisers-funds-can-custody-crypto-assets-under-federal",
       "publishedAt": "2026-10-01",
-      "checkedAt": "2026-12-04T21:57:05Z",
+      "checkedAt": "2026-12-04T22:59:11Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -1426,7 +1426,7 @@
       "title": "3.5.0-custom-2",
       "sourceUrl": "https://github.com/XRPLF/rippled/releases/tag/3.5.0-custom-2",
       "publishedAt": "2026-09-29",
-      "checkedAt": "2026-12-04T19:14:23Z",
+      "checkedAt": "2026-12-04T22:59:11Z",
       "symbols": [
         "XRP"
       ],
@@ -1452,7 +1452,7 @@
       "title": "3.5.0-custom-1",
       "sourceUrl": "https://github.com/XRPLF/rippled/releases/tag/3.5.0-custom-1",
       "publishedAt": "2026-09-29",
-      "checkedAt": "2026-12-04T19:14:23Z",
+      "checkedAt": "2026-12-04T22:59:11Z",
       "symbols": [
         "XRP"
       ],
@@ -1953,8 +1953,8 @@
       "mode": "rss",
       "etag": "\"db7d266f0a444932fc77bc9e6be8d447\"",
       "lastModified": "Thu, 03 Dec 2026 12:59:31 GMT",
-      "checkedAt": "2026-12-04T21:57:05Z",
-      "lastSuccess": "2026-12-04T21:57:05Z"
+      "checkedAt": "2026-12-04T22:59:11Z",
+      "lastSuccess": "2026-12-04T22:59:11Z"
     },
     {
       "id": "vaneck-rss",
@@ -1965,10 +1965,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "checkedAt": "2026-12-04T21:57:05Z",
+      "checkedAt": "2026-12-04T22:59:11Z",
       "etag": "\"cf3c354400f6de9edc1280b4ca1d3813\"",
       "lastModified": "Tue, 24 Nov 2026 16:25:35 GMT",
-      "lastSuccess": "2026-12-04T21:57:05Z"
+      "lastSuccess": "2026-12-04T22:59:11Z"
     },
     {
       "id": "sec",
@@ -1984,10 +1984,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "\"1796421335\"",
-      "lastModified": "Fri, 04 Dec 2026 21:55:35 GMT",
-      "checkedAt": "2026-12-04T21:57:05Z",
-      "lastSuccess": "2026-12-04T21:57:05Z"
+      "etag": "\"1796424604\"",
+      "lastModified": "Fri, 04 Dec 2026 22:50:04 GMT",
+      "checkedAt": "2026-12-04T22:59:11Z",
+      "lastSuccess": "2026-12-04T22:59:11Z"
     },
     {
       "id": "bitcoin-core",
@@ -2000,8 +2000,8 @@
       "mode": "rss",
       "etag": "W/\"42bb17a3f21246debde4a46aaf63f9f7\"",
       "lastModified": null,
-      "checkedAt": "2026-12-04T21:57:05Z",
-      "lastSuccess": "2026-12-04T21:57:05Z"
+      "checkedAt": "2026-12-04T22:59:11Z",
+      "lastSuccess": "2026-12-04T22:59:11Z"
     },
     {
       "id": "rippled",
@@ -2012,10 +2012,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "W/\"75528f9f904416a85957e97f0a577329\"",
+      "etag": "W/\"a65a1dcced14e2bbcb816d242afaf714\"",
       "lastModified": null,
-      "checkedAt": "2026-12-04T21:57:05Z",
-      "lastSuccess": "2026-12-04T21:57:05Z"
+      "checkedAt": "2026-12-04T22:59:11Z",
+      "lastSuccess": "2026-12-04T22:59:11Z"
     },
     {
       "id": "hiero",
@@ -2028,8 +2028,8 @@
       "mode": "rss",
       "etag": "W/\"67a912922631689ea0cdf012739ba1d5\"",
       "lastModified": null,
-      "checkedAt": "2026-12-04T21:57:05Z",
-      "lastSuccess": "2026-12-04T21:57:05Z"
+      "checkedAt": "2026-12-04T22:59:11Z",
+      "lastSuccess": "2026-12-04T22:59:11Z"
     },
     {
       "id": "dogecoin-core",
@@ -2042,8 +2042,8 @@
       "mode": "rss",
       "etag": "W/\"88ee917bab02c2c094de49f0d7a61f2b\"",
       "lastModified": null,
-      "checkedAt": "2026-12-04T21:57:05Z",
-      "lastSuccess": "2026-12-04T21:57:05Z"
+      "checkedAt": "2026-12-04T22:59:11Z",
+      "lastSuccess": "2026-12-04T22:59:11Z"
     },
     {
       "id": "cardano-node",
@@ -2056,8 +2056,8 @@
       "mode": "rss",
       "etag": "W/\"4968304b2f988cfebf04042da2de75e6\"",
       "lastModified": null,
-      "checkedAt": "2026-12-04T21:57:05Z",
-      "lastSuccess": "2026-12-04T21:57:05Z"
+      "checkedAt": "2026-12-04T22:59:11Z",
+      "lastSuccess": "2026-12-04T22:59:11Z"
     },
     {
       "id": "standard-chartered",
