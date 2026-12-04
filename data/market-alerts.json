@@ -1,7 +1,73 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T08:02:00Z",
+  "updatedAt": "2026-12-04T09:16:00Z",
   "alerts": [
+    {
+      "id": "BTC-2026-12-03-volume",
+      "type": "volume",
+      "title": "Hausse du volume",
+      "detail": "Volume au moins deux fois supérieur à la moyenne des 20 observations précédentes.",
+      "importance": "Modérée",
+      "symbol": "BTC",
+      "date": "2026-12-03",
+      "source": "Coin Metrics Community",
+      "description": "Volume au moins deux fois supérieur à la moyenne des 20 observations précédentes."
+    },
+    {
+      "id": "BTC-2026-12-03-momentum",
+      "type": "momentum",
+      "title": "Variation du momentum",
+      "detail": "Variation du rendement à 14 jours d’au moins 8 points.",
+      "importance": "Modérée",
+      "symbol": "BTC",
+      "date": "2026-12-03",
+      "source": "Coin Metrics Community",
+      "description": "Variation du rendement à 14 jours d’au moins 8 points."
+    },
+    {
+      "id": "XRP-2026-12-03-volume",
+      "type": "volume",
+      "title": "Hausse du volume",
+      "detail": "Volume au moins deux fois supérieur à la moyenne des 20 observations précédentes.",
+      "importance": "Modérée",
+      "symbol": "XRP",
+      "date": "2026-12-03",
+      "source": "Coin Metrics Community",
+      "description": "Volume au moins deux fois supérieur à la moyenne des 20 observations précédentes."
+    },
+    {
+      "id": "HBAR-2026-12-03-volume",
+      "type": "volume",
+      "title": "Hausse du volume",
+      "detail": "Volume au moins deux fois supérieur à la moyenne des 20 observations précédentes.",
+      "importance": "Modérée",
+      "symbol": "HBAR",
+      "date": "2026-12-03",
+      "source": "Coin Metrics Community",
+      "description": "Volume au moins deux fois supérieur à la moyenne des 20 observations précédentes."
+    },
+    {
+      "id": "DOGE-2026-12-03-volume",
+      "type": "volume",
+      "title": "Hausse du volume",
+      "detail": "Volume au moins deux fois supérieur à la moyenne des 20 observations précédentes.",
+      "importance": "Modérée",
+      "symbol": "DOGE",
+      "date": "2026-12-03",
+      "source": "Coin Metrics Community",
+      "description": "Volume au moins deux fois supérieur à la moyenne des 20 observations précédentes."
+    },
+    {
+      "id": "ADA-2026-12-03-volume",
+      "type": "volume",
+      "title": "Hausse du volume",
+      "detail": "Volume au moins deux fois supérieur à la moyenne des 20 observations précédentes.",
+      "importance": "Modérée",
+      "symbol": "ADA",
+      "date": "2026-12-03",
+      "source": "Coin Metrics Community",
+      "description": "Volume au moins deux fois supérieur à la moyenne des 20 observations précédentes."
+    },
     {
       "id": "WLFI-2026-12-01-volume",
       "type": "volume",
