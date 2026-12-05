@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:28:30Z",
+  "generatedAt": "2026-12-05T03:03:43Z",
   "records": [
     {
       "id": "ark-2025-btc-2030-bear",
@@ -624,7 +624,20 @@
       "title": "build-00441",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00441",
       "publishedAt": "2026-12-05",
-      "checkedAt": "2026-12-05T01:28:30Z",
+      "checkedAt": "2026-12-05T03:03:43Z",
+      "symbols": [
+        "HBAR"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
+      "id": "752d4876f3f700657995",
+      "institution": "Hiero",
+      "title": "xts-candidate",
+      "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/xts-candidate",
+      "publishedAt": "2026-12-05",
+      "checkedAt": "2026-12-05T03:03:43Z",
       "symbols": [
         "HBAR"
       ],
@@ -637,7 +650,7 @@
       "title": "build-00440",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00440",
       "publishedAt": "2026-12-04",
-      "checkedAt": "2026-12-05T01:28:30Z",
+      "checkedAt": "2026-12-05T03:03:43Z",
       "symbols": [
         "HBAR"
       ],
@@ -650,20 +663,7 @@
       "title": "sdpt-pass-00440",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdpt-pass-00440",
       "publishedAt": "2026-12-04",
-      "checkedAt": "2026-12-05T01:28:30Z",
-      "symbols": [
-        "HBAR"
-      ],
-      "category": "protocol",
-      "status": "verified"
-    },
-    {
-      "id": "752d4876f3f700657995",
-      "institution": "Hiero",
-      "title": "xts-candidate",
-      "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/xts-candidate",
-      "publishedAt": "2026-12-04",
-      "checkedAt": "2026-12-05T01:28:30Z",
+      "checkedAt": "2026-12-05T03:03:43Z",
       "symbols": [
         "HBAR"
       ],
@@ -715,7 +715,7 @@
       "title": "sdlt-pass-00440",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdlt-pass-00440",
       "publishedAt": "2026-12-04",
-      "checkedAt": "2026-12-05T01:28:30Z",
+      "checkedAt": "2026-12-05T03:03:43Z",
       "symbols": [
         "HBAR"
       ],
@@ -754,7 +754,7 @@
       "title": "build-00439",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00439",
       "publishedAt": "2026-12-03",
-      "checkedAt": "2026-12-05T01:28:30Z",
+      "checkedAt": "2026-12-05T03:03:43Z",
       "symbols": [
         "HBAR"
       ],
@@ -832,7 +832,7 @@
       "title": "sdpt-pass-00438",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdpt-pass-00438",
       "publishedAt": "2026-12-02",
-      "checkedAt": "2026-12-05T01:28:30Z",
+      "checkedAt": "2026-12-05T03:03:43Z",
       "symbols": [
         "HBAR"
       ],
@@ -858,7 +858,7 @@
       "title": "build-00438",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00438",
       "publishedAt": "2026-12-02",
-      "checkedAt": "2026-12-05T01:28:30Z",
+      "checkedAt": "2026-12-05T03:03:43Z",
       "symbols": [
         "HBAR"
       ],
@@ -871,7 +871,7 @@
       "title": "sdlt-pass-00438",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdlt-pass-00438",
       "publishedAt": "2026-12-02",
-      "checkedAt": "2026-12-05T01:28:30Z",
+      "checkedAt": "2026-12-05T03:03:43Z",
       "symbols": [
         "HBAR"
       ],
@@ -936,7 +936,7 @@
       "title": "build-00437",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00437",
       "publishedAt": "2026-12-01",
-      "checkedAt": "2026-12-05T01:28:30Z",
+      "checkedAt": "2026-12-05T03:03:43Z",
       "symbols": [
         "HBAR"
       ],
@@ -1196,7 +1196,7 @@
       "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
       "publishedAt": "2026-11-19",
-      "checkedAt": "2026-12-05T01:28:30Z",
+      "checkedAt": "2026-12-05T03:03:43Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -1415,7 +1415,7 @@
       "title": "SEC Proposal Would Address How Investment Advisers and Funds Can Custody Crypto Assets Under the Federal Securities Laws",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-100-sec-proposal-would-address-how-investment-advisers-funds-can-custody-crypto-assets-under-federal",
       "publishedAt": "2026-10-01",
-      "checkedAt": "2026-12-05T01:28:30Z",
+      "checkedAt": "2026-12-05T03:03:43Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -1966,8 +1966,8 @@
       "mode": "rss",
       "etag": "\"db7d266f0a444932fc77bc9e6be8d447\"",
       "lastModified": "Thu, 03 Dec 2026 12:59:31 GMT",
-      "checkedAt": "2026-12-05T01:28:30Z",
-      "lastSuccess": "2026-12-05T01:28:30Z"
+      "checkedAt": "2026-12-05T03:03:43Z",
+      "lastSuccess": "2026-12-05T03:03:43Z"
     },
     {
       "id": "vaneck-rss",
@@ -1978,10 +1978,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "checkedAt": "2026-12-05T01:28:30Z",
+      "checkedAt": "2026-12-05T03:03:43Z",
       "etag": "\"cf3c354400f6de9edc1280b4ca1d3813\"",
       "lastModified": "Tue, 24 Nov 2026 16:25:35 GMT",
-      "lastSuccess": "2026-12-05T01:28:30Z"
+      "lastSuccess": "2026-12-05T03:03:43Z"
     },
     {
       "id": "sec",
@@ -1997,10 +1997,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "\"1796432385\"",
-      "lastModified": "Sat, 05 Dec 2026 00:59:45 GMT",
-      "checkedAt": "2026-12-05T01:28:30Z",
-      "lastSuccess": "2026-12-05T01:28:30Z"
+      "etag": "\"1796434500\"",
+      "lastModified": "Sat, 05 Dec 2026 01:35:00 GMT",
+      "checkedAt": "2026-12-05T03:03:43Z",
+      "lastSuccess": "2026-12-05T03:03:43Z"
     },
     {
       "id": "bitcoin-core",
@@ -2013,8 +2013,8 @@
       "mode": "rss",
       "etag": "W/\"42bb17a3f21246debde4a46aaf63f9f7\"",
       "lastModified": null,
-      "checkedAt": "2026-12-05T01:28:30Z",
-      "lastSuccess": "2026-12-05T01:28:30Z"
+      "checkedAt": "2026-12-05T03:03:43Z",
+      "lastSuccess": "2026-12-05T03:03:43Z"
     },
     {
       "id": "rippled",
@@ -2027,8 +2027,8 @@
       "mode": "rss",
       "etag": "W/\"a65a1dcced14e2bbcb816d242afaf714\"",
       "lastModified": null,
-      "checkedAt": "2026-12-05T01:28:30Z",
-      "lastSuccess": "2026-12-05T01:28:30Z"
+      "checkedAt": "2026-12-05T03:03:43Z",
+      "lastSuccess": "2026-12-05T03:03:43Z"
     },
     {
       "id": "hiero",
@@ -2039,10 +2039,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "W/\"3190fb7068dd9fe1136e73c15c93203a\"",
+      "etag": "W/\"5e5e722429bb966ad8ecea491a51b353\"",
       "lastModified": null,
-      "checkedAt": "2026-12-05T01:28:30Z",
-      "lastSuccess": "2026-12-05T01:28:30Z"
+      "checkedAt": "2026-12-05T03:03:43Z",
+      "lastSuccess": "2026-12-05T03:03:43Z"
     },
     {
       "id": "dogecoin-core",
@@ -2055,8 +2055,8 @@
       "mode": "rss",
       "etag": "W/\"88ee917bab02c2c094de49f0d7a61f2b\"",
       "lastModified": null,
-      "checkedAt": "2026-12-05T01:28:30Z",
-      "lastSuccess": "2026-12-05T01:28:30Z"
+      "checkedAt": "2026-12-05T03:03:43Z",
+      "lastSuccess": "2026-12-05T03:03:43Z"
     },
     {
       "id": "cardano-node",
@@ -2069,8 +2069,8 @@
       "mode": "rss",
       "etag": "W/\"4968304b2f988cfebf04042da2de75e6\"",
       "lastModified": null,
-      "checkedAt": "2026-12-05T01:28:30Z",
-      "lastSuccess": "2026-12-05T01:28:30Z"
+      "checkedAt": "2026-12-05T03:03:43Z",
+      "lastSuccess": "2026-12-05T03:03:43Z"
     },
     {
       "id": "standard-chartered",
