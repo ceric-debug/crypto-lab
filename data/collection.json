@@ -10,20 +10,20 @@
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2026-12-06T04:50:35Z",
+      "lastAttemptAt": "2026-12-06T05:09:55Z",
       "month": "2026-12",
-      "requests": 145,
+      "requests": 146,
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T04:50:35Z",
+      "lastSuccessAt": "2026-12-06T05:09:55Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2026-12-06T04:50:35Z",
+      "lastAttemptAt": "2026-12-06T05:09:55Z",
       "month": "2026-12",
-      "requests": 145,
+      "requests": 146,
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T04:50:35Z",
+      "lastSuccessAt": "2026-12-06T05:09:55Z",
       "pauseUntil": null,
       "error": null
     },
@@ -91,20 +91,20 @@
       "error": null
     },
     "Coin Metrics · on-chain": {
-      "lastAttemptAt": "2026-12-06T01:14:49Z",
+      "lastAttemptAt": "2026-12-06T05:09:55Z",
       "month": "2026-12",
-      "requests": 27,
+      "requests": 28,
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T01:14:49Z",
+      "lastSuccessAt": "2026-12-06T05:09:55Z",
       "pauseUntil": null,
       "error": null
     },
     "Hedera · staking": {
-      "lastAttemptAt": "2026-12-06T01:14:49Z",
+      "lastAttemptAt": "2026-12-06T05:09:55Z",
       "month": "2026-12",
-      "requests": 27,
+      "requests": 28,
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T01:14:49Z",
+      "lastSuccessAt": "2026-12-06T05:09:55Z",
       "pauseUntil": null,
       "error": null
     },
@@ -181,7 +181,7 @@
       "detail": "URLError"
     }
   ],
-  "updatedAt": "2026-12-06T04:50:35Z",
+  "updatedAt": "2026-12-06T05:09:55Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {
