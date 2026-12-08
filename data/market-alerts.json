@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T15:26:00Z",
+  "updatedAt": "2026-12-08T16:12:00Z",
   "alerts": [
+    {
+      "id": "regulatory-2033eddeeecc09a881d9",
+      "symbol": null,
+      "type": "regulatory",
+      "date": "2026-12-08",
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "description": "SEC",
+      "source": "SEC",
+      "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+    },
     {
       "id": "HBAR-2026-12-06-volume",
       "type": "volume",
