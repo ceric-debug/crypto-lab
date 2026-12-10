@@ -1,38 +1,38 @@
 {
   "sources": {
     "Coin Metrics · historique": {
-      "lastAttemptAt": "2026-12-09T11:18:48Z",
+      "lastAttemptAt": "2026-12-10T11:50:29Z",
       "month": "2026-12",
-      "requests": 9,
+      "requests": 10,
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T11:18:48Z",
+      "lastSuccessAt": "2026-12-10T11:50:29Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2026-12-10T11:13:07Z",
+      "lastAttemptAt": "2026-12-10T11:50:29Z",
       "month": "2026-12",
-      "requests": 287,
+      "requests": 288,
       "status": "ok",
-      "lastSuccessAt": "2026-12-10T11:13:07Z",
+      "lastSuccessAt": "2026-12-10T11:50:29Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2026-12-10T11:13:07Z",
+      "lastAttemptAt": "2026-12-10T11:50:29Z",
       "month": "2026-12",
-      "requests": 287,
+      "requests": 288,
       "status": "ok",
-      "lastSuccessAt": "2026-12-10T11:13:07Z",
+      "lastSuccessAt": "2026-12-10T11:50:29Z",
       "pauseUntil": null,
       "error": null
     },
     "BCE · change": {
-      "lastAttemptAt": "2026-12-09T11:18:48Z",
+      "lastAttemptAt": "2026-12-10T11:50:29Z",
       "month": "2026-12",
-      "requests": 9,
+      "requests": 10,
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T11:18:48Z",
+      "lastSuccessAt": "2026-12-10T11:50:29Z",
       "pauseUntil": null,
       "error": null
     },
@@ -55,11 +55,11 @@
       "error": null
     },
     "Trésor US · taux 10 ans": {
-      "lastAttemptAt": "2026-12-09T11:18:48Z",
+      "lastAttemptAt": "2026-12-10T11:50:29Z",
       "month": "2026-12",
-      "requests": 9,
+      "requests": 10,
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T11:18:48Z",
+      "lastSuccessAt": "2026-12-10T11:50:29Z",
       "pauseUntil": null,
       "error": null
     },
@@ -109,49 +109,49 @@
       "error": null
     },
     "Hedera · offre": {
-      "lastAttemptAt": "2026-12-09T11:18:48Z",
+      "lastAttemptAt": "2026-12-10T11:50:29Z",
       "month": "2026-12",
-      "requests": 9,
+      "requests": 10,
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T11:18:48Z",
+      "lastSuccessAt": "2026-12-10T11:50:29Z",
       "pauseUntil": null,
       "error": null
     },
     "Fed · calendrier": {
-      "lastAttemptAt": "2026-12-09T11:18:48Z",
+      "lastAttemptAt": "2026-12-10T11:50:29Z",
       "month": "2026-12",
-      "requests": 9,
+      "requests": 10,
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T11:18:48Z",
+      "lastSuccessAt": "2026-12-10T11:50:29Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · calendrier courant": {
-      "lastAttemptAt": "2026-12-09T11:18:48Z",
+      "lastAttemptAt": "2026-12-10T11:50:29Z",
       "month": "2026-12",
-      "requests": 9,
+      "requests": 10,
       "status": "ok",
-      "lastSuccessAt": "2026-12-09T11:18:48Z",
+      "lastSuccessAt": "2026-12-10T11:50:29Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · calendrier suivant": {
-      "lastAttemptAt": "2026-12-09T11:18:48Z",
+      "lastAttemptAt": "2026-12-10T11:50:29Z",
       "month": "2026-12",
-      "requests": 9,
+      "requests": 10,
       "status": "ok",
       "pauseUntil": null,
       "error": null,
-      "lastSuccessAt": "2026-12-09T11:18:48Z"
+      "lastSuccessAt": "2026-12-10T11:50:29Z"
     },
     "BLS · calendrier": {
-      "lastAttemptAt": "2026-12-09T11:18:48Z",
+      "lastAttemptAt": "2026-12-10T11:50:29Z",
       "month": "2026-12",
-      "requests": 9,
+      "requests": 10,
       "status": "ok",
       "pauseUntil": null,
       "error": null,
-      "lastSuccessAt": "2026-12-09T11:18:48Z"
+      "lastSuccessAt": "2026-12-10T11:50:29Z"
     }
   },
   "journal": [
@@ -181,7 +181,7 @@
       "detail": "URLError"
     }
   ],
-  "updatedAt": "2026-12-10T11:13:07Z",
+  "updatedAt": "2026-12-10T11:50:29Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {
