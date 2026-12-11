@@ -10,20 +10,20 @@
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2026-12-11T20:11:16Z",
+      "lastAttemptAt": "2026-12-11T21:15:03Z",
       "month": "2026-12",
-      "requests": 323,
+      "requests": 324,
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T20:11:16Z",
+      "lastSuccessAt": "2026-12-11T21:15:03Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2026-12-11T20:11:16Z",
+      "lastAttemptAt": "2026-12-11T21:15:03Z",
       "month": "2026-12",
-      "requests": 323,
+      "requests": 324,
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T20:11:16Z",
+      "lastSuccessAt": "2026-12-11T21:15:03Z",
       "pauseUntil": null,
       "error": null
     },
@@ -37,20 +37,20 @@
       "error": null
     },
     "Fed de New York · taux": {
-      "lastAttemptAt": "2026-12-11T20:11:16Z",
+      "lastAttemptAt": "2026-12-11T21:15:03Z",
       "month": "2026-12",
-      "requests": 178,
+      "requests": 179,
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T20:11:16Z",
+      "lastSuccessAt": "2026-12-11T21:15:03Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · PCE": {
-      "lastAttemptAt": "2026-12-11T20:11:16Z",
+      "lastAttemptAt": "2026-12-11T21:15:03Z",
       "month": "2026-12",
-      "requests": 178,
+      "requests": 179,
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T20:11:16Z",
+      "lastSuccessAt": "2026-12-11T21:15:03Z",
       "pauseUntil": null,
       "error": null
     },
@@ -64,47 +64,47 @@
       "error": null
     },
     "BLS · ipc": {
-      "lastAttemptAt": "2026-12-11T15:02:02Z",
+      "lastAttemptAt": "2026-12-11T21:15:03Z",
       "month": "2026-12",
-      "requests": 40,
+      "requests": 41,
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T15:02:02Z",
+      "lastSuccessAt": "2026-12-11T21:15:03Z",
       "pauseUntil": null,
       "error": null
     },
     "BLS · emploi": {
-      "lastAttemptAt": "2026-12-11T15:02:02Z",
+      "lastAttemptAt": "2026-12-11T21:15:03Z",
       "month": "2026-12",
-      "requests": 40,
+      "requests": 41,
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T15:02:02Z",
+      "lastSuccessAt": "2026-12-11T21:15:03Z",
       "pauseUntil": null,
       "error": null
     },
     "BLS · chomage": {
-      "lastAttemptAt": "2026-12-11T15:02:02Z",
+      "lastAttemptAt": "2026-12-11T21:15:03Z",
       "month": "2026-12",
-      "requests": 40,
+      "requests": 41,
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T15:02:02Z",
+      "lastSuccessAt": "2026-12-11T21:15:03Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · on-chain": {
-      "lastAttemptAt": "2026-12-11T16:54:37Z",
+      "lastAttemptAt": "2026-12-11T21:15:03Z",
       "month": "2026-12",
-      "requests": 58,
+      "requests": 59,
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T16:54:37Z",
+      "lastSuccessAt": "2026-12-11T21:15:03Z",
       "pauseUntil": null,
       "error": null
     },
     "Hedera · staking": {
-      "lastAttemptAt": "2026-12-11T16:54:37Z",
+      "lastAttemptAt": "2026-12-11T21:15:03Z",
       "month": "2026-12",
-      "requests": 58,
+      "requests": 59,
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T16:54:37Z",
+      "lastSuccessAt": "2026-12-11T21:15:03Z",
       "pauseUntil": null,
       "error": null
     },
@@ -186,7 +186,7 @@
       "detail": "HTTP 403"
     }
   ],
-  "updatedAt": "2026-12-11T20:11:16Z",
+  "updatedAt": "2026-12-11T21:15:03Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {
