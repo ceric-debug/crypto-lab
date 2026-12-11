@@ -10,20 +10,20 @@
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2026-12-11T17:37:30Z",
+      "lastAttemptAt": "2026-12-11T18:40:25Z",
       "month": "2026-12",
-      "requests": 320,
+      "requests": 321,
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T17:37:30Z",
+      "lastSuccessAt": "2026-12-11T18:40:25Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2026-12-11T17:37:30Z",
+      "lastAttemptAt": "2026-12-11T18:40:25Z",
       "month": "2026-12",
-      "requests": 320,
+      "requests": 321,
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T17:37:30Z",
+      "lastSuccessAt": "2026-12-11T18:40:25Z",
       "pauseUntil": null,
       "error": null
     },
@@ -37,22 +37,22 @@
       "error": null
     },
     "Fed de New York · taux": {
-      "lastAttemptAt": "2026-12-11T16:54:37Z",
+      "lastAttemptAt": "2026-12-11T18:40:25Z",
       "month": "2026-12",
-      "requests": 176,
+      "requests": 177,
       "status": "ok",
-      "lastSuccessAt": "2026-12-11T16:54:37Z",
+      "lastSuccessAt": "2026-12-11T18:40:25Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · PCE": {
-      "lastAttemptAt": "2026-12-11T16:54:37Z",
+      "lastAttemptAt": "2026-12-11T18:40:25Z",
       "month": "2026-12",
-      "requests": 176,
-      "status": "ok",
+      "requests": 177,
+      "status": "erreur",
       "lastSuccessAt": "2026-12-11T16:54:37Z",
-      "pauseUntil": null,
-      "error": null
+      "pauseUntil": "2026-12-11T19:35:25Z",
+      "error": "HTTP 403"
     },
     "Trésor US · taux 10 ans": {
       "lastAttemptAt": "2026-12-11T11:52:05Z",
@@ -179,9 +179,14 @@
       "date": "2026-12-03T08:34:49Z",
       "source": "Fed · calendrier",
       "detail": "URLError"
+    },
+    {
+      "date": "2026-12-11T18:40:25Z",
+      "source": "BEA · PCE",
+      "detail": "HTTP 403"
     }
   ],
-  "updatedAt": "2026-12-11T17:37:30Z",
+  "updatedAt": "2026-12-11T18:40:25Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {
