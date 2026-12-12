@@ -10,20 +10,20 @@
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2026-12-12T10:48:20Z",
+      "lastAttemptAt": "2026-12-12T11:11:26Z",
       "month": "2026-12",
-      "requests": 340,
+      "requests": 341,
       "status": "ok",
-      "lastSuccessAt": "2026-12-12T10:48:20Z",
+      "lastSuccessAt": "2026-12-12T11:11:26Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2026-12-12T10:48:20Z",
+      "lastAttemptAt": "2026-12-12T11:11:26Z",
       "month": "2026-12",
-      "requests": 340,
+      "requests": 341,
       "status": "ok",
-      "lastSuccessAt": "2026-12-12T10:48:20Z",
+      "lastSuccessAt": "2026-12-12T11:11:26Z",
       "pauseUntil": null,
       "error": null
     },
@@ -186,7 +186,7 @@
       "detail": "HTTP 403"
     }
   ],
-  "updatedAt": "2026-12-12T10:48:20Z",
+  "updatedAt": "2026-12-12T11:11:26Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {
