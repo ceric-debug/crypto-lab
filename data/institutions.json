@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T19:16:25Z",
+  "generatedAt": "2026-12-12T21:10:22Z",
   "records": [
     {
       "id": "ark-2025-btc-2030-bear",
@@ -619,12 +619,38 @@
   ],
   "publications": [
     {
+      "id": "d7c0f6e61a8ae66172cc",
+      "institution": "Hiero",
+      "title": "sdpt-pass-00443",
+      "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdpt-pass-00443",
+      "publishedAt": "2026-12-12",
+      "checkedAt": "2026-12-12T21:10:22Z",
+      "symbols": [
+        "HBAR"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
+      "id": "897b093f0bf89a40ad2b",
+      "institution": "Hiero",
+      "title": "sdlt-pass-00443",
+      "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdlt-pass-00443",
+      "publishedAt": "2026-12-12",
+      "checkedAt": "2026-12-12T21:10:22Z",
+      "symbols": [
+        "HBAR"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
       "id": "08d2c02ac40d4203fe79",
       "institution": "Hiero",
       "title": "build-00443",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00443",
       "publishedAt": "2026-12-12",
-      "checkedAt": "2026-12-12T01:40:39Z",
+      "checkedAt": "2026-12-12T21:10:22Z",
       "symbols": [
         "HBAR"
       ],
@@ -676,7 +702,7 @@
       "title": "xts-candidate",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/xts-candidate",
       "publishedAt": "2026-12-11",
-      "checkedAt": "2026-12-12T01:40:39Z",
+      "checkedAt": "2026-12-12T21:10:22Z",
       "symbols": [
         "HBAR"
       ],
@@ -689,7 +715,7 @@
       "title": "sdpt-pass-00442",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdpt-pass-00442",
       "publishedAt": "2026-12-11",
-      "checkedAt": "2026-12-12T01:40:39Z",
+      "checkedAt": "2026-12-12T21:10:22Z",
       "symbols": [
         "HBAR"
       ],
@@ -715,7 +741,7 @@
       "title": "build-00442",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00442",
       "publishedAt": "2026-12-11",
-      "checkedAt": "2026-12-12T01:40:39Z",
+      "checkedAt": "2026-12-12T21:10:22Z",
       "symbols": [
         "HBAR"
       ],
@@ -728,7 +754,7 @@
       "title": "sdlt-pass-00442",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdlt-pass-00442",
       "publishedAt": "2026-12-11",
-      "checkedAt": "2026-12-12T01:40:39Z",
+      "checkedAt": "2026-12-12T21:10:22Z",
       "symbols": [
         "HBAR"
       ],
@@ -804,7 +830,7 @@
       "title": "sdlt-pass-00439",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdlt-pass-00439",
       "publishedAt": "2026-12-07",
-      "checkedAt": "2026-12-12T01:40:39Z",
+      "checkedAt": "2026-12-12T21:10:22Z",
       "symbols": [
         "HBAR"
       ],
@@ -817,7 +843,7 @@
       "title": "sdpt-pass-00439",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdpt-pass-00439",
       "publishedAt": "2026-12-07",
-      "checkedAt": "2026-12-12T01:40:39Z",
+      "checkedAt": "2026-12-12T21:10:22Z",
       "symbols": [
         "HBAR"
       ],
@@ -843,7 +869,7 @@
       "title": "sdpt-pass-00441",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdpt-pass-00441",
       "publishedAt": "2026-12-05",
-      "checkedAt": "2026-12-12T01:40:39Z",
+      "checkedAt": "2026-12-12T21:10:22Z",
       "symbols": [
         "HBAR"
       ],
@@ -2198,8 +2224,8 @@
       "mode": "rss",
       "etag": "\"11472ad18cff567d3f57a4cef4d7b71b\"",
       "lastModified": "Thu, 10 Dec 2026 01:03:58 GMT",
-      "checkedAt": "2026-12-12T19:16:25Z",
-      "lastSuccess": "2026-12-12T19:16:25Z"
+      "checkedAt": "2026-12-12T21:10:22Z",
+      "lastSuccess": "2026-12-12T21:10:22Z"
     },
     {
       "id": "vaneck-rss",
@@ -2210,10 +2236,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "checkedAt": "2026-12-12T19:16:25Z",
+      "checkedAt": "2026-12-12T21:10:22Z",
       "etag": "\"1a596f0b5a2f1f937dd1d88c4bbbca7a\"",
       "lastModified": "Tue, 08 Dec 2026 15:34:12 GMT",
-      "lastSuccess": "2026-12-12T19:16:25Z"
+      "lastSuccess": "2026-12-12T21:10:22Z"
     },
     {
       "id": "sec",
@@ -2231,8 +2257,8 @@
       "mode": "rss",
       "etag": "\"1797095638\"",
       "lastModified": "Sat, 12 Dec 2026 17:13:58 GMT",
-      "checkedAt": "2026-12-12T19:16:25Z",
-      "lastSuccess": "2026-12-12T19:16:25Z"
+      "checkedAt": "2026-12-12T21:10:22Z",
+      "lastSuccess": "2026-12-12T21:10:22Z"
     },
     {
       "id": "bitcoin-core",
@@ -2245,8 +2271,8 @@
       "mode": "rss",
       "etag": "W/\"68eb645854410cb6334c5bfab39f4805\"",
       "lastModified": null,
-      "checkedAt": "2026-12-12T19:16:25Z",
-      "lastSuccess": "2026-12-12T19:16:25Z"
+      "checkedAt": "2026-12-12T21:10:22Z",
+      "lastSuccess": "2026-12-12T21:10:22Z"
     },
     {
       "id": "rippled",
@@ -2259,8 +2285,8 @@
       "mode": "rss",
       "etag": "W/\"a65a1dcced14e2bbcb816d242afaf714\"",
       "lastModified": null,
-      "checkedAt": "2026-12-12T19:16:25Z",
-      "lastSuccess": "2026-12-12T19:16:25Z"
+      "checkedAt": "2026-12-12T21:10:22Z",
+      "lastSuccess": "2026-12-12T21:10:22Z"
     },
     {
       "id": "hiero",
@@ -2271,10 +2297,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "W/\"9199bd5d5b8a11b0abd8e7808bfd731a\"",
+      "etag": "W/\"f150ad049a97ac13362fe201f980edcd\"",
       "lastModified": null,
-      "checkedAt": "2026-12-12T19:16:25Z",
-      "lastSuccess": "2026-12-12T19:16:25Z"
+      "checkedAt": "2026-12-12T21:10:22Z",
+      "lastSuccess": "2026-12-12T21:10:22Z"
     },
     {
       "id": "dogecoin-core",
@@ -2287,8 +2313,8 @@
       "mode": "rss",
       "etag": "W/\"88ee917bab02c2c094de49f0d7a61f2b\"",
       "lastModified": null,
-      "checkedAt": "2026-12-12T19:16:25Z",
-      "lastSuccess": "2026-12-12T19:16:25Z"
+      "checkedAt": "2026-12-12T21:10:22Z",
+      "lastSuccess": "2026-12-12T21:10:22Z"
     },
     {
       "id": "cardano-node",
@@ -2301,8 +2327,8 @@
       "mode": "rss",
       "etag": "W/\"4968304b2f988cfebf04042da2de75e6\"",
       "lastModified": null,
-      "checkedAt": "2026-12-12T19:16:25Z",
-      "lastSuccess": "2026-12-12T19:16:25Z"
+      "checkedAt": "2026-12-12T21:10:22Z",
+      "lastSuccess": "2026-12-12T21:10:22Z"
     },
     {
       "id": "standard-chartered",
