@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T05:34:24Z",
+  "generatedAt": "2026-12-12T07:38:55Z",
   "records": [
     {
       "id": "ark-2025-btc-2030-bear",
@@ -2198,8 +2198,8 @@
       "mode": "rss",
       "etag": "\"11472ad18cff567d3f57a4cef4d7b71b\"",
       "lastModified": "Thu, 10 Dec 2026 01:03:58 GMT",
-      "checkedAt": "2026-12-12T05:34:24Z",
-      "lastSuccess": "2026-12-12T05:34:24Z"
+      "checkedAt": "2026-12-12T07:38:55Z",
+      "lastSuccess": "2026-12-12T07:38:55Z"
     },
     {
       "id": "vaneck-rss",
@@ -2210,10 +2210,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "checkedAt": "2026-12-12T05:34:24Z",
+      "checkedAt": "2026-12-12T07:38:55Z",
       "etag": "\"1a596f0b5a2f1f937dd1d88c4bbbca7a\"",
       "lastModified": "Tue, 08 Dec 2026 15:34:12 GMT",
-      "lastSuccess": "2026-12-12T05:34:24Z"
+      "lastSuccess": "2026-12-12T07:38:55Z"
     },
     {
       "id": "sec",
@@ -2231,8 +2231,8 @@
       "mode": "rss",
       "etag": "\"1797053522\"",
       "lastModified": "Sat, 12 Dec 2026 05:32:02 GMT",
-      "checkedAt": "2026-12-12T05:34:24Z",
-      "lastSuccess": "2026-12-12T05:34:24Z"
+      "checkedAt": "2026-12-12T07:38:55Z",
+      "lastSuccess": "2026-12-12T07:38:55Z"
     },
     {
       "id": "bitcoin-core",
@@ -2245,8 +2245,8 @@
       "mode": "rss",
       "etag": "W/\"68eb645854410cb6334c5bfab39f4805\"",
       "lastModified": null,
-      "checkedAt": "2026-12-12T05:34:24Z",
-      "lastSuccess": "2026-12-12T05:34:24Z"
+      "checkedAt": "2026-12-12T07:38:55Z",
+      "lastSuccess": "2026-12-12T07:38:55Z"
     },
     {
       "id": "rippled",
@@ -2259,8 +2259,8 @@
       "mode": "rss",
       "etag": "W/\"a65a1dcced14e2bbcb816d242afaf714\"",
       "lastModified": null,
-      "checkedAt": "2026-12-12T05:34:24Z",
-      "lastSuccess": "2026-12-12T05:34:24Z"
+      "checkedAt": "2026-12-12T07:38:55Z",
+      "lastSuccess": "2026-12-12T07:38:55Z"
     },
     {
       "id": "hiero",
@@ -2273,8 +2273,8 @@
       "mode": "rss",
       "etag": "W/\"9199bd5d5b8a11b0abd8e7808bfd731a\"",
       "lastModified": null,
-      "checkedAt": "2026-12-12T05:34:24Z",
-      "lastSuccess": "2026-12-12T05:34:24Z"
+      "checkedAt": "2026-12-12T07:38:55Z",
+      "lastSuccess": "2026-12-12T07:38:55Z"
     },
     {
       "id": "dogecoin-core",
@@ -2287,8 +2287,8 @@
       "mode": "rss",
       "etag": "W/\"88ee917bab02c2c094de49f0d7a61f2b\"",
       "lastModified": null,
-      "checkedAt": "2026-12-12T05:34:24Z",
-      "lastSuccess": "2026-12-12T05:34:24Z"
+      "checkedAt": "2026-12-12T07:38:55Z",
+      "lastSuccess": "2026-12-12T07:38:55Z"
     },
     {
       "id": "cardano-node",
@@ -2301,8 +2301,8 @@
       "mode": "rss",
       "etag": "W/\"4968304b2f988cfebf04042da2de75e6\"",
       "lastModified": null,
-      "checkedAt": "2026-12-12T05:34:24Z",
-      "lastSuccess": "2026-12-12T05:34:24Z"
+      "checkedAt": "2026-12-12T07:38:55Z",
+      "lastSuccess": "2026-12-12T07:38:55Z"
     },
     {
       "id": "standard-chartered",
