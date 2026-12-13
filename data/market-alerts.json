@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T11:40:00Z",
+  "updatedAt": "2026-12-13T12:48:00Z",
   "alerts": [
+    {
+      "id": "WLFI-2026-12-12-momentum",
+      "type": "momentum",
+      "title": "Variation du momentum",
+      "detail": "Variation du rendement à 14 jours d’au moins 8 points.",
+      "importance": "Modérée",
+      "symbol": "WLFI",
+      "date": "2026-12-12",
+      "source": "Coin Metrics Community",
+      "description": "Variation du rendement à 14 jours d’au moins 8 points."
+    },
     {
       "id": "regulatory-2033eddeeecc09a881d9",
       "symbol": null,
