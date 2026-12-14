@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T15:00:22Z",
+  "generatedAt": "2026-12-14T16:44:37Z",
   "records": [
     {
       "id": "ark-2025-btc-2030-bear",
@@ -624,7 +624,7 @@
       "title": "xts-candidate",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/xts-candidate",
       "publishedAt": "2026-12-14",
-      "checkedAt": "2026-12-14T12:48:39Z",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [
         "HBAR"
       ],
@@ -650,7 +650,7 @@
       "title": "xts-pass-1797245024",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/xts-pass-1797245024",
       "publishedAt": "2026-12-14",
-      "checkedAt": "2026-12-14T12:48:39Z",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [
         "HBAR"
       ],
@@ -663,7 +663,7 @@
       "title": "sdpt-pass-00443",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdpt-pass-00443",
       "publishedAt": "2026-12-12",
-      "checkedAt": "2026-12-14T12:48:39Z",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [
         "HBAR"
       ],
@@ -676,7 +676,7 @@
       "title": "sdlt-pass-00443",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdlt-pass-00443",
       "publishedAt": "2026-12-12",
-      "checkedAt": "2026-12-14T12:48:39Z",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [
         "HBAR"
       ],
@@ -689,7 +689,7 @@
       "title": "build-00443",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00443",
       "publishedAt": "2026-12-12",
-      "checkedAt": "2026-12-14T12:48:39Z",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [
         "HBAR"
       ],
@@ -741,7 +741,7 @@
       "title": "sdpt-pass-00442",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdpt-pass-00442",
       "publishedAt": "2026-12-11",
-      "checkedAt": "2026-12-14T12:48:39Z",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [
         "HBAR"
       ],
@@ -767,7 +767,7 @@
       "title": "build-00442",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/build-00442",
       "publishedAt": "2026-12-11",
-      "checkedAt": "2026-12-14T12:48:39Z",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [
         "HBAR"
       ],
@@ -780,7 +780,7 @@
       "title": "sdlt-pass-00442",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdlt-pass-00442",
       "publishedAt": "2026-12-11",
-      "checkedAt": "2026-12-14T12:48:39Z",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [
         "HBAR"
       ],
@@ -832,7 +832,7 @@
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
       "publishedAt": "2026-12-08",
-      "checkedAt": "2026-12-14T15:00:22Z",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -856,7 +856,7 @@
       "title": "sdlt-pass-00439",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdlt-pass-00439",
       "publishedAt": "2026-12-07",
-      "checkedAt": "2026-12-14T12:48:39Z",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [
         "HBAR"
       ],
@@ -869,7 +869,7 @@
       "title": "sdpt-pass-00439",
       "sourceUrl": "https://github.com/hiero-ledger/hiero-consensus-node/releases/tag/sdpt-pass-00439",
       "publishedAt": "2026-12-07",
-      "checkedAt": "2026-12-14T12:48:39Z",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [
         "HBAR"
       ],
@@ -937,6 +937,19 @@
       "checkedAt": "2026-12-11T07:54:11Z",
       "symbols": [
         "HBAR"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
+      "id": "a75657fae2095835fb82",
+      "institution": "XRP Ledger Foundation",
+      "title": "3.5.0",
+      "sourceUrl": "https://github.com/XRPLF/xrpld/releases/tag/3.5.0",
+      "publishedAt": "2026-12-04",
+      "checkedAt": "2026-12-14T16:44:37Z",
+      "symbols": [
+        "XRP"
       ],
       "category": "protocol",
       "status": "verified"
@@ -1480,7 +1493,7 @@
       "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
       "publishedAt": "2026-11-19",
-      "checkedAt": "2026-12-14T15:00:22Z",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -1512,12 +1525,38 @@
       "status": "verified"
     },
     {
+      "id": "d973fada295bff47fee4",
+      "institution": "XRP Ledger Foundation",
+      "title": "3.5.0-custom-6: fix: STData UB on out-of-range type and voidstar death tests",
+      "sourceUrl": "https://github.com/XRPLF/xrpld/releases/tag/3.5.0-custom-6",
+      "publishedAt": "2026-11-05",
+      "checkedAt": "2026-12-14T16:44:37Z",
+      "symbols": [
+        "XRP"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
       "id": "ae252a8b3ea2f2e27923",
       "institution": "XRP Ledger Foundation",
       "title": "3.5.0-custom-7",
       "sourceUrl": "https://github.com/XRPLF/rippled/releases/tag/3.5.0-custom-7",
       "publishedAt": "2026-11-05",
       "checkedAt": "2026-12-04T22:59:11Z",
+      "symbols": [
+        "XRP"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
+      "id": "a9c5a9ec6e84e869f779",
+      "institution": "XRP Ledger Foundation",
+      "title": "3.5.0-custom-7",
+      "sourceUrl": "https://github.com/XRPLF/xrpld/releases/tag/3.5.0-custom-7",
+      "publishedAt": "2026-11-05",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [
         "XRP"
       ],
@@ -1538,12 +1577,38 @@
       "status": "verified"
     },
     {
+      "id": "ffccdc289e26af43d207",
+      "institution": "XRP Ledger Foundation",
+      "title": "3.5.0-custom-3: Merge ripple/smart-escrow into xrplf/smart-contracts",
+      "sourceUrl": "https://github.com/XRPLF/xrpld/releases/tag/3.5.0-custom-3",
+      "publishedAt": "2026-11-04",
+      "checkedAt": "2026-12-14T16:44:37Z",
+      "symbols": [
+        "XRP"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
       "id": "f6f363fd3d1fb9591565",
       "institution": "XRP Ledger Foundation",
       "title": "3.5.0-custom-4",
       "sourceUrl": "https://github.com/XRPLF/rippled/releases/tag/3.5.0-custom-4",
       "publishedAt": "2026-11-04",
       "checkedAt": "2026-12-04T22:59:11Z",
+      "symbols": [
+        "XRP"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
+      "id": "d73af30565aac39c85b8",
+      "institution": "XRP Ledger Foundation",
+      "title": "3.5.0-custom-5",
+      "sourceUrl": "https://github.com/XRPLF/xrpld/releases/tag/3.5.0-custom-5",
+      "publishedAt": "2026-11-04",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [
         "XRP"
       ],
@@ -1570,6 +1635,19 @@
       "sourceUrl": "https://github.com/XRPLF/rippled/releases/tag/3.5.0-custom-3",
       "publishedAt": "2026-11-04",
       "checkedAt": "2026-12-04T22:59:11Z",
+      "symbols": [
+        "XRP"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
+      "id": "4930eb8924be2570d9fe",
+      "institution": "XRP Ledger Foundation",
+      "title": "3.5.0-custom-4",
+      "sourceUrl": "https://github.com/XRPLF/xrpld/releases/tag/3.5.0-custom-4",
+      "publishedAt": "2026-11-04",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "symbols": [
         "XRP"
       ],
@@ -1655,6 +1733,19 @@
       "status": "verified"
     },
     {
+      "id": "92ecbad6ddfc6a20f217",
+      "institution": "XRP Ledger Foundation",
+      "title": "3.5.0-rc1",
+      "sourceUrl": "https://github.com/XRPLF/xrpld/releases/tag/3.5.0-rc1",
+      "publishedAt": "2026-10-20",
+      "checkedAt": "2026-12-14T16:44:37Z",
+      "symbols": [
+        "XRP"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
       "id": "67b605534a7620eb2b06",
       "institution": "XRP Ledger Foundation",
       "title": "3.5.0-rc1",
@@ -1694,6 +1785,19 @@
       "status": "verified"
     },
     {
+      "id": "845245008d2d473defa2",
+      "institution": "XRP Ledger Foundation",
+      "title": "3.4.1",
+      "sourceUrl": "https://github.com/XRPLF/xrpld/releases/tag/3.4.1",
+      "publishedAt": "2026-10-10",
+      "checkedAt": "2026-12-14T16:44:37Z",
+      "symbols": [
+        "XRP"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
       "id": "36acbc8f6316ece007d3",
       "institution": "SEC",
       "title": "SEC Proposal Would Address How Investment Advisers and Funds Can Custody Crypto Assets Under the Federal Securities Laws",
@@ -1713,6 +1817,19 @@
       "checkedAt": "2026-11-28T05:39:49Z",
       "symbols": [
         "BTC"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
+      "id": "b8a68344e461be38feeb",
+      "institution": "XRP Ledger Foundation",
+      "title": "3.5.0-custom-2",
+      "sourceUrl": "https://github.com/XRPLF/xrpld/releases/tag/3.5.0-custom-2",
+      "publishedAt": "2026-09-29",
+      "checkedAt": "2026-12-14T16:44:37Z",
+      "symbols": [
+        "XRP"
       ],
       "category": "protocol",
       "status": "verified"
@@ -1739,6 +1856,19 @@
       "checkedAt": "2026-12-14T15:00:22Z",
       "symbols": [
         "ADA"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
+      "id": "4957d08859b33a3e8371",
+      "institution": "XRP Ledger Foundation",
+      "title": "3.5.0-custom-1",
+      "sourceUrl": "https://github.com/XRPLF/xrpld/releases/tag/3.5.0-custom-1",
+      "publishedAt": "2026-09-29",
+      "checkedAt": "2026-12-14T16:44:37Z",
+      "symbols": [
+        "XRP"
       ],
       "category": "protocol",
       "status": "verified"
@@ -2250,8 +2380,8 @@
       "mode": "rss",
       "etag": "\"11472ad18cff567d3f57a4cef4d7b71b\"",
       "lastModified": "Thu, 10 Dec 2026 01:03:58 GMT",
-      "checkedAt": "2026-12-14T15:00:22Z",
-      "lastSuccess": "2026-12-14T15:00:22Z"
+      "checkedAt": "2026-12-14T16:44:37Z",
+      "lastSuccess": "2026-12-14T16:44:37Z"
     },
     {
       "id": "vaneck-rss",
@@ -2262,10 +2392,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "checkedAt": "2026-12-14T15:00:22Z",
+      "checkedAt": "2026-12-14T16:44:37Z",
       "etag": "\"1a596f0b5a2f1f937dd1d88c4bbbca7a\"",
       "lastModified": "Tue, 08 Dec 2026 15:34:12 GMT",
-      "lastSuccess": "2026-12-14T15:00:22Z"
+      "lastSuccess": "2026-12-14T16:44:37Z"
     },
     {
       "id": "sec",
@@ -2281,10 +2411,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "\"1797259884\"",
-      "lastModified": "Mon, 14 Dec 2026 14:51:24 GMT",
-      "checkedAt": "2026-12-14T15:00:22Z",
-      "lastSuccess": "2026-12-14T15:00:22Z"
+      "etag": "\"1797266649\"",
+      "lastModified": "Mon, 14 Dec 2026 16:44:09 GMT",
+      "checkedAt": "2026-12-14T16:44:37Z",
+      "lastSuccess": "2026-12-14T16:44:37Z"
     },
     {
       "id": "bitcoin-core",
@@ -2297,8 +2427,8 @@
       "mode": "rss",
       "etag": "W/\"68eb645854410cb6334c5bfab39f4805\"",
       "lastModified": null,
-      "checkedAt": "2026-12-14T15:00:22Z",
-      "lastSuccess": "2026-12-14T15:00:22Z"
+      "checkedAt": "2026-12-14T16:44:37Z",
+      "lastSuccess": "2026-12-14T16:44:37Z"
     },
     {
       "id": "rippled",
@@ -2309,10 +2439,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "W/\"a65a1dcced14e2bbcb816d242afaf714\"",
+      "etag": "W/\"b5255469c08acdad621ef64822060521\"",
       "lastModified": null,
-      "checkedAt": "2026-12-14T15:00:22Z",
-      "lastSuccess": "2026-12-14T15:00:22Z"
+      "checkedAt": "2026-12-14T16:44:37Z",
+      "lastSuccess": "2026-12-14T16:44:37Z"
     },
     {
       "id": "hiero",
@@ -2323,10 +2453,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "W/\"e24a12d0ac671fb2f201cfba370b4ba8\"",
+      "etag": "W/\"e656161377194f322f6a3028fa27d330\"",
       "lastModified": null,
-      "checkedAt": "2026-12-14T15:00:22Z",
-      "lastSuccess": "2026-12-14T15:00:22Z"
+      "checkedAt": "2026-12-14T16:44:37Z",
+      "lastSuccess": "2026-12-14T16:44:37Z"
     },
     {
       "id": "dogecoin-core",
@@ -2339,8 +2469,8 @@
       "mode": "rss",
       "etag": "W/\"88ee917bab02c2c094de49f0d7a61f2b\"",
       "lastModified": null,
-      "checkedAt": "2026-12-14T15:00:22Z",
-      "lastSuccess": "2026-12-14T15:00:22Z"
+      "checkedAt": "2026-12-14T16:44:37Z",
+      "lastSuccess": "2026-12-14T16:44:37Z"
     },
     {
       "id": "cardano-node",
@@ -2353,8 +2483,8 @@
       "mode": "rss",
       "etag": "W/\"d2a224a86509cd703448e6b4b569e691\"",
       "lastModified": null,
-      "checkedAt": "2026-12-14T15:00:22Z",
-      "lastSuccess": "2026-12-14T15:00:22Z"
+      "checkedAt": "2026-12-14T16:44:37Z",
+      "lastSuccess": "2026-12-14T16:44:37Z"
     },
     {
       "id": "standard-chartered",
