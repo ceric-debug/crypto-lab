@@ -10,20 +10,20 @@
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2026-12-15T20:38:35Z",
+      "lastAttemptAt": "2026-12-15T21:53:36Z",
       "month": "2026-12",
-      "requests": 435,
+      "requests": 436,
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T20:38:35Z",
+      "lastSuccessAt": "2026-12-15T21:53:36Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2026-12-15T20:38:35Z",
+      "lastAttemptAt": "2026-12-15T21:53:36Z",
       "month": "2026-12",
-      "requests": 435,
+      "requests": 436,
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T20:38:35Z",
+      "lastSuccessAt": "2026-12-15T21:53:36Z",
       "pauseUntil": null,
       "error": null
     },
@@ -37,20 +37,20 @@
       "error": null
     },
     "Fed de New York · taux": {
-      "lastAttemptAt": "2026-12-15T20:24:58Z",
+      "lastAttemptAt": "2026-12-15T21:53:36Z",
       "month": "2026-12",
-      "requests": 242,
+      "requests": 243,
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T20:24:58Z",
+      "lastSuccessAt": "2026-12-15T21:53:36Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · PCE": {
-      "lastAttemptAt": "2026-12-15T20:24:58Z",
+      "lastAttemptAt": "2026-12-15T21:53:36Z",
       "month": "2026-12",
-      "requests": 242,
+      "requests": 243,
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T20:24:58Z",
+      "lastSuccessAt": "2026-12-15T21:53:36Z",
       "pauseUntil": null,
       "error": null
     },
@@ -186,7 +186,7 @@
       "detail": "HTTP 403"
     }
   ],
-  "updatedAt": "2026-12-15T20:38:35Z",
+  "updatedAt": "2026-12-15T21:53:36Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {
