@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T11:57:00Z",
+  "updatedAt": "2026-12-18T12:56:00Z",
   "alerts": [
+    {
+      "id": "BTC-2026-12-17-momentum",
+      "type": "momentum",
+      "title": "Variation du momentum",
+      "detail": "Variation du rendement à 14 jours d’au moins 8 points.",
+      "importance": "Modérée",
+      "symbol": "BTC",
+      "date": "2026-12-17",
+      "source": "Coin Metrics Community",
+      "description": "Variation du rendement à 14 jours d’au moins 8 points."
+    },
+    {
+      "id": "XRP-2026-12-17-momentum",
+      "type": "momentum",
+      "title": "Variation du momentum",
+      "detail": "Variation du rendement à 14 jours d’au moins 8 points.",
+      "importance": "Modérée",
+      "symbol": "XRP",
+      "date": "2026-12-17",
+      "source": "Coin Metrics Community",
+      "description": "Variation du rendement à 14 jours d’au moins 8 points."
+    },
     {
       "id": "WLFI-2026-12-12-momentum",
       "type": "momentum",
