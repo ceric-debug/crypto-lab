@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T23:45:00Z",
+  "updatedAt": "2026-12-20T00:09:00Z",
   "days": [
     {
       "date": "2026-11-28",
@@ -5387,6 +5387,251 @@
               "id": "euphoria",
               "label": "Euphorie",
               "usd": 0.17009184183287043
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "assets": [
+        {
+          "symbol": "BTC",
+          "score": 60.60030711937863,
+          "coverage": 70,
+          "quality": 30.80141634208243,
+          "consensusDate": "2030-12-31",
+          "centralUsd": 480000,
+          "projection30": [
+            {
+              "id": "capitulation",
+              "label": "Capitulation",
+              "usd": 35361.06880595836
+            },
+            {
+              "id": "bearish",
+              "label": "Baissier",
+              "usd": 41434.967253958195
+            },
+            {
+              "id": "conservative",
+              "label": "Conservateur",
+              "usd": 44994.30895805106
+            },
+            {
+              "id": "central",
+              "label": "Central",
+              "usd": 46747.55570913772
+            },
+            {
+              "id": "bullish",
+              "label": "Haussier",
+              "usd": 51026.424713631335
+            },
+            {
+              "id": "euphoria",
+              "label": "Euphorie",
+              "usd": 56619.63525241758
+            }
+          ]
+        },
+        {
+          "symbol": "XRP",
+          "score": null,
+          "coverage": 40,
+          "quality": 27.5,
+          "consensusDate": null,
+          "centralUsd": null,
+          "projection30": [
+            {
+              "id": "capitulation",
+              "label": "Capitulation",
+              "usd": 0.5776042117603389
+            },
+            {
+              "id": "bearish",
+              "label": "Baissier",
+              "usd": 0.6620783339677031
+            },
+            {
+              "id": "conservative",
+              "label": "Conservateur",
+              "usd": 0.7193963459701834
+            },
+            {
+              "id": "central",
+              "label": "Central",
+              "usd": 0.759803326298609
+            },
+            {
+              "id": "bullish",
+              "label": "Haussier",
+              "usd": 0.8525663862243967
+            },
+            {
+              "id": "euphoria",
+              "label": "Euphorie",
+              "usd": 1.1348039900598197
+            }
+          ]
+        },
+        {
+          "symbol": "HBAR",
+          "score": null,
+          "coverage": 25,
+          "quality": 16.25,
+          "consensusDate": null,
+          "centralUsd": null,
+          "projection30": [
+            {
+              "id": "capitulation",
+              "label": "Capitulation",
+              "usd": 0.032724449271798614
+            },
+            {
+              "id": "bearish",
+              "label": "Baissier",
+              "usd": 0.03818599406054807
+            },
+            {
+              "id": "conservative",
+              "label": "Conservateur",
+              "usd": 0.041993982344474275
+            },
+            {
+              "id": "central",
+              "label": "Central",
+              "usd": 0.044785117000164604
+            },
+            {
+              "id": "bullish",
+              "label": "Haussier",
+              "usd": 0.053324099244830975
+            },
+            {
+              "id": "euphoria",
+              "label": "Euphorie",
+              "usd": 0.07871084919662066
+            }
+          ]
+        },
+        {
+          "symbol": "WLFI",
+          "score": null,
+          "coverage": 40,
+          "quality": 22.25,
+          "consensusDate": null,
+          "centralUsd": null,
+          "projection30": [
+            {
+              "id": "capitulation",
+              "label": "Capitulation",
+              "usd": 0.0038583978962621443
+            },
+            {
+              "id": "bearish",
+              "label": "Baissier",
+              "usd": 0.005229827821604073
+            },
+            {
+              "id": "conservative",
+              "label": "Conservateur",
+              "usd": 0.005880224858167755
+            },
+            {
+              "id": "central",
+              "label": "Central",
+              "usd": 0.006500676588823881
+            },
+            {
+              "id": "bullish",
+              "label": "Haussier",
+              "usd": 0.007197050359698507
+            },
+            {
+              "id": "euphoria",
+              "label": "Euphorie",
+              "usd": 0.008298499551054255
+            }
+          ]
+        },
+        {
+          "symbol": "DOGE",
+          "score": null,
+          "coverage": 40,
+          "quality": 27.5,
+          "consensusDate": null,
+          "centralUsd": null,
+          "projection30": [
+            {
+              "id": "capitulation",
+              "label": "Capitulation",
+              "usd": 0.03377877423361357
+            },
+            {
+              "id": "bearish",
+              "label": "Baissier",
+              "usd": 0.037881692012199555
+            },
+            {
+              "id": "conservative",
+              "label": "Conservateur",
+              "usd": 0.040961832373124264
+            },
+            {
+              "id": "central",
+              "label": "Central",
+              "usd": 0.04625574641463982
+            },
+            {
+              "id": "bullish",
+              "label": "Haussier",
+              "usd": 0.055194256924731476
+            },
+            {
+              "id": "euphoria",
+              "label": "Euphorie",
+              "usd": 0.06488304588390732
+            }
+          ]
+        },
+        {
+          "symbol": "ADA",
+          "score": null,
+          "coverage": 40,
+          "quality": 27.5,
+          "consensusDate": null,
+          "centralUsd": null,
+          "projection30": [
+            {
+              "id": "capitulation",
+              "label": "Capitulation",
+              "usd": 0.08727156135241534
+            },
+            {
+              "id": "bearish",
+              "label": "Baissier",
+              "usd": 0.09956308064469777
+            },
+            {
+              "id": "conservative",
+              "label": "Conservateur",
+              "usd": 0.11328667076968464
+            },
+            {
+              "id": "central",
+              "label": "Central",
+              "usd": 0.1256988248033157
+            },
+            {
+              "id": "bullish",
+              "label": "Haussier",
+              "usd": 0.14814708289368603
+            },
+            {
+              "id": "euphoria",
+              "label": "Euphorie",
+              "usd": 0.17191778549985964
             }
           ]
         }
