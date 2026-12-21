@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:58:48Z",
+  "generatedAt": "2026-12-21T15:53:04Z",
   "records": [
     {
       "id": "ark-2025-btc-2030-bear",
@@ -619,6 +619,19 @@
   ],
   "publications": [
     {
+      "id": "5aec709533c71b687c66",
+      "institution": "Bitcoin Core",
+      "title": "v30.6: Bitcoin Core 30.6 final",
+      "sourceUrl": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6",
+      "publishedAt": "2026-12-21",
+      "checkedAt": "2026-12-21T15:53:04Z",
+      "symbols": [
+        "BTC"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
       "id": "d1963426537fa034e5e9",
       "institution": "Intersect — Cardano Node",
       "title": "11.3.0 -- 2026-12-20",
@@ -637,7 +650,7 @@
       "title": "v31.4: Bitcoin Core 31.4 final",
       "sourceUrl": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4",
       "publishedAt": "2026-12-20",
-      "checkedAt": "2026-12-20T15:41:16Z",
+      "checkedAt": "2026-12-21T15:53:04Z",
       "symbols": [
         "BTC"
       ],
@@ -650,7 +663,7 @@
       "title": "v32.2: Bitcoin Core 32.2 final",
       "sourceUrl": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
       "publishedAt": "2026-12-20",
-      "checkedAt": "2026-12-20T15:41:16Z",
+      "checkedAt": "2026-12-21T15:53:04Z",
       "symbols": [
         "BTC"
       ],
@@ -1079,7 +1092,7 @@
       "title": "v30.6rc1: Bitcoin Core 30.6 release candidate 1",
       "sourceUrl": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6rc1",
       "publishedAt": "2026-12-10",
-      "checkedAt": "2026-12-20T15:41:16Z",
+      "checkedAt": "2026-12-21T15:53:04Z",
       "symbols": [
         "BTC"
       ],
@@ -1092,7 +1105,7 @@
       "title": "v32.2rc1: Bitcoin Core 32.2 release candidate 1",
       "sourceUrl": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2rc1",
       "publishedAt": "2026-12-10",
-      "checkedAt": "2026-12-20T15:41:16Z",
+      "checkedAt": "2026-12-21T15:53:04Z",
       "symbols": [
         "BTC"
       ],
@@ -1105,7 +1118,7 @@
       "title": "v31.4rc1: Bitcoin Core 31.4 release candidate 1",
       "sourceUrl": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4rc1",
       "publishedAt": "2026-12-10",
-      "checkedAt": "2026-12-20T15:41:16Z",
+      "checkedAt": "2026-12-21T15:53:04Z",
       "symbols": [
         "BTC"
       ],
@@ -1118,7 +1131,7 @@
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
       "publishedAt": "2026-12-08",
-      "checkedAt": "2026-12-21T14:58:48Z",
+      "checkedAt": "2026-12-21T15:53:04Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -1740,7 +1753,7 @@
       "title": "Bitcoin Core 30.5",
       "sourceUrl": "https://github.com/bitcoin/bitcoin/releases/tag/v30.5",
       "publishedAt": "2026-11-20",
-      "checkedAt": "2026-12-20T15:41:16Z",
+      "checkedAt": "2026-12-21T15:53:04Z",
       "symbols": [
         "BTC"
       ],
@@ -1753,7 +1766,7 @@
       "title": "Bitcoin Core 31.3",
       "sourceUrl": "https://github.com/bitcoin/bitcoin/releases/tag/v31.3",
       "publishedAt": "2026-11-20",
-      "checkedAt": "2026-12-20T15:41:16Z",
+      "checkedAt": "2026-12-21T15:53:04Z",
       "symbols": [
         "BTC"
       ],
@@ -1779,7 +1792,7 @@
       "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
       "publishedAt": "2026-11-19",
-      "checkedAt": "2026-12-21T14:58:48Z",
+      "checkedAt": "2026-12-21T15:53:04Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -1985,7 +1998,7 @@
       "title": "Bitcoin Core 31.2",
       "sourceUrl": "https://github.com/bitcoin/bitcoin/releases/tag/v31.2",
       "publishedAt": "2026-10-28",
-      "checkedAt": "2026-12-20T15:41:16Z",
+      "checkedAt": "2026-12-21T15:53:04Z",
       "symbols": [
         "BTC"
       ],
@@ -1998,7 +2011,7 @@
       "title": "Bitcoin Core 32.1",
       "sourceUrl": "https://github.com/bitcoin/bitcoin/releases/tag/v32.1",
       "publishedAt": "2026-10-28",
-      "checkedAt": "2026-12-20T15:41:16Z",
+      "checkedAt": "2026-12-21T15:53:04Z",
       "symbols": [
         "BTC"
       ],
@@ -2666,8 +2679,8 @@
       "mode": "rss",
       "etag": "\"a5532a8ffe66e74b48f794d62a08802a\"",
       "lastModified": "Thu, 17 Dec 2026 13:05:09 GMT",
-      "checkedAt": "2026-12-21T14:58:48Z",
-      "lastSuccess": "2026-12-21T14:58:48Z"
+      "checkedAt": "2026-12-21T15:53:04Z",
+      "lastSuccess": "2026-12-21T15:53:04Z"
     },
     {
       "id": "vaneck-rss",
@@ -2678,10 +2691,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "checkedAt": "2026-12-21T14:58:48Z",
+      "checkedAt": "2026-12-21T15:53:04Z",
       "etag": "\"5523ca479a9e481f79aea5e4725ed3e8\"",
       "lastModified": "Fri, 18 Dec 2026 16:12:56 GMT",
-      "lastSuccess": "2026-12-21T14:58:48Z"
+      "lastSuccess": "2026-12-21T15:53:04Z"
     },
     {
       "id": "sec",
@@ -2697,10 +2710,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "\"1797864951\"",
-      "lastModified": "Mon, 21 Dec 2026 14:55:51 GMT",
-      "checkedAt": "2026-12-21T14:58:48Z",
-      "lastSuccess": "2026-12-21T14:58:48Z"
+      "etag": "\"1797868133\"",
+      "lastModified": "Mon, 21 Dec 2026 15:48:53 GMT",
+      "checkedAt": "2026-12-21T15:53:04Z",
+      "lastSuccess": "2026-12-21T15:53:04Z"
     },
     {
       "id": "bitcoin-core",
@@ -2711,10 +2724,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "W/\"2306a91f52bc76f289cacf7641b6828b\"",
+      "etag": "W/\"88f9d406445ccf17df32467bbc12d170\"",
       "lastModified": null,
-      "checkedAt": "2026-12-21T14:58:48Z",
-      "lastSuccess": "2026-12-21T14:58:48Z"
+      "checkedAt": "2026-12-21T15:53:04Z",
+      "lastSuccess": "2026-12-21T15:53:04Z"
     },
     {
       "id": "rippled",
@@ -2727,8 +2740,8 @@
       "mode": "rss",
       "etag": "W/\"b5255469c08acdad621ef64822060521\"",
       "lastModified": null,
-      "checkedAt": "2026-12-21T14:58:48Z",
-      "lastSuccess": "2026-12-21T14:58:48Z"
+      "checkedAt": "2026-12-21T15:53:04Z",
+      "lastSuccess": "2026-12-21T15:53:04Z"
     },
     {
       "id": "hiero",
@@ -2741,8 +2754,8 @@
       "mode": "rss",
       "etag": "W/\"bb9d3907471b50635fb998ff839f8383\"",
       "lastModified": null,
-      "checkedAt": "2026-12-21T14:58:48Z",
-      "lastSuccess": "2026-12-21T14:58:48Z"
+      "checkedAt": "2026-12-21T15:53:04Z",
+      "lastSuccess": "2026-12-21T15:53:04Z"
     },
     {
       "id": "dogecoin-core",
@@ -2755,8 +2768,8 @@
       "mode": "rss",
       "etag": "W/\"88ee917bab02c2c094de49f0d7a61f2b\"",
       "lastModified": null,
-      "checkedAt": "2026-12-21T14:58:48Z",
-      "lastSuccess": "2026-12-21T14:58:48Z"
+      "checkedAt": "2026-12-21T15:53:04Z",
+      "lastSuccess": "2026-12-21T15:53:04Z"
     },
     {
       "id": "cardano-node",
@@ -2769,8 +2782,8 @@
       "mode": "rss",
       "etag": "W/\"30e7ad4cd418ccd702d65f616aef9e99\"",
       "lastModified": null,
-      "checkedAt": "2026-12-21T14:58:48Z",
-      "lastSuccess": "2026-12-21T14:58:48Z"
+      "checkedAt": "2026-12-21T15:53:04Z",
+      "lastSuccess": "2026-12-21T15:53:04Z"
     },
     {
       "id": "standard-chartered",
