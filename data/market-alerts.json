@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T13:01:00Z",
+  "updatedAt": "2026-12-21T13:27:00Z",
   "alerts": [
+    {
+      "id": "BTC-2026-12-20-momentum",
+      "type": "momentum",
+      "title": "Variation du momentum",
+      "detail": "Variation du rendement à 14 jours d’au moins 8 points.",
+      "importance": "Modérée",
+      "symbol": "BTC",
+      "date": "2026-12-20",
+      "source": "Coin Metrics Community",
+      "description": "Variation du rendement à 14 jours d’au moins 8 points."
+    },
+    {
+      "id": "DOGE-2026-12-20-momentum",
+      "type": "momentum",
+      "title": "Variation du momentum",
+      "detail": "Variation du rendement à 14 jours d’au moins 8 points.",
+      "importance": "Modérée",
+      "symbol": "DOGE",
+      "date": "2026-12-20",
+      "source": "Coin Metrics Community",
+      "description": "Variation du rendement à 14 jours d’au moins 8 points."
+    },
     {
       "id": "BTC-2026-12-19-momentum",
       "type": "momentum",
