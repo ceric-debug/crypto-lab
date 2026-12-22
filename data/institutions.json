@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T08:16:38Z",
+  "generatedAt": "2026-12-22T09:53:42Z",
   "records": [
     {
       "id": "ark-2025-btc-2030-bear",
@@ -1157,7 +1157,7 @@
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
       "publishedAt": "2026-12-08",
-      "checkedAt": "2026-12-22T08:16:38Z",
+      "checkedAt": "2026-12-22T09:53:42Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -1766,7 +1766,7 @@
       "title": "Crypto Investing for Skeptics and Believers Alike",
       "sourceUrl": "https://trendswithbenefitsbyvaneck.libsyn.com/crypto-investing-for-skeptics-and-believers-alike",
       "publishedAt": "2026-11-24",
-      "checkedAt": "2026-12-18T16:42:24Z",
+      "checkedAt": "2026-12-22T09:53:42Z",
       "symbols": [
         "BTC"
       ],
@@ -1818,7 +1818,7 @@
       "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
       "publishedAt": "2026-11-19",
-      "checkedAt": "2026-12-22T08:16:38Z",
+      "checkedAt": "2026-12-22T09:53:42Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -2308,7 +2308,7 @@
       "title": "Bitcoin's Next Move: Volatility, Cycles & Signals",
       "sourceUrl": "https://trendswithbenefitsbyvaneck.libsyn.com/bitcoins-next-move-volatility-cycles-signals",
       "publishedAt": "2026-02-11",
-      "checkedAt": "2026-12-18T16:42:24Z",
+      "checkedAt": "2026-12-22T09:53:42Z",
       "symbols": [
         "BTC"
       ],
@@ -2321,7 +2321,7 @@
       "title": "Reviewing Crypto Predictions with Matthew Sigel",
       "sourceUrl": "https://trendswithbenefitsbyvaneck.libsyn.com/reviewing-crypto-predictions-hits-and-misses-with-matthew-sigel",
       "publishedAt": "2025-02-03",
-      "checkedAt": "2026-12-18T16:42:24Z",
+      "checkedAt": "2026-12-22T09:53:42Z",
       "symbols": [
         "BTC"
       ],
@@ -2347,7 +2347,7 @@
       "title": "How Election Cycles and Seasonality Affect Market Patterns with Jeff Hirsch",
       "sourceUrl": "https://trendswithbenefitsbyvaneck.libsyn.com/how-election-cycles-and-seasonality-affect-market-patterns-with-jeff-hirsch",
       "publishedAt": "2024-10-08",
-      "checkedAt": "2026-12-18T16:42:24Z",
+      "checkedAt": "2026-12-22T09:53:42Z",
       "symbols": [
         "BTC"
       ],
@@ -2373,7 +2373,7 @@
       "title": "Supporting Bitcoin Core Developers with Brink",
       "sourceUrl": "https://trendswithbenefitsbyvaneck.libsyn.com/supporting-bitcoin-core-developers-with-brink",
       "publishedAt": "2024-03-19",
-      "checkedAt": "2026-12-18T16:42:24Z",
+      "checkedAt": "2026-12-22T09:53:42Z",
       "symbols": [
         "BTC"
       ],
@@ -2594,7 +2594,7 @@
       "title": "[Crypto Series 4] - Bad Actors in Bitcoin with Jake Chervinsky",
       "sourceUrl": "https://trendswithbenefitsbyvaneck.libsyn.com/bad-actors-in-bitcoin-with-jake-chervinsky",
       "publishedAt": "2021-06-29",
-      "checkedAt": "2026-12-18T16:42:24Z",
+      "checkedAt": "2026-12-22T09:53:42Z",
       "symbols": [
         "BTC"
       ],
@@ -2607,7 +2607,7 @@
       "title": "[Crypto Series 3] - How to Trade Bitcoin with Ari Paul",
       "sourceUrl": "https://trendswithbenefitsbyvaneck.libsyn.com/how-to-trade-bitcoin-with-ari-paul",
       "publishedAt": "2021-04-20",
-      "checkedAt": "2026-12-18T16:42:24Z",
+      "checkedAt": "2026-12-22T09:53:42Z",
       "symbols": [
         "BTC"
       ],
@@ -2620,7 +2620,7 @@
       "title": "[Crypto Series 2] - Bitcoin's Growing Popularity with Institutions",
       "sourceUrl": "https://trendswithbenefitsbyvaneck.libsyn.com/47-no-jargon-bitcoin-ep-2-bitcoins-growing-popularity-with-institutions-trends-with-benefits-march-9-2021",
       "publishedAt": "2021-03-09",
-      "checkedAt": "2026-12-18T16:42:24Z",
+      "checkedAt": "2026-12-22T09:53:42Z",
       "symbols": [
         "BTC"
       ],
@@ -2646,7 +2646,7 @@
       "title": "[Crypto Series 1] - What is Bitcoin with Pierre Rochard",
       "sourceUrl": "https://trendswithbenefitsbyvaneck.libsyn.com/44-no-jargon-bitcoin-ep-1-getting-to-know-bitcoin-with-pierre-rouchard",
       "publishedAt": "2021-02-05",
-      "checkedAt": "2026-12-18T16:42:24Z",
+      "checkedAt": "2026-12-22T09:53:42Z",
       "symbols": [
         "BTC"
       ],
@@ -2705,8 +2705,8 @@
       "mode": "rss",
       "etag": "\"a5532a8ffe66e74b48f794d62a08802a\"",
       "lastModified": "Thu, 17 Dec 2026 13:05:09 GMT",
-      "checkedAt": "2026-12-22T08:16:38Z",
-      "lastSuccess": "2026-12-22T08:16:38Z"
+      "checkedAt": "2026-12-22T09:53:42Z",
+      "lastSuccess": "2026-12-22T09:53:42Z"
     },
     {
       "id": "vaneck-rss",
@@ -2717,10 +2717,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "checkedAt": "2026-12-22T08:16:38Z",
-      "etag": "\"5523ca479a9e481f79aea5e4725ed3e8\"",
-      "lastModified": "Fri, 18 Dec 2026 16:12:56 GMT",
-      "lastSuccess": "2026-12-22T08:16:38Z"
+      "checkedAt": "2026-12-22T09:53:42Z",
+      "etag": "\"14a9964e117cd9d685e6766cd9e7b8bf\"",
+      "lastModified": "Tue, 22 Dec 2026 09:36:38 GMT",
+      "lastSuccess": "2026-12-22T09:53:42Z"
     },
     {
       "id": "sec",
@@ -2736,10 +2736,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "\"1797924629\"",
-      "lastModified": "Tue, 22 Dec 2026 07:30:29 GMT",
-      "checkedAt": "2026-12-22T08:16:38Z",
-      "lastSuccess": "2026-12-22T08:16:38Z"
+      "etag": "\"1797932787\"",
+      "lastModified": "Tue, 22 Dec 2026 09:46:27 GMT",
+      "checkedAt": "2026-12-22T09:53:42Z",
+      "lastSuccess": "2026-12-22T09:53:42Z"
     },
     {
       "id": "bitcoin-core",
@@ -2752,8 +2752,8 @@
       "mode": "rss",
       "etag": "W/\"88f9d406445ccf17df32467bbc12d170\"",
       "lastModified": null,
-      "checkedAt": "2026-12-22T08:16:38Z",
-      "lastSuccess": "2026-12-22T08:16:38Z"
+      "checkedAt": "2026-12-22T09:53:42Z",
+      "lastSuccess": "2026-12-22T09:53:42Z"
     },
     {
       "id": "rippled",
@@ -2766,8 +2766,8 @@
       "mode": "rss",
       "etag": "W/\"b5255469c08acdad621ef64822060521\"",
       "lastModified": null,
-      "checkedAt": "2026-12-22T08:16:38Z",
-      "lastSuccess": "2026-12-22T08:16:38Z"
+      "checkedAt": "2026-12-22T09:53:42Z",
+      "lastSuccess": "2026-12-22T09:53:42Z"
     },
     {
       "id": "hiero",
@@ -2780,8 +2780,8 @@
       "mode": "rss",
       "etag": "W/\"f1ca31963604127bd80a0b2f07425173\"",
       "lastModified": null,
-      "checkedAt": "2026-12-22T08:16:38Z",
-      "lastSuccess": "2026-12-22T08:16:38Z"
+      "checkedAt": "2026-12-22T09:53:42Z",
+      "lastSuccess": "2026-12-22T09:53:42Z"
     },
     {
       "id": "dogecoin-core",
@@ -2794,8 +2794,8 @@
       "mode": "rss",
       "etag": "W/\"88ee917bab02c2c094de49f0d7a61f2b\"",
       "lastModified": null,
-      "checkedAt": "2026-12-22T08:16:38Z",
-      "lastSuccess": "2026-12-22T08:16:38Z"
+      "checkedAt": "2026-12-22T09:53:42Z",
+      "lastSuccess": "2026-12-22T09:53:42Z"
     },
     {
       "id": "cardano-node",
@@ -2808,8 +2808,8 @@
       "mode": "rss",
       "etag": "W/\"ccaa6c35122fe42db6b3a3a35440f434\"",
       "lastModified": null,
-      "checkedAt": "2026-12-22T08:16:38Z",
-      "lastSuccess": "2026-12-22T08:16:38Z"
+      "checkedAt": "2026-12-22T09:53:42Z",
+      "lastSuccess": "2026-12-22T09:53:42Z"
     },
     {
       "id": "standard-chartered",
