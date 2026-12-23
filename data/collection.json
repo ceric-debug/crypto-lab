@@ -1,38 +1,38 @@
 {
   "sources": {
     "Coin Metrics · historique": {
-      "lastAttemptAt": "2026-12-22T13:25:06Z",
+      "lastAttemptAt": "2026-12-23T13:25:30Z",
       "month": "2026-12",
-      "requests": 22,
+      "requests": 23,
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T13:25:06Z",
+      "lastSuccessAt": "2026-12-23T13:25:30Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2026-12-23T12:59:30Z",
+      "lastAttemptAt": "2026-12-23T13:25:30Z",
       "month": "2026-12",
-      "requests": 818,
+      "requests": 819,
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T12:59:30Z",
+      "lastSuccessAt": "2026-12-23T13:25:30Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2026-12-23T12:59:30Z",
+      "lastAttemptAt": "2026-12-23T13:25:30Z",
       "month": "2026-12",
-      "requests": 818,
+      "requests": 819,
       "status": "ok",
-      "lastSuccessAt": "2026-12-23T12:59:30Z",
+      "lastSuccessAt": "2026-12-23T13:25:30Z",
       "pauseUntil": null,
       "error": null
     },
     "BCE · change": {
-      "lastAttemptAt": "2026-12-22T13:25:06Z",
+      "lastAttemptAt": "2026-12-23T13:25:30Z",
       "month": "2026-12",
-      "requests": 22,
+      "requests": 23,
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T13:25:06Z",
+      "lastSuccessAt": "2026-12-23T13:25:30Z",
       "pauseUntil": null,
       "error": null
     },
@@ -55,11 +55,11 @@
       "error": null
     },
     "Trésor US · taux 10 ans": {
-      "lastAttemptAt": "2026-12-22T13:25:06Z",
+      "lastAttemptAt": "2026-12-23T13:25:30Z",
       "month": "2026-12",
-      "requests": 22,
+      "requests": 23,
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T13:25:06Z",
+      "lastSuccessAt": "2026-12-23T13:25:30Z",
       "pauseUntil": null,
       "error": null
     },
@@ -109,49 +109,49 @@
       "error": null
     },
     "Hedera · offre": {
-      "lastAttemptAt": "2026-12-22T13:25:06Z",
+      "lastAttemptAt": "2026-12-23T13:25:30Z",
       "month": "2026-12",
-      "requests": 22,
+      "requests": 23,
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T13:25:06Z",
+      "lastSuccessAt": "2026-12-23T13:25:30Z",
       "pauseUntil": null,
       "error": null
     },
     "Fed · calendrier": {
-      "lastAttemptAt": "2026-12-22T13:25:06Z",
+      "lastAttemptAt": "2026-12-23T13:25:30Z",
       "month": "2026-12",
-      "requests": 22,
+      "requests": 23,
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T13:25:06Z",
+      "lastSuccessAt": "2026-12-23T13:25:30Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · calendrier courant": {
-      "lastAttemptAt": "2026-12-22T13:25:06Z",
+      "lastAttemptAt": "2026-12-23T13:25:30Z",
       "month": "2026-12",
-      "requests": 22,
+      "requests": 23,
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T13:25:06Z",
+      "lastSuccessAt": "2026-12-23T13:25:30Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · calendrier suivant": {
-      "lastAttemptAt": "2026-12-22T13:25:06Z",
+      "lastAttemptAt": "2026-12-23T13:25:30Z",
       "month": "2026-12",
-      "requests": 22,
+      "requests": 23,
       "status": "ok",
       "pauseUntil": null,
       "error": null,
-      "lastSuccessAt": "2026-12-22T13:25:06Z"
+      "lastSuccessAt": "2026-12-23T13:25:30Z"
     },
     "BLS · calendrier": {
-      "lastAttemptAt": "2026-12-22T13:25:06Z",
+      "lastAttemptAt": "2026-12-23T13:25:30Z",
       "month": "2026-12",
-      "requests": 22,
+      "requests": 23,
       "status": "ok",
       "pauseUntil": null,
       "error": null,
-      "lastSuccessAt": "2026-12-22T13:25:06Z"
+      "lastSuccessAt": "2026-12-23T13:25:30Z"
     }
   },
   "journal": [
@@ -186,7 +186,7 @@
       "detail": "HTTP 403"
     }
   ],
-  "updatedAt": "2026-12-23T12:59:30Z",
+  "updatedAt": "2026-12-23T13:25:30Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {
