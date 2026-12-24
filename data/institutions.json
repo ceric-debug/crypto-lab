@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T10:55:48Z",
+  "generatedAt": "2026-12-24T11:49:35Z",
   "records": [
     {
       "id": "ark-2025-btc-2030-bear",
@@ -632,6 +632,19 @@
       "status": "verified"
     },
     {
+      "id": "9b3ad69bc83569d945a5",
+      "institution": "Intersect — Cardano Node",
+      "title": "12.0.0 -- 2026-12-24",
+      "sourceUrl": "https://github.com/IntersectMBO/cardano-node/releases/tag/12.0.0",
+      "publishedAt": "2026-12-24",
+      "checkedAt": "2026-12-24T11:49:35Z",
+      "symbols": [
+        "ADA"
+      ],
+      "category": "protocol",
+      "status": "verified"
+    },
+    {
       "id": "224be840c8b9708781d4",
       "institution": "Hiero",
       "title": "v0.80.0-rc.9",
@@ -793,7 +806,7 @@
       "title": "11.3.0",
       "sourceUrl": "https://github.com/IntersectMBO/cardano-node/releases/tag/11.3.0",
       "publishedAt": "2026-12-21",
-      "checkedAt": "2026-12-21T21:45:09Z",
+      "checkedAt": "2026-12-24T11:49:35Z",
       "symbols": [
         "ADA"
       ],
@@ -1066,7 +1079,7 @@
       "title": "11.2.4",
       "sourceUrl": "https://github.com/IntersectMBO/cardano-node/releases/tag/11.2.4",
       "publishedAt": "2026-12-16",
-      "checkedAt": "2026-12-21T21:45:09Z",
+      "checkedAt": "2026-12-24T11:49:35Z",
       "symbols": [
         "ADA"
       ],
@@ -1287,7 +1300,7 @@
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
       "publishedAt": "2026-12-08",
-      "checkedAt": "2026-12-24T10:55:48Z",
+      "checkedAt": "2026-12-24T11:49:35Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -1935,7 +1948,7 @@
       "title": "11.2.3",
       "sourceUrl": "https://github.com/IntersectMBO/cardano-node/releases/tag/11.2.3",
       "publishedAt": "2026-11-19",
-      "checkedAt": "2026-12-21T21:45:09Z",
+      "checkedAt": "2026-12-24T11:49:35Z",
       "symbols": [
         "ADA"
       ],
@@ -1948,7 +1961,7 @@
       "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
       "publishedAt": "2026-11-19",
-      "checkedAt": "2026-12-24T10:55:48Z",
+      "checkedAt": "2026-12-24T11:49:35Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -1959,7 +1972,7 @@
       "title": "11.2.2",
       "sourceUrl": "https://github.com/IntersectMBO/cardano-node/releases/tag/11.2.2",
       "publishedAt": "2026-11-17",
-      "checkedAt": "2026-12-21T21:45:09Z",
+      "checkedAt": "2026-12-24T11:49:35Z",
       "symbols": [
         "ADA"
       ],
@@ -1972,7 +1985,7 @@
       "title": "11.2.1",
       "sourceUrl": "https://github.com/IntersectMBO/cardano-node/releases/tag/11.2.1",
       "publishedAt": "2026-11-13",
-      "checkedAt": "2026-12-21T21:45:09Z",
+      "checkedAt": "2026-12-24T11:49:35Z",
       "symbols": [
         "ADA"
       ],
@@ -2115,7 +2128,7 @@
       "title": "11.2.0",
       "sourceUrl": "https://github.com/IntersectMBO/cardano-node/releases/tag/11.2.0",
       "publishedAt": "2026-11-04",
-      "checkedAt": "2026-12-21T21:45:09Z",
+      "checkedAt": "2026-12-24T11:49:35Z",
       "symbols": [
         "ADA"
       ],
@@ -2308,7 +2321,7 @@
       "title": "11.1.3",
       "sourceUrl": "https://github.com/IntersectMBO/cardano-node/releases/tag/11.1.3",
       "publishedAt": "2026-09-29",
-      "checkedAt": "2026-12-21T21:45:09Z",
+      "checkedAt": "2026-12-24T11:49:35Z",
       "symbols": [
         "ADA"
       ],
@@ -2373,7 +2386,7 @@
       "title": "11.1.2",
       "sourceUrl": "https://github.com/IntersectMBO/cardano-node/releases/tag/11.1.2",
       "publishedAt": "2026-09-17",
-      "checkedAt": "2026-12-21T21:45:09Z",
+      "checkedAt": "2026-12-24T11:49:35Z",
       "symbols": [
         "ADA"
       ],
@@ -2399,7 +2412,7 @@
       "title": "11.1.1",
       "sourceUrl": "https://github.com/IntersectMBO/cardano-node/releases/tag/11.1.1",
       "publishedAt": "2026-09-16",
-      "checkedAt": "2026-12-21T21:45:09Z",
+      "checkedAt": "2026-12-24T11:49:35Z",
       "symbols": [
         "ADA"
       ],
@@ -2835,8 +2848,8 @@
       "mode": "rss",
       "etag": "\"284a91e4f38e7297502cad443bd160bf\"",
       "lastModified": "Thu, 24 Dec 2026 01:04:17 GMT",
-      "checkedAt": "2026-12-24T10:55:48Z",
-      "lastSuccess": "2026-12-24T10:55:48Z"
+      "checkedAt": "2026-12-24T11:49:35Z",
+      "lastSuccess": "2026-12-24T11:49:35Z"
     },
     {
       "id": "vaneck-rss",
@@ -2847,10 +2860,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "checkedAt": "2026-12-24T10:55:48Z",
+      "checkedAt": "2026-12-24T11:49:35Z",
       "etag": "\"70cfa9cf36ac5d4ddd22560364f854fc\"",
       "lastModified": "Tue, 22 Dec 2026 17:22:34 GMT",
-      "lastSuccess": "2026-12-24T10:55:48Z"
+      "lastSuccess": "2026-12-24T11:49:35Z"
     },
     {
       "id": "sec",
@@ -2866,10 +2879,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "\"1798107497\"",
-      "lastModified": "Thu, 24 Dec 2026 10:18:17 GMT",
-      "checkedAt": "2026-12-24T10:55:48Z",
-      "lastSuccess": "2026-12-24T10:55:48Z"
+      "etag": "\"1798112831\"",
+      "lastModified": "Thu, 24 Dec 2026 11:47:11 GMT",
+      "checkedAt": "2026-12-24T11:49:35Z",
+      "lastSuccess": "2026-12-24T11:49:35Z"
     },
     {
       "id": "bitcoin-core",
@@ -2882,8 +2895,8 @@
       "mode": "rss",
       "etag": "W/\"88f9d406445ccf17df32467bbc12d170\"",
       "lastModified": null,
-      "checkedAt": "2026-12-24T10:55:48Z",
-      "lastSuccess": "2026-12-24T10:55:48Z"
+      "checkedAt": "2026-12-24T11:49:35Z",
+      "lastSuccess": "2026-12-24T11:49:35Z"
     },
     {
       "id": "rippled",
@@ -2896,8 +2909,8 @@
       "mode": "rss",
       "etag": "W/\"b5255469c08acdad621ef64822060521\"",
       "lastModified": null,
-      "checkedAt": "2026-12-24T10:55:48Z",
-      "lastSuccess": "2026-12-24T10:55:48Z"
+      "checkedAt": "2026-12-24T11:49:35Z",
+      "lastSuccess": "2026-12-24T11:49:35Z"
     },
     {
       "id": "hiero",
@@ -2910,8 +2923,8 @@
       "mode": "rss",
       "etag": "W/\"7fff8e058006fc535344ad221225e14c\"",
       "lastModified": null,
-      "checkedAt": "2026-12-24T10:55:48Z",
-      "lastSuccess": "2026-12-24T10:55:48Z"
+      "checkedAt": "2026-12-24T11:49:35Z",
+      "lastSuccess": "2026-12-24T11:49:35Z"
     },
     {
       "id": "dogecoin-core",
@@ -2924,8 +2937,8 @@
       "mode": "rss",
       "etag": "W/\"88ee917bab02c2c094de49f0d7a61f2b\"",
       "lastModified": null,
-      "checkedAt": "2026-12-24T10:55:48Z",
-      "lastSuccess": "2026-12-24T10:55:48Z"
+      "checkedAt": "2026-12-24T11:49:35Z",
+      "lastSuccess": "2026-12-24T11:49:35Z"
     },
     {
       "id": "cardano-node",
@@ -2936,10 +2949,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "W/\"ccaa6c35122fe42db6b3a3a35440f434\"",
+      "etag": "W/\"e212637007f03853019c5336bb305795\"",
       "lastModified": null,
-      "checkedAt": "2026-12-24T10:55:48Z",
-      "lastSuccess": "2026-12-24T10:55:48Z"
+      "checkedAt": "2026-12-24T11:49:35Z",
+      "lastSuccess": "2026-12-24T11:49:35Z"
     },
     {
       "id": "standard-chartered",
