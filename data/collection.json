@@ -10,20 +10,20 @@
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2026-12-25T10:48:13Z",
+      "lastAttemptAt": "2026-12-25T11:03:20Z",
       "month": "2026-12",
-      "requests": 910,
+      "requests": 911,
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T10:48:13Z",
+      "lastSuccessAt": "2026-12-25T11:03:20Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2026-12-25T10:48:13Z",
+      "lastAttemptAt": "2026-12-25T11:03:20Z",
       "month": "2026-12",
-      "requests": 910,
+      "requests": 911,
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T10:48:13Z",
+      "lastSuccessAt": "2026-12-25T11:03:20Z",
       "pauseUntil": null,
       "error": null
     },
@@ -64,29 +64,29 @@
       "error": null
     },
     "BLS · ipc": {
-      "lastAttemptAt": "2026-12-25T04:58:48Z",
+      "lastAttemptAt": "2026-12-25T11:03:20Z",
       "month": "2026-12",
-      "requests": 93,
+      "requests": 94,
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T04:58:48Z",
+      "lastSuccessAt": "2026-12-25T11:03:20Z",
       "pauseUntil": null,
       "error": null
     },
     "BLS · emploi": {
-      "lastAttemptAt": "2026-12-25T04:58:48Z",
+      "lastAttemptAt": "2026-12-25T11:03:20Z",
       "month": "2026-12",
-      "requests": 93,
+      "requests": 94,
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T04:58:48Z",
+      "lastSuccessAt": "2026-12-25T11:03:20Z",
       "pauseUntil": null,
       "error": null
     },
     "BLS · chomage": {
-      "lastAttemptAt": "2026-12-25T04:58:48Z",
+      "lastAttemptAt": "2026-12-25T11:03:20Z",
       "month": "2026-12",
-      "requests": 93,
+      "requests": 94,
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T04:58:48Z",
+      "lastSuccessAt": "2026-12-25T11:03:20Z",
       "pauseUntil": null,
       "error": null
     },
@@ -191,7 +191,7 @@
       "detail": "ValueError"
     }
   ],
-  "updatedAt": "2026-12-25T10:48:13Z",
+  "updatedAt": "2026-12-25T11:03:20Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {
