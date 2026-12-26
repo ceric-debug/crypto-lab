@@ -1,38 +1,38 @@
 {
   "sources": {
     "Coin Metrics · historique": {
-      "lastAttemptAt": "2026-12-25T13:56:02Z",
+      "lastAttemptAt": "2026-12-26T13:57:20Z",
       "month": "2026-12",
-      "requests": 25,
+      "requests": 26,
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T13:56:02Z",
+      "lastSuccessAt": "2026-12-26T13:57:20Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2026-12-26T13:47:18Z",
+      "lastAttemptAt": "2026-12-26T13:57:20Z",
       "month": "2026-12",
-      "requests": 967,
+      "requests": 968,
       "status": "ok",
-      "lastSuccessAt": "2026-12-26T13:47:18Z",
+      "lastSuccessAt": "2026-12-26T13:57:20Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2026-12-26T13:47:18Z",
+      "lastAttemptAt": "2026-12-26T13:57:20Z",
       "month": "2026-12",
-      "requests": 967,
+      "requests": 968,
       "status": "ok",
-      "lastSuccessAt": "2026-12-26T13:47:18Z",
+      "lastSuccessAt": "2026-12-26T13:57:20Z",
       "pauseUntil": null,
       "error": null
     },
     "BCE · change": {
-      "lastAttemptAt": "2026-12-25T13:56:02Z",
+      "lastAttemptAt": "2026-12-26T13:57:20Z",
       "month": "2026-12",
-      "requests": 25,
+      "requests": 26,
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T13:56:02Z",
+      "lastSuccessAt": "2026-12-26T13:57:20Z",
       "pauseUntil": null,
       "error": null
     },
@@ -55,11 +55,11 @@
       "error": null
     },
     "Trésor US · taux 10 ans": {
-      "lastAttemptAt": "2026-12-25T13:56:02Z",
+      "lastAttemptAt": "2026-12-26T13:57:20Z",
       "month": "2026-12",
-      "requests": 25,
+      "requests": 26,
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T13:56:02Z",
+      "lastSuccessAt": "2026-12-26T13:57:20Z",
       "pauseUntil": null,
       "error": null
     },
@@ -109,49 +109,49 @@
       "error": null
     },
     "Hedera · offre": {
-      "lastAttemptAt": "2026-12-25T13:56:02Z",
+      "lastAttemptAt": "2026-12-26T13:57:20Z",
       "month": "2026-12",
-      "requests": 25,
+      "requests": 26,
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T13:56:02Z",
+      "lastSuccessAt": "2026-12-26T13:57:20Z",
       "pauseUntil": null,
       "error": null
     },
     "Fed · calendrier": {
-      "lastAttemptAt": "2026-12-25T13:56:02Z",
+      "lastAttemptAt": "2026-12-26T13:57:20Z",
       "month": "2026-12",
-      "requests": 25,
+      "requests": 26,
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T13:56:02Z",
+      "lastSuccessAt": "2026-12-26T13:57:20Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · calendrier courant": {
-      "lastAttemptAt": "2026-12-25T13:56:02Z",
+      "lastAttemptAt": "2026-12-26T13:57:20Z",
       "month": "2026-12",
-      "requests": 25,
+      "requests": 26,
       "status": "erreur",
       "lastSuccessAt": "2026-12-23T13:25:30Z",
-      "pauseUntil": "2026-12-26T13:51:02Z",
+      "pauseUntil": "2026-12-27T13:52:20Z",
       "error": "ValueError"
     },
     "BEA · calendrier suivant": {
-      "lastAttemptAt": "2026-12-25T13:56:02Z",
+      "lastAttemptAt": "2026-12-26T13:57:20Z",
       "month": "2026-12",
-      "requests": 25,
+      "requests": 26,
       "status": "ok",
       "pauseUntil": null,
       "error": null,
-      "lastSuccessAt": "2026-12-25T13:56:02Z"
+      "lastSuccessAt": "2026-12-26T13:57:20Z"
     },
     "BLS · calendrier": {
-      "lastAttemptAt": "2026-12-25T13:56:02Z",
+      "lastAttemptAt": "2026-12-26T13:57:20Z",
       "month": "2026-12",
-      "requests": 25,
+      "requests": 26,
       "status": "ok",
       "pauseUntil": null,
       "error": null,
-      "lastSuccessAt": "2026-12-25T13:56:02Z"
+      "lastSuccessAt": "2026-12-26T13:57:20Z"
     }
   },
   "journal": [
@@ -194,9 +194,14 @@
       "date": "2026-12-25T13:56:02Z",
       "source": "BEA · calendrier courant",
       "detail": "ValueError"
+    },
+    {
+      "date": "2026-12-26T13:57:20Z",
+      "source": "BEA · calendrier courant",
+      "detail": "ValueError"
     }
   ],
-  "updatedAt": "2026-12-26T13:47:18Z",
+  "updatedAt": "2026-12-26T13:57:20Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {

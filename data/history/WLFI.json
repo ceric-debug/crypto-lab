@@ -5,7 +5,7 @@
   "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
   "frequency": "1d",
   "currency": "USD",
-  "updatedAt": "2026-12-25T13:56:02Z",
+  "updatedAt": "2026-12-26T13:57:20Z",
   "points": [
     {
       "date": "2025-09-01",
@@ -5216,7 +5216,7 @@
       "high": null,
       "low": null,
       "close": 0.00668910646382005,
-      "closeEur": 0.00627057991537535,
+      "closeEur": null,
       "volume": 16932276.1696171,
       "marketCap": 178419214.89790925,
       "totalSupply": null
@@ -5285,6 +5285,17 @@
       "closeEur": 0.00650469125055012,
       "volume": 17843645.7387726,
       "marketCap": 185625485.95487157,
+      "totalSupply": null
+    },
+    {
+      "date": "2026-12-25",
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": 0.00673287883696462,
+      "closeEur": 0.00629430259585997,
+      "volume": 13550158.50163,
+      "marketCap": 179526193.3848233,
       "totalSupply": null
     }
   ]
