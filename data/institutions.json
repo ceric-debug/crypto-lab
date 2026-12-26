@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T03:49:08Z",
+  "generatedAt": "2026-12-26T04:50:47Z",
   "records": [
     {
       "id": "ark-2025-btc-2030-bear",
@@ -1326,7 +1326,7 @@
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
       "publishedAt": "2026-12-08",
-      "checkedAt": "2026-12-26T02:50:38Z",
+      "checkedAt": "2026-12-26T04:50:47Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -1987,7 +1987,7 @@
       "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
       "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
       "publishedAt": "2026-11-19",
-      "checkedAt": "2026-12-26T02:50:38Z",
+      "checkedAt": "2026-12-26T04:50:47Z",
       "symbols": [],
       "category": "regulatory",
       "status": "verified"
@@ -2874,8 +2874,8 @@
       "mode": "rss",
       "etag": "\"284a91e4f38e7297502cad443bd160bf\"",
       "lastModified": "Thu, 24 Dec 2026 01:04:17 GMT",
-      "checkedAt": "2026-12-26T03:49:08Z",
-      "lastSuccess": "2026-12-26T03:49:08Z"
+      "checkedAt": "2026-12-26T04:50:47Z",
+      "lastSuccess": "2026-12-26T04:50:47Z"
     },
     {
       "id": "vaneck-rss",
@@ -2886,10 +2886,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "checkedAt": "2026-12-26T03:49:08Z",
+      "checkedAt": "2026-12-26T04:50:47Z",
       "etag": "\"70cfa9cf36ac5d4ddd22560364f854fc\"",
       "lastModified": "Tue, 22 Dec 2026 17:22:34 GMT",
-      "lastSuccess": "2026-12-26T03:49:08Z"
+      "lastSuccess": "2026-12-26T04:50:47Z"
     },
     {
       "id": "sec",
@@ -2905,10 +2905,10 @@
       ],
       "status": "verified",
       "mode": "rss",
-      "etag": "\"1798253428\"",
-      "lastModified": "Sat, 26 Dec 2026 02:50:28 GMT",
-      "checkedAt": "2026-12-26T03:49:08Z",
-      "lastSuccess": "2026-12-26T03:49:08Z"
+      "etag": "\"1798259884\"",
+      "lastModified": "Sat, 26 Dec 2026 04:38:04 GMT",
+      "checkedAt": "2026-12-26T04:50:47Z",
+      "lastSuccess": "2026-12-26T04:50:47Z"
     },
     {
       "id": "bitcoin-core",
@@ -2921,8 +2921,8 @@
       "mode": "rss",
       "etag": "W/\"88f9d406445ccf17df32467bbc12d170\"",
       "lastModified": null,
-      "checkedAt": "2026-12-26T03:49:08Z",
-      "lastSuccess": "2026-12-26T03:49:08Z"
+      "checkedAt": "2026-12-26T04:50:47Z",
+      "lastSuccess": "2026-12-26T04:50:47Z"
     },
     {
       "id": "rippled",
@@ -2935,8 +2935,8 @@
       "mode": "rss",
       "etag": "W/\"b5255469c08acdad621ef64822060521\"",
       "lastModified": null,
-      "checkedAt": "2026-12-26T03:49:08Z",
-      "lastSuccess": "2026-12-26T03:49:08Z"
+      "checkedAt": "2026-12-26T04:50:47Z",
+      "lastSuccess": "2026-12-26T04:50:47Z"
     },
     {
       "id": "hiero",
@@ -2949,8 +2949,8 @@
       "mode": "rss",
       "etag": "W/\"8e9b1aaf38bdc7ab330851e27e490128\"",
       "lastModified": null,
-      "checkedAt": "2026-12-26T03:49:08Z",
-      "lastSuccess": "2026-12-26T03:49:08Z"
+      "checkedAt": "2026-12-26T04:50:47Z",
+      "lastSuccess": "2026-12-26T04:50:47Z"
     },
     {
       "id": "dogecoin-core",
@@ -2963,8 +2963,8 @@
       "mode": "rss",
       "etag": "W/\"88ee917bab02c2c094de49f0d7a61f2b\"",
       "lastModified": null,
-      "checkedAt": "2026-12-26T03:49:08Z",
-      "lastSuccess": "2026-12-26T03:49:08Z"
+      "checkedAt": "2026-12-26T04:50:47Z",
+      "lastSuccess": "2026-12-26T04:50:47Z"
     },
     {
       "id": "cardano-node",
@@ -2977,8 +2977,8 @@
       "mode": "rss",
       "etag": "W/\"21abc4dd567536c3aa454752e747d9e3\"",
       "lastModified": null,
-      "checkedAt": "2026-12-26T03:49:08Z",
-      "lastSuccess": "2026-12-26T03:49:08Z"
+      "checkedAt": "2026-12-26T04:50:47Z",
+      "lastSuccess": "2026-12-26T04:50:47Z"
     },
     {
       "id": "standard-chartered",
