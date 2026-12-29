@@ -1,65 +1,65 @@
 {
   "sources": {
     "Coin Metrics · historique": {
-      "lastAttemptAt": "2026-12-28T17:18:36Z",
+      "lastAttemptAt": "2026-12-29T18:46:26Z",
       "month": "2026-12",
-      "requests": 28,
+      "requests": 29,
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T17:18:36Z",
+      "lastSuccessAt": "2026-12-29T18:46:26Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2026-12-29T16:45:31Z",
+      "lastAttemptAt": "2026-12-29T18:46:26Z",
       "month": "2026-12",
-      "requests": 1067,
+      "requests": 1068,
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T16:45:31Z",
+      "lastSuccessAt": "2026-12-29T18:46:26Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2026-12-29T16:45:31Z",
+      "lastAttemptAt": "2026-12-29T18:46:26Z",
       "month": "2026-12",
-      "requests": 1067,
+      "requests": 1068,
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T16:45:31Z",
+      "lastSuccessAt": "2026-12-29T18:46:26Z",
       "pauseUntil": null,
       "error": null
     },
     "BCE · change": {
-      "lastAttemptAt": "2026-12-28T17:18:36Z",
+      "lastAttemptAt": "2026-12-29T18:46:26Z",
       "month": "2026-12",
-      "requests": 28,
+      "requests": 29,
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T17:18:36Z",
+      "lastSuccessAt": "2026-12-29T18:46:26Z",
       "pauseUntil": null,
       "error": null
     },
     "Fed de New York · taux": {
-      "lastAttemptAt": "2026-12-29T16:45:31Z",
+      "lastAttemptAt": "2026-12-29T18:46:26Z",
       "month": "2026-12",
-      "requests": 517,
+      "requests": 518,
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T16:45:31Z",
+      "lastSuccessAt": "2026-12-29T18:46:26Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · PCE": {
-      "lastAttemptAt": "2026-12-29T16:45:31Z",
+      "lastAttemptAt": "2026-12-29T18:46:26Z",
       "month": "2026-12",
-      "requests": 517,
+      "requests": 518,
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T16:45:31Z",
+      "lastSuccessAt": "2026-12-29T18:46:26Z",
       "pauseUntil": null,
       "error": null
     },
     "Trésor US · taux 10 ans": {
-      "lastAttemptAt": "2026-12-28T17:18:36Z",
+      "lastAttemptAt": "2026-12-29T18:46:26Z",
       "month": "2026-12",
-      "requests": 28,
+      "requests": 29,
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T17:18:36Z",
+      "lastSuccessAt": "2026-12-29T18:46:26Z",
       "pauseUntil": null,
       "error": null
     },
@@ -109,49 +109,49 @@
       "error": null
     },
     "Hedera · offre": {
-      "lastAttemptAt": "2026-12-28T17:18:36Z",
+      "lastAttemptAt": "2026-12-29T18:46:26Z",
       "month": "2026-12",
-      "requests": 28,
+      "requests": 29,
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T17:18:36Z",
+      "lastSuccessAt": "2026-12-29T18:46:26Z",
       "pauseUntil": null,
       "error": null
     },
     "Fed · calendrier": {
-      "lastAttemptAt": "2026-12-28T17:18:36Z",
+      "lastAttemptAt": "2026-12-29T18:46:26Z",
       "month": "2026-12",
-      "requests": 28,
+      "requests": 29,
       "status": "ok",
-      "lastSuccessAt": "2026-12-28T17:18:36Z",
+      "lastSuccessAt": "2026-12-29T18:46:26Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · calendrier courant": {
-      "lastAttemptAt": "2026-12-28T17:18:36Z",
+      "lastAttemptAt": "2026-12-29T18:46:26Z",
       "month": "2026-12",
-      "requests": 28,
+      "requests": 29,
       "status": "erreur",
       "lastSuccessAt": "2026-12-23T13:25:30Z",
-      "pauseUntil": "2026-12-29T17:13:36Z",
+      "pauseUntil": "2026-12-30T18:41:26Z",
       "error": "ValueError"
     },
     "BEA · calendrier suivant": {
-      "lastAttemptAt": "2026-12-28T17:18:36Z",
+      "lastAttemptAt": "2026-12-29T18:46:26Z",
       "month": "2026-12",
-      "requests": 28,
+      "requests": 29,
       "status": "ok",
       "pauseUntil": null,
       "error": null,
-      "lastSuccessAt": "2026-12-28T17:18:36Z"
+      "lastSuccessAt": "2026-12-29T18:46:26Z"
     },
     "BLS · calendrier": {
-      "lastAttemptAt": "2026-12-28T17:18:36Z",
+      "lastAttemptAt": "2026-12-29T18:46:26Z",
       "month": "2026-12",
-      "requests": 28,
+      "requests": 29,
       "status": "ok",
       "pauseUntil": null,
       "error": null,
-      "lastSuccessAt": "2026-12-28T17:18:36Z"
+      "lastSuccessAt": "2026-12-29T18:46:26Z"
     }
   },
   "journal": [
@@ -209,9 +209,14 @@
       "date": "2026-12-28T17:18:36Z",
       "source": "BEA · calendrier courant",
       "detail": "ValueError"
+    },
+    {
+      "date": "2026-12-29T18:46:26Z",
+      "source": "BEA · calendrier courant",
+      "detail": "ValueError"
     }
   ],
-  "updatedAt": "2026-12-29T16:45:31Z",
+  "updatedAt": "2026-12-29T18:46:26Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {
