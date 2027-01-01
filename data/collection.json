@@ -10,20 +10,20 @@
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2027-01-01T00:24:14Z",
+      "lastAttemptAt": "2027-01-01T02:04:34Z",
       "month": "2027-01",
-      "requests": 1,
+      "requests": 2,
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T00:24:14Z",
+      "lastSuccessAt": "2027-01-01T02:04:34Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2027-01-01T00:24:14Z",
+      "lastAttemptAt": "2027-01-01T02:04:34Z",
       "month": "2027-01",
-      "requests": 1,
+      "requests": 2,
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T00:24:14Z",
+      "lastSuccessAt": "2027-01-01T02:04:34Z",
       "pauseUntil": null,
       "error": null
     },
@@ -37,20 +37,20 @@
       "error": null
     },
     "Fed de New York · taux": {
-      "lastAttemptAt": "2027-01-01T00:24:14Z",
+      "lastAttemptAt": "2027-01-01T02:04:34Z",
       "month": "2027-01",
-      "requests": 1,
+      "requests": 2,
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T00:24:14Z",
+      "lastSuccessAt": "2027-01-01T02:04:34Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · PCE": {
-      "lastAttemptAt": "2027-01-01T00:24:14Z",
+      "lastAttemptAt": "2027-01-01T02:04:34Z",
       "month": "2027-01",
-      "requests": 1,
+      "requests": 2,
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T00:24:14Z",
+      "lastSuccessAt": "2027-01-01T02:04:34Z",
       "pauseUntil": null,
       "error": null
     },
@@ -91,20 +91,20 @@
       "error": null
     },
     "Coin Metrics · on-chain": {
-      "lastAttemptAt": "2026-12-31T21:26:59Z",
-      "month": "2026-12",
-      "requests": 166,
+      "lastAttemptAt": "2027-01-01T02:04:34Z",
+      "month": "2027-01",
+      "requests": 1,
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T21:26:59Z",
+      "lastSuccessAt": "2027-01-01T02:04:34Z",
       "pauseUntil": null,
       "error": null
     },
     "Hedera · staking": {
-      "lastAttemptAt": "2026-12-31T21:26:59Z",
-      "month": "2026-12",
-      "requests": 166,
+      "lastAttemptAt": "2027-01-01T02:04:34Z",
+      "month": "2027-01",
+      "requests": 1,
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T21:26:59Z",
+      "lastSuccessAt": "2027-01-01T02:04:34Z",
       "pauseUntil": null,
       "error": null
     },
@@ -231,7 +231,7 @@
       "detail": "ValueError"
     }
   ],
-  "updatedAt": "2027-01-01T00:24:14Z",
+  "updatedAt": "2027-01-01T02:04:34Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {
