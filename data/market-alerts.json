@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T23:52:00Z",
+  "updatedAt": "2027-01-02T03:51:00Z",
   "alerts": [
+    {
+      "id": "DOGE-2027-01-01-momentum",
+      "type": "momentum",
+      "title": "Variation du momentum",
+      "detail": "Variation du rendement à 14 jours d’au moins 8 points.",
+      "importance": "Modérée",
+      "symbol": "DOGE",
+      "date": "2027-01-01",
+      "source": "Coin Metrics Community",
+      "description": "Variation du rendement à 14 jours d’au moins 8 points."
+    },
     {
       "id": "WLFI-2026-12-31-momentum",
       "type": "momentum",

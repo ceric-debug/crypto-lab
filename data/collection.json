@@ -1,66 +1,66 @@
 {
   "sources": {
     "Coin Metrics · historique": {
-      "lastAttemptAt": "2027-01-01T00:24:14Z",
+      "lastAttemptAt": "2027-01-02T03:51:52Z",
       "month": "2027-01",
-      "requests": 1,
+      "requests": 2,
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T00:24:14Z",
+      "lastSuccessAt": "2027-01-02T03:51:52Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix minute": {
-      "lastAttemptAt": "2027-01-01T23:52:47Z",
+      "lastAttemptAt": "2027-01-02T03:51:52Z",
       "month": "2027-01",
-      "requests": 8,
+      "requests": 9,
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T23:52:47Z",
+      "lastSuccessAt": "2027-01-02T03:51:52Z",
       "pauseUntil": null,
       "error": null
     },
     "Coin Metrics · prix horaire": {
-      "lastAttemptAt": "2027-01-01T23:52:47Z",
+      "lastAttemptAt": "2027-01-02T03:51:52Z",
       "month": "2027-01",
-      "requests": 8,
+      "requests": 9,
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T23:52:47Z",
+      "lastSuccessAt": "2027-01-02T03:51:52Z",
       "pauseUntil": null,
       "error": null
     },
     "BCE · change": {
-      "lastAttemptAt": "2027-01-01T00:24:14Z",
+      "lastAttemptAt": "2027-01-02T03:51:52Z",
       "month": "2027-01",
-      "requests": 1,
+      "requests": 2,
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T00:24:14Z",
+      "lastSuccessAt": "2027-01-02T03:51:52Z",
       "pauseUntil": null,
       "error": null
     },
     "Fed de New York · taux": {
-      "lastAttemptAt": "2027-01-01T23:30:25Z",
+      "lastAttemptAt": "2027-01-02T03:51:52Z",
       "month": "2027-01",
-      "requests": 7,
+      "requests": 8,
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T23:30:25Z",
+      "lastSuccessAt": "2027-01-02T03:51:52Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · PCE": {
-      "lastAttemptAt": "2027-01-01T23:30:25Z",
+      "lastAttemptAt": "2027-01-02T03:51:52Z",
       "month": "2027-01",
-      "requests": 7,
+      "requests": 8,
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T23:30:25Z",
+      "lastSuccessAt": "2027-01-02T03:51:52Z",
       "pauseUntil": null,
       "error": null
     },
     "Trésor US · taux 10 ans": {
-      "lastAttemptAt": "2027-01-01T00:24:14Z",
+      "lastAttemptAt": "2027-01-02T03:51:52Z",
       "month": "2027-01",
-      "requests": 1,
+      "requests": 2,
       "status": "erreur",
       "lastSuccessAt": "2026-12-30T22:00:09Z",
-      "pauseUntil": "2027-01-02T00:19:14Z",
+      "pauseUntil": "2027-01-03T03:46:52Z",
       "error": "HTTP 404"
     },
     "BLS · ipc": {
@@ -91,67 +91,67 @@
       "error": null
     },
     "Coin Metrics · on-chain": {
-      "lastAttemptAt": "2027-01-01T23:30:25Z",
+      "lastAttemptAt": "2027-01-02T03:51:52Z",
       "month": "2027-01",
-      "requests": 4,
+      "requests": 5,
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T23:30:25Z",
+      "lastSuccessAt": "2027-01-02T03:51:52Z",
       "pauseUntil": null,
       "error": null
     },
     "Hedera · staking": {
-      "lastAttemptAt": "2027-01-01T23:30:25Z",
+      "lastAttemptAt": "2027-01-02T03:51:52Z",
       "month": "2027-01",
-      "requests": 4,
+      "requests": 5,
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T23:30:25Z",
+      "lastSuccessAt": "2027-01-02T03:51:52Z",
       "pauseUntil": null,
       "error": null
     },
     "Hedera · offre": {
-      "lastAttemptAt": "2027-01-01T00:24:14Z",
+      "lastAttemptAt": "2027-01-02T03:51:52Z",
       "month": "2027-01",
-      "requests": 1,
+      "requests": 2,
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T00:24:14Z",
+      "lastSuccessAt": "2027-01-02T03:51:52Z",
       "pauseUntil": null,
       "error": null
     },
     "Fed · calendrier": {
-      "lastAttemptAt": "2027-01-01T00:24:14Z",
+      "lastAttemptAt": "2027-01-02T03:51:52Z",
       "month": "2027-01",
-      "requests": 1,
+      "requests": 2,
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T00:24:14Z",
+      "lastSuccessAt": "2027-01-02T03:51:52Z",
       "pauseUntil": null,
       "error": null
     },
     "BEA · calendrier courant": {
-      "lastAttemptAt": "2027-01-01T00:24:14Z",
+      "lastAttemptAt": "2027-01-02T03:51:52Z",
       "month": "2027-01",
-      "requests": 1,
-      "status": "erreur",
-      "lastSuccessAt": "2026-12-23T13:25:30Z",
-      "pauseUntil": "2027-01-02T00:19:14Z",
-      "error": "ValueError"
+      "requests": 2,
+      "status": "ok",
+      "lastSuccessAt": "2027-01-02T03:51:52Z",
+      "pauseUntil": null,
+      "error": null
     },
     "BEA · calendrier suivant": {
-      "lastAttemptAt": "2027-01-01T00:24:14Z",
+      "lastAttemptAt": "2027-01-02T03:51:52Z",
       "month": "2027-01",
-      "requests": 1,
-      "status": "ok",
-      "pauseUntil": null,
-      "error": null,
+      "requests": 2,
+      "status": "erreur",
+      "pauseUntil": "2027-01-03T03:46:52Z",
+      "error": "ValueError",
       "lastSuccessAt": "2027-01-01T00:24:14Z"
     },
     "BLS · calendrier": {
-      "lastAttemptAt": "2027-01-01T00:24:14Z",
+      "lastAttemptAt": "2027-01-02T03:51:52Z",
       "month": "2027-01",
-      "requests": 1,
+      "requests": 2,
       "status": "ok",
       "pauseUntil": null,
       "error": null,
-      "lastSuccessAt": "2027-01-01T00:24:14Z"
+      "lastSuccessAt": "2027-01-02T03:51:52Z"
     }
   },
   "journal": [
@@ -229,9 +229,19 @@
       "date": "2027-01-01T00:24:14Z",
       "source": "BEA · calendrier courant",
       "detail": "ValueError"
+    },
+    {
+      "date": "2027-01-02T03:51:52Z",
+      "source": "Trésor US · taux 10 ans",
+      "detail": "HTTP 404"
+    },
+    {
+      "date": "2027-01-02T03:51:52Z",
+      "source": "BEA · calendrier suivant",
+      "detail": "ValueError"
     }
   ],
-  "updatedAt": "2027-01-01T23:52:47Z",
+  "updatedAt": "2027-01-02T03:51:52Z",
   "eventFeeds": {
     "BLS · calendrier": [
       {
@@ -2253,9 +2263,218 @@
     ],
     "BEA · calendrier courant": [
       {
-        "id": "pce-2026-12-23",
-        "date": "2026-12-23",
-        "time": "2026-12-23T08:30:00-05:00",
+        "id": "pce-2027-01-28",
+        "date": "2027-01-28",
+        "time": "2027-01-28T08:30:00-05:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-02-25",
+        "date": "2027-02-25",
+        "time": "2027-02-25T08:30:00-05:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-03-31",
+        "date": "2027-03-31",
+        "time": "2027-03-31T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-04-29",
+        "date": "2027-04-29",
+        "time": "2027-04-29T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-05-27",
+        "date": "2027-05-27",
+        "time": "2027-05-27T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-06-25",
+        "date": "2027-06-25",
+        "time": "2027-06-25T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-07-29",
+        "date": "2027-07-29",
+        "time": "2027-07-29T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-08-25",
+        "date": "2027-08-25",
+        "time": "2027-08-25T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-09-30",
+        "date": "2027-09-30",
+        "time": "2027-09-30T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-10-28",
+        "date": "2027-10-28",
+        "time": "2027-10-28T08:30:00-04:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-11-24",
+        "date": "2027-11-24",
+        "time": "2027-11-24T08:30:00-05:00",
+        "title": "Inflation américaine · PCE",
+        "symbols": [
+          "BTC",
+          "XRP",
+          "HBAR",
+          "WLFI",
+          "DOGE",
+          "ADA"
+        ],
+        "importance": "Élevée",
+        "impact": "Inflation suivie par la Réserve fédérale.",
+        "source": "BEA",
+        "url": "https://www.bea.gov/news/schedule/",
+        "status": "confirmé"
+      },
+      {
+        "id": "pce-2027-12-22",
+        "date": "2027-12-22",
+        "time": "2027-12-22T08:30:00-05:00",
         "title": "Inflation américaine · PCE",
         "symbols": [
           "BTC",
